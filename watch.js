@@ -207,6 +207,7 @@
     showUI();
     sheet.classList.remove('open');
     epPanel.classList.toggle('open');
+    if (checkEpRow) checkEpRow();
   });
   epPanel.addEventListener('click', function (e) { e.stopPropagation(); });
   var epPrev = document.getElementById('epPrev'), epNext = document.getElementById('epNext');
@@ -265,7 +266,7 @@
 
   /* title → course details modal */
   var modal = document.getElementById('detailModal');
-  function openModal() { document.body.classList.remove('ui-hidden'); modal.classList.add('open'); }
+  function openModal() { document.body.classList.remove('ui-hidden'); modal.classList.add('open'); if (checkDetailRow) checkDetailRow(); }
   function closeModal() { modal.classList.remove('open'); }
   document.getElementById('titleBlock').addEventListener('click', openModal);
   document.getElementById('titleBlock').addEventListener('keydown', function (e) {
@@ -281,6 +282,7 @@
     document.querySelectorAll('.detail-ep').forEach(function (card) {
       card.style.display = card.textContent.toLowerCase().includes(q) ? '' : 'none';
     });
+    if (checkDetailRow) checkDetailRow();
   });
   modal.addEventListener('click', function (e) { if (e.target === modal) closeModal(); });
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeModal(); });
@@ -336,6 +338,25 @@
       showUI();
     }
   });
+
+  function armReveal(row) {
+    if (!row) return function () {};
+    row.classList.add('reveal-armed');
+    function check() {
+      var r = row.getBoundingClientRect();
+      Array.prototype.forEach.call(row.children, function (card) {
+        if (card.classList.contains('in-view')) return;
+        var c = card.getBoundingClientRect();
+        if (c.right > r.left + 4 && c.left < r.right - 4) card.classList.add('in-view');
+      });
+    }
+    row.addEventListener('scroll', check, { passive: true });
+    window.addEventListener('resize', check, { passive: true });
+    return check;
+  }
+  var checkEpRow = armReveal(document.getElementById('epRow'));
+  var checkDetailRow = armReveal(document.querySelector('.detail-eps'));
+  checkEpRow();
 
   var prefetchUrls = [];
   var prefetchSeen = {};
