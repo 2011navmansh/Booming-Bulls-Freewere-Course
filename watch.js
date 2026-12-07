@@ -219,8 +219,8 @@
   }
   epRow.addEventListener('scroll', updateArrows, { passive: true });
   updateArrows();
-  epPrev.addEventListener('click', function () { epRow.scrollBy({ left: -280, behavior: 'smooth' }); });
-  epNext.addEventListener('click', function () { epRow.scrollBy({ left: 280, behavior: 'smooth' }); });
+  epPrev.addEventListener('click', function () { epRow.scrollBy({ left: -140, behavior: 'smooth' }); });
+  epNext.addEventListener('click', function () { epRow.scrollBy({ left: 140, behavior: 'smooth' }); });
   document.addEventListener('click', function () { epPanel.classList.remove('open'); });
 
   /* settings pages */
