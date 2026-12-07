@@ -17,7 +17,7 @@
   };
 
   var AUTO_SELECTORS = [
-    '.card', '.season__menu', '.round', '.back',
+    '.card', '.round', '.back',
     '.title-block h1', '.progress__tip', '.ctx-menu', '.ep-panel',
     '.about-modal__inner', '.detail-modal__inner', '.resume',
     '.yt-btn', '.fib-settings', '.fib-modal__card',
