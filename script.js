@@ -45,6 +45,7 @@ const FULL = "Learn the fundamentals of technical analysis and stock market trad
       ['21','How to Control Losses as a Trader || Risk Management','20:21','Learn how to control losses and manage risk to protect your trading capital.','video-z0t-owvrugo.html','https://www.modelscope.ai/api/v1/datasets/navmansh/lumen-data-8472-545/repo?Revision=master&FilePath=Z0T-OWvruGo.jpg'],
       ['22','How Much LEVERAGE Is Right?','5:03','Learn how much leverage is right for your trading style and risk.','video-e5566kzbpak.html','https://www.modelscope.ai/api/v1/datasets/navmansh/flux-field-alpha-963/repo?Revision=master&FilePath=E5566kzBPAk.jpg'],
       ['23','Why Most Traders FAIL - Avoid These Mistakes!','6:35','Learn the common trading mistakes that hold most traders back.','video-zenggwgvinq.html','https://www.modelscope.ai/api/v1/datasets/navmansh/signal-data-flow-385/repo?Revision=master&FilePath=ZenGgWgvINQ.jpg'],
+      ['24','How to Start Trading the Right Way in 2026? || Step by Step','28:20','Learn a step-by-step approach to start trading the right way in 2026.','video-9pjqcm-tvrm.html','https://www.modelscope.ai/api/v1/datasets/navmansh/quartz-frame-192-584/repo?Revision=master&FilePath=9pjqcM-TVrM.jpg'],
       ['3','Chakke Wali Kursi','30m',"To make his life easier Abhishek buys a new comfortable chair, which has 'wheels'. In the proces…"],
       ['4','Hamara Netta Kaisa Ho?','25m','Under severe pressure to implement a government scheme, Abhishek pushes Pradhan Ji to make an…'],
       ['5','Computer Nahi Monitor','33m','Bored with his mundane life, Abhishek decides to have a little bit of fun. But sometimes with great fun come…'],
@@ -103,7 +104,7 @@ const FULL = "Learn the fundamentals of technical analysis and stock market trad
   }
   function renderEpisodes() {
     const all = SEASONS[currentSeason];
-    const list = (newest ? [...all].reverse() : all).slice(0, 23);
+    const list = (newest ? [...all].reverse() : all).slice(0, 24);
     document.getElementById('episodes').innerHTML = list.map((e, i) => `
       <a class="ep js-reveal" style="--d:${i * 80}ms" href="${e[4] || 'video-114655.html'}">
         <div class="ep__thumb t${(i % 8) + 1}">
