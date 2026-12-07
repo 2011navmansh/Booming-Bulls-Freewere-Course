@@ -39,6 +39,7 @@ const FULL = "Learn the fundamentals of technical analysis and stock market trad
       ['15','How to Manage Live Trading Positions?','25:52','Learn how to manage open positions and risk while trading live.','video-etesu6i.html','https://www.modelscope.ai/api/v1/datasets/navmansh/amber-relay-alpha-206/repo?Revision=master&FilePath=ETEsU6iNqYg.jpg'],
       ['16','How to use Price Action in Stock Market?','26:06','Learn how to apply price action concepts in the stock market.','video-verfsao.html','https://www.modelscope.ai/api/v1/datasets/navmansh/radon-stream-one-291/repo?Revision=master&FilePath=VeRFSaOj6S4.jpg'],
       ['17','What is Liquidity in Trading? || Liquidity Sweep Explained','16:58','Learn what liquidity is and how liquidity sweeps move price.','video-lnvrwq.html','https://www.modelscope.ai/api/v1/datasets/navmansh/apex-lab-flux-565/repo?Revision=master&FilePath=LnVRWQqfIZs.jpg'],
+      ['18','What is FAIR VALUE GAP &amp; Inverse FVG?','26:01','Learn what fair value gaps are and how inverse FVGs help spot trading opportunities.','video-tt5z0o0zzs.html','https://www.modelscope.ai/api/v1/datasets/navmansh/tensor-drift-edge-587/repo?Revision=master&FilePath=tT5zA0o0Zzs.jpg'],
       ['3','Chakke Wali Kursi','30m',"To make his life easier Abhishek buys a new comfortable chair, which has 'wheels'. In the proces…"],
       ['4','Hamara Netta Kaisa Ho?','25m','Under severe pressure to implement a government scheme, Abhishek pushes Pradhan Ji to make an…'],
       ['5','Computer Nahi Monitor','33m','Bored with his mundane life, Abhishek decides to have a little bit of fun. But sometimes with great fun come…'],
@@ -97,7 +98,7 @@ const FULL = "Learn the fundamentals of technical analysis and stock market trad
   }
   function renderEpisodes() {
     const all = SEASONS[currentSeason];
-    const list = (newest ? [...all].reverse() : all).slice(0, 17);
+    const list = (newest ? [...all].reverse() : all).slice(0, 18);
     document.getElementById('episodes').innerHTML = list.map((e, i) => `
       <a class="ep js-reveal" style="--d:${i * 80}ms" href="${e[4] || 'video-114655.html'}">
         <div class="ep__thumb t${(i % 8) + 1}">
