@@ -101,11 +101,11 @@
   };
 
   var AUTO_SELECTORS = [
-    '.card', '.season__menu', '.round', '.prime', '.back',
+    '.card', '.season__menu', '.round', '.back',
     '.title-block h1', '.progress__tip', '.ctx-menu', '.ep-panel',
-    '.ep-card__badge', '.about-modal__inner', '.detail-modal__inner',
+    '.about-modal__inner', '.detail-modal__inner',
     '.yt-btn', '.resume', '.fib-settings', '.fib-modal__card',
-    '.player-card', '.fib-modal__download', '.season__item.sel'
+    '.player-card', '.fib-modal__download'
   ];
 
   function compile(gl, type, source) {
