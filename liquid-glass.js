@@ -21,7 +21,9 @@
     '.title-block h1', '.progress__tip', '.ctx-menu', '.ep-panel',
     '.about-modal__inner', '.detail-modal__inner', '.resume',
     '.yt-btn', '.fib-settings', '.fib-modal__card',
-    '.fib-modal__download', '.player-card'
+    '.fib-modal__download', '.player-card',
+    '.title-tip', '.time', '.detail-modal__close',
+    '.about-modal__head button', '.fib-modal__close', '.fib-modal__hint'
   ];
 
   var VERTEX = '#version 300 es\n' +
