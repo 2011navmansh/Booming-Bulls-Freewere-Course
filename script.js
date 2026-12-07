@@ -1,0 +1,185 @@
+  document.addEventListener('contextmenu', e => e.preventDefault());
+  document.addEventListener('dragstart', e => {
+    if (e.target.tagName === 'IMG') e.preventDefault();
+  });
+
+const FULL = "Learn the fundamentals of technical analysis and stock market trading in this comprehensive masterclass led by Anish Singh Thakur. Designed for aspiring traders, this series breaks down chart patterns, market trends, and actionable trading strategies into easy-to-follow lessons.";
+  const SHORT = "Learn the fundamentals of technical analysis and stock market trading in this comprehensive masterclass led by Anish Singh Thakur…";
+
+  function toggleDesc(btn) {
+    const d = document.getElementById('desc');
+    const more = d.textContent === SHORT;
+    d.textContent = more ? FULL : SHORT;
+    btn.textContent = more ? 'Read Less' : 'Read More';
+  }
+  let toastTimer;
+  function toast(msg) {
+    const t = document.getElementById('toast');
+    t.textContent = msg; t.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => t.classList.remove('show'), 2200);
+  }
+
+  const SEASONS = {
+    1: [
+      ['1','HOW TO START TRADING? || BEGINNERS TRADING COURSE','18:33','Learn the fundamentals of technical analysis and trading in this beginner masterclass.','video-114655.html',''],
+      ['2','What is Time Frame in Trading?','15:59','Understand time frames and how to read the market across them.','video-006u24ej.html','https://www.modelscope.ai/api/v1/datasets/navmansh/signal-lake-8472-487/repo?Revision=master&FilePath=thumbnail-_SHJd7m3KV0-1280x720.jpg'],
+      ['3','Candlestick Patterns','23:08','Learn to read candlestick patterns and what the market is saying.','video-dq56as3e.html','https://www.modelscope.ai/api/v1/datasets/navmansh/pixel-forge-edge-408/repo?Revision=master&FilePath=thumbnail-jAdedNX4pus-1280x720.jpg'],
+      ['4','Chart Patterns Trading || Technical Analysis Course','14:09','Learn to identify chart patterns and use them to read the market.','video-7aq8pu.html','https://www.modelscope.ai/api/v1/datasets/navmansh/tensor-bay-x92-783/repo?Revision=master&FilePath=maxresdefault.jpg'],
+      ['5','What is Price Action Trading?','39:11','Learn what price action is and how to read it to make better trading decisions.','video-yk2wmt.html','https://www.modelscope.ai/api/v1/datasets/navmansh/dataset-stream-lab-880/repo?Revision=master&FilePath=maxresdefault.jpg'],
+      ['6','How to draw Trend Lines, Support and Resistance?','16:33','Learn to draw trend lines and spot support and resistance zones on the chart.','video-u6cumel.html','https://www.modelscope.ai/api/v1/datasets/navmansh/vector-hub-lab-252/repo?Revision=master&FilePath=maxresdefault.jpg'],
+      ['7','How to Master Demand & Supply Trading?','19:57','Learn to spot demand and supply zones and trade them with confidence.','video-n3aumd.html','https://www.modelscope.ai/api/v1/datasets/navmansh/atlas-cache-prime-826/repo?Revision=master&FilePath=maxresdefault.jpg'],
+      ['8','How to use RSI Indicator in Trading?','17:27','Learn how the RSI indicator works and how to use it to find trading opportunities.','video-uopjbsl.html','https://www.modelscope.ai/api/v1/datasets/navmansh/pixel-forge-lab-826/repo?Revision=master&FilePath=maxresdefault.jpg'],
+      ['9','What is Fibonacci Retracement? || Trading Strategy','15:22','Learn how Fibonacci retracement levels help you find potential reversal zones.','video-uububd.html','https://www.modelscope.ai/api/v1/datasets/navmansh/apex-edge-flux-675/repo?Revision=master&FilePath=UUbubd80xco.jpg'],
+      ['10','What is PAPER TRADING? 📝📈','11:00','Learn how paper trading lets you practise strategies with zero risk.','video-8knznl.html','https://www.modelscope.ai/api/v1/datasets/navmansh/ivory-edge-alpha-536/repo?Revision=master&FilePath=8KNZNl2WIe8.jpg'],
+      ['11','How to BACKTEST on Trading View?','19:26','Learn how to backtest your trading strategies on Trading View.','video-z_d7hyo.html','https://www.modelscope.ai/api/v1/datasets/navmansh/lunar-peak-local-613/repo?Revision=master&FilePath=z_D7hYoGILw.jpg'],
+      ['12','How to write TRADING JOURNALS','29:50','Learn how to keep a trading journal to review and improve your trades.','video-au-rjm.html','https://www.modelscope.ai/api/v1/datasets/navmansh/zenith-drift-zero-175/repo?Revision=master&FilePath=_Au-rJmKgko.jpg'],
+      ['13','How to master Trading Psychology in 9 Minutes?','9:28','Learn how to control emotions and build the right mindset for trading.','video-lmxt9t.html','https://www.modelscope.ai/api/v1/datasets/navmansh/nova-relay-nexus-844/repo?Revision=master&FilePath=lMxt9T3b_a0.jpg'],
+      ['14','5 HABITS OF A WINNING TRADER!🤩💰','10:27','Learn the daily habits that help traders stay disciplined and consistent.','video-870tqk.html','https://www.modelscope.ai/api/v1/datasets/navmansh/pixel-cache-nexus-703/repo?Revision=master&FilePath=870tQKIS_Mk.jpg'],
+      ['15','How to Manage Live Trading Positions?','25:52','Learn how to manage open positions and risk while trading live.','video-etesu6i.html','https://www.modelscope.ai/api/v1/datasets/navmansh/amber-relay-alpha-206/repo?Revision=master&FilePath=ETEsU6iNqYg.jpg'],
+      ['16','How to use Price Action in Stock Market?','26:06','Learn how to apply price action concepts in the stock market.','video-verfsao.html','https://www.modelscope.ai/api/v1/datasets/navmansh/radon-stream-one-291/repo?Revision=master&FilePath=VeRFSaOj6S4.jpg'],
+      ['17','What is Liquidity in Trading? || Liquidity Sweep Explained','16:58','Learn what liquidity is and how liquidity sweeps move price.','video-lnvrwq.html','https://www.modelscope.ai/api/v1/datasets/navmansh/apex-lab-flux-565/repo?Revision=master&FilePath=LnVRWQqfIZs.jpg'],
+      ['3','Chakke Wali Kursi','30m',"To make his life easier Abhishek buys a new comfortable chair, which has 'wheels'. In the proces…"],
+      ['4','Hamara Netta Kaisa Ho?','25m','Under severe pressure to implement a government scheme, Abhishek pushes Pradhan Ji to make an…'],
+      ['5','Computer Nahi Monitor','33m','Bored with his mundane life, Abhishek decides to have a little bit of fun. But sometimes with great fun come…'],
+      ['6','Bahu…','28m','A new arrival in the village changes the balance of power at the panchayat office…'],
+      ['7','Sansani','30m','A mysterious complaint turns the whole village into a detective story…'],
+      ['8','Panchayat','32m','The season ends with a decision that changes everything for Abhishek.']
+    ],
+    2: [
+      ['1','Krantikari','34m','Abhishek returns to Phulera to find the panchayat office in the middle of a heated protest…'],
+      ['2','Bhoot Bangla','31m','A rumour about a haunted house spreads through the village and reaches the panchayat…'],
+      ['3','Pani','29m','Water supply becomes the biggest issue in Phulera, and Abhishek is caught in the middle…'],
+      ['4','Rojgar','36m','A new employment scheme brings unexpected visitors to the panchayat office…'],
+      ['5','Mela','30m','The annual fair turns into a headache for the secretary as disputes pile up…'],
+      ['6','Chai','27m','A simple cup of tea becomes the centre of a very serious village debate…'],
+      ['7','Sabha','33m','An important meeting tests Abhishek’s patience and his position in the village…'],
+      ['8','Naya Saal','35m','The year ends with a celebration and a decision Abhishek never expected…']
+    ],
+    3: [
+      ['1','Naya Pradhan','38m','A new pradhan is elected and Abhishek worries about his job security…'],
+      ['2','Chunaav','34m','Election season arrives in Phulera and every vote suddenly matters…'],
+      ['3','Kisan','31m','Farmers gather at the panchayat office with a demand that cannot be ignored…'],
+      ['4','School','29m','A school-related complaint takes Abhishek on a tour of the village…'],
+      ['5','Doctor','33m','A medical camp turns chaotic when the whole village shows up at once…'],
+      ['6','Paise','30m','A missing file about funds sends the secretary into a panic…'],
+      ['7','Mukadma','36m','A legal notice lands at the panchayat office and nobody knows what to do…'],
+      ['8','Faisla','37m','Abhishek finally has to choose between his career and the village…']
+    ],
+    4: [
+      ['1','Case-Mukadma','38m','Abhishek fears the police case for slapping Bhushan could ruin his career. Drunk and frustrated, he vents…'],
+      ['2','Zamidar','36m','A land dispute brings old rivalries back to the surface in Phulera…'],
+      ['3','Bijli','32m','Power cuts return, and this time Abhishek has a plan of his own…'],
+      ['4','Laptop','30m','A missing laptop creates confusion at the panchayat office…'],
+      ['5','Khel','34m','A village sports event turns competitive in ways nobody expected…'],
+      ['6','Khoj','31m','Abhishek takes on the role of detective for a missing possession…'],
+      ['7','Dawa','29m','A health camp reveals a surprising side of the village…'],
+      ['8','Samapti','40m','The season closes with a choice that will change Phulera forever…']
+    ],
+    5: [
+      ['1','Naya Adhyay','42m','A new chapter begins in Phulera as Abhishek faces a fresh set of challenges…']
+    ]
+  };
+  let currentSeason = 1, newest = false;
+
+  function renderMenu() {
+    document.getElementById('seasonMenu').innerHTML = Object.keys(SEASONS).map(n => `
+      <button class="season__item ${n == currentSeason ? 'sel' : ''}" onclick="pickSeason(this,${n})">
+        <span class="season__poster sp${n}"><img src="https://www.modelscope.ai/api/v1/datasets/navmansh/dataset-stream-prime-288/repo?Revision=master&FilePath=60e03f7c99ce5d0001108472-198x149-1x.avif" alt="" /></span>
+        <span class="season__text"><span class="season__name">Season ${n}</span><span class="season__count">${SEASONS[n].length} ${SEASONS[n].length === 1 ? 'episode' : 'episodes'}</span></span>
+        <svg class="season__check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 4.5 4.5L19 7"/></svg>
+      </button>`).join('') + `
+      <button class="season__item season__song" onclick="location.href='theme-song.html'">
+        <span class="season__poster sp6"><img src="https://www.modelscope.ai/api/v1/datasets/navmansh/dataset-stream-192-752/repo?Revision=master&amp;FilePath=maxresdefault.jpg" alt="" /></span>
+        <span class="season__text"><span class="season__name">Booming Bulls Theme Song</span><span class="season__count">Audio • 1:00</span></span>
+        <svg class="season__go" viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15l12-7.5z"/></svg>
+      </button>`;
+  }
+  function renderEpisodes() {
+    const all = SEASONS[currentSeason];
+    const list = (newest ? [...all].reverse() : all).slice(0, 17);
+    document.getElementById('episodes').innerHTML = list.map((e, i) => `
+      <a class="ep js-reveal" style="--d:${i * 80}ms" href="${e[4] || 'video-114655.html'}">
+        <div class="ep__thumb t${(i % 8) + 1}">
+          ${e[5] ? `<img class="ep__img" src="${e[5]}" alt="" />` : (i === 0 ? `<img class="ep__img" src="https://www.modelscope.ai/api/v1/datasets/navmansh/quartz-grid-x92-399/repo?Revision=master&FilePath=hqdefault.webp" alt="" />` : '')}
+          <span class="ep__badge">E${e[0]}</span>
+          <span class="ep__eye"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 12s3.6-6 10-6 10 6 10 6-3.6 6-10 6-10-6-10-6Z"/><circle cx="12" cy="12" r="2.6"/></svg></span>
+          <span class="ep__time">${e[2]}</span>
+        </div>
+        <div class="ep__title">${e[1]}</div><div class="ep__desc">${e[3]}</div>
+      </a>`).join('');
+    if (typeof initReveals === 'function') initReveals();
+    updateRail();
+  }
+
+  const episodesEl = document.getElementById('episodes');
+  const epRail = document.querySelector('.ep-rail');
+  const epPrevBtn = document.getElementById('epPrev');
+  const epNextBtn = document.getElementById('epNext');
+  function updateRail() {
+    const max = episodesEl.scrollWidth - episodesEl.clientWidth;
+    epPrevBtn.classList.toggle('disabled', episodesEl.scrollLeft <= 2);
+    epNextBtn.classList.toggle('disabled', episodesEl.scrollLeft >= max - 2);
+  }
+  function railStep(dir) {
+    const card = episodesEl.querySelector('.ep');
+    const gap = parseFloat(getComputedStyle(episodesEl).columnGap) || 0;
+    const step = card ? card.getBoundingClientRect().width + gap : episodesEl.clientWidth * .8;
+    episodesEl.scrollBy({ left: dir * step * 4, behavior: 'smooth' });
+  }
+  epPrevBtn.addEventListener('click', () => railStep(-1));
+  epNextBtn.addEventListener('click', () => railStep(1));
+  episodesEl.addEventListener('scroll', updateRail, { passive: true });
+  window.addEventListener('resize', updateRail);
+  document.addEventListener('wheel', e => {
+    if (!e.shiftKey) return;
+    const r = epRail.getBoundingClientRect();
+    if (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom) return;
+    const delta = e.deltaY || e.deltaX;
+    if (!delta) return;
+    e.preventDefault();
+    e.stopPropagation();
+    episodesEl.scrollLeft += delta * 2.5;
+    updateRail();
+  }, { passive: false, capture: true });
+
+  /* progressive scroll reveals — content only hides once JS confirms it is below the fold */
+  const revealObserver = new IntersectionObserver((entries, obs) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) { entry.target.classList.add('in'); obs.unobserve(entry.target); }
+    });
+  }, { threshold: 0.08, rootMargin: '0px 0px -40px 0px' });
+  function initReveals() {
+    document.querySelectorAll('.js-reveal:not(.in):not(.scroll-reveal)').forEach(el => {
+      if (el.getBoundingClientRect().top > innerHeight - 60) {
+        el.classList.add('scroll-reveal');
+        revealObserver.observe(el);
+      }
+    });
+  }
+
+  function crossFade(fn) {
+    const row = document.getElementById('episodes');
+    row.classList.add('switching');
+    setTimeout(() => { fn(); row.classList.remove('switching'); }, 200);
+  }
+  function pickSeason(btn, n) {
+    currentSeason = n;
+    document.getElementById('seasonLabel').textContent = 'Season ' + n;
+    document.querySelectorAll('.season__item').forEach(b => b.classList.remove('sel'));
+    btn.classList.add('sel');
+    document.getElementById('season').classList.remove('open');
+    crossFade(renderEpisodes);
+    toast('Showing Season ' + n);
+  }
+  document.getElementById('epFilter').addEventListener('input', e => {
+    const q = e.target.value.toLowerCase();
+    document.querySelectorAll('.ep').forEach(card => {
+      card.style.display = card.textContent.toLowerCase().includes(q) ? '' : 'none';
+    });
+    updateRail();
+  });
+
+  renderMenu();
+  renderEpisodes();
+  initReveals();

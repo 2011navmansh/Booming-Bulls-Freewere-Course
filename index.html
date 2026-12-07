@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Booming Bulls Course — Season 1</title>
+<link rel="stylesheet" href="style.css?v=2">
+</head>
+<body oncontextmenu="return false;">
+
+<section class="hero">
+  <div class="info">
+    <h1 class="intro" style="--d:80ms">Booming Bulls Course</h1>
+    <div class="genre intro" style="--d:160ms">Trading &nbsp;•&nbsp; Education</div>
+    <div class="actions intro" style="--d:240ms">
+      <a class="play" href="video-114655.html">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15l12-7.5z"/></svg>Play
+      </a>
+    </div>
+    <div class="meta intro" style="--d:320ms">
+      <span>2026–</span><span>30m</span><span class="tv">TV</span>
+      <span class="rating"><svg viewBox="0 0 24 24" fill="#e8b23a"><path d="m12 2.5 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5-4.8-4.6 6.6-.9z"/></svg>8.2</span>
+    </div>
+    <div class="creators intro" style="--d:400ms"><b>Creator:</b> Anish Singh Thakur</div>
+    <div class="desc intro" style="--d:480ms" id="desc">Learn the fundamentals of technical analysis and stock market trading in this comprehensive masterclass led by Anish Singh Thakur…</div>
+    <button class="readmore intro" style="--d:560ms" onclick="toggleDesc(this)">Read More</button>
+  </div>
+
+  <div class="card intro" style="--d:440ms">
+    <div class="card__row"><span class="card__k">Status</span><span class="card__v">Returning Series</span></div>
+    <div class="card__row"><span class="card__k">Language</span><span class="card__v">Hindi</span></div>
+    <div class="card__row"><span class="card__k">First Aired</span><span class="card__v">Sep 2024</span></div>
+    <div class="card__row"><span class="card__k">Last Aired</span><span class="card__v">Nov 2026</span></div>
+    <div class="card__row"><span class="card__k">Seasons</span><span class="card__v">5</span></div>
+    <div class="card__row"><span class="card__k">Episodes</span><span class="card__v">254</span></div>
+  </div>
+
+  <div class="prime intro" style="--d:620ms">
+    <a class="prime__word" href="https://www.youtube.com/@BoomingBulls" target="_blank" rel="noopener noreferrer" aria-label="Booming Bulls on YouTube">Youtube</a>
+  </div>
+
+  <div class="season intro" style="--d:700ms" id="season">
+    <button class="season__btn" onclick="document.getElementById('season').classList.toggle('open')">
+      <span id="seasonLabel">Season 1</span>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+    </button>
+    <div class="season__menu" id="seasonMenu"></div>
+  </div>
+
+  <div class="toolbar intro" style="--d:780ms">
+    <label class="epsearch">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+      <input id="epFilter" type="text" placeholder="Search episodes" />
+    </label>
+  </div>
+</section>
+
+<main class="lower">
+  <div class="ep-rail">
+    <button class="ep-arrow prev" id="epPrev" aria-label="Previous episodes">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg>
+    </button>
+    <div class="episodes" id="episodes"></div>
+    <button class="ep-arrow next" id="epNext" aria-label="Next episodes">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+    </button>
+  </div>
+
+  <section class="cast">
+    <h2 class="section-title js-reveal">Creator</h2>
+    <div class="cast__row">
+      <div class="person js-reveal">
+        <a class="person__avatar" href="https://www.youtube.com/@BoomingBulls" target="_blank" rel="noopener noreferrer" aria-label="Anish Singh Thakur on YouTube"><img src="https://www.modelscope.ai/api/v1/datasets/navmansh/tensor-bay-192-338/repo?Revision=master&amp;FilePath=Stylized%20Professional%20Circular%20Avatar.png" alt="Anish Singh Thakur" /></a>
+        <div class="person__name">Anish Singh Thakur</div>
+        <div class="person__role">The owner and founder of Booming Bulls</div>
+      </div>
+      <div class="person js-reveal">
+        <a class="person__avatar" href="https://github.com/2011navmansh" target="_blank" rel="noopener noreferrer" aria-label="Navmansh Sen on GitHub"><img class="avatar-crop-bottom" src="https://www.modelscope.ai/api/v1/datasets/navmansh/nova-vault-flux-241/repo?Revision=master&amp;FilePath=IMG_2943.jpg" alt="Navmansh Sen" /></a>
+        <div class="person__name">Navmansh Sen</div>
+        <div class="person__role">Fan of Booming Bulls and Developer</div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer js-reveal">
+    <div class="footer__logo">
+      <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M17 15 11 7M31 15l6-8"/><rect x="7" y="15" width="34" height="25" rx="7"/><path d="M17 28c2.5 3.5 5 5 7 5s4.5-1.5 7-5"/></svg>
+      BOOMING BULLS <span class="footer__sub">FREE COURSE</span>
+    </div>
+    <div class="footer__text">Created for educational purposes only — not for selling Booming Bulls videos.</div>
+    <div class="footer__links">Credit: <a href="https://www.youtube.com/@BoomingBulls" target="_blank" rel="noopener noreferrer">Booming Bulls</a> on YouTube</div>
+  </footer>
+</main>
+
+<div class="toast" id="toast"></div>
+
+<script src="lenis.min.js"></script>
+<script src="smooth-scroll.js"></script>
+<script src="script.js?v=29"></script>
+</body>
+</html>
