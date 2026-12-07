@@ -337,6 +337,32 @@
     }
   });
 
+  var prefetchUrls = [];
+  var prefetchSeen = {};
+  function addPrefetchUrl(url) {
+    if (url && !prefetchSeen[url]) { prefetchSeen[url] = 1; prefetchUrls.push(url); }
+  }
+  document.querySelectorAll('.ep-card__thumb, .detail-ep__thumb').forEach(function (el) {
+    var m = (el.style.backgroundImage || '').match(/url\(["']?([^"')]+)["']?\)/);
+    if (m) addPrefetchUrl(m[1]);
+  });
+  document.querySelectorAll('.idle-overlay__title, .detail-modal__hero-title').forEach(function (img) {
+    addPrefetchUrl(img.getAttribute('src'));
+  });
+  var prefetchHeld = [], prefetchQueue = prefetchUrls.slice(), prefetchActive = 0;
+  function pumpPrefetch() {
+    while (prefetchActive < 6 && prefetchQueue.length) {
+      var url = prefetchQueue.shift();
+      var img = new Image();
+      img.decoding = 'async';
+      prefetchHeld.push(img);
+      prefetchActive++;
+      img.onload = img.onerror = function () { prefetchActive--; pumpPrefetch(); };
+      img.src = url;
+    }
+  }
+  pumpPrefetch();
+
   render();
   armIdleOverlay();
 })();
