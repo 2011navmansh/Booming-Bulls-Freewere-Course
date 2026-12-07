@@ -42,6 +42,7 @@ const FULL = "Learn the fundamentals of technical analysis and stock market trad
       ['18','What is FAIR VALUE GAP &amp; Inverse FVG?','26:01','Learn what fair value gaps are and how inverse FVGs help spot trading opportunities.','video-tt5z0o0zzs.html','https://www.modelscope.ai/api/v1/datasets/navmansh/tensor-drift-edge-587/repo?Revision=master&FilePath=tT5zA0o0Zzs.jpg'],
       ['19','Best Intraday Trading Strategy!🚀 || Sniper Headshot Entry','21:38','Learn a sniper-style intraday entry strategy for precise trade setups.','video-jvzd7uplb5y.html','https://www.modelscope.ai/api/v1/datasets/navmansh/quartz-forge-192-453/repo?Revision=master&FilePath=jvzd7UPlb5Y.jpg'],
       ['20','5 Steps for Perfect Trading Entry !🎯','13:07','Learn the five steps to plan a precise trading entry.','video-5glwohr6nea.html','https://www.modelscope.ai/api/v1/datasets/navmansh/pixel-edge-8472-878/repo?Revision=master&FilePath=5glwOHR6nEA.jpg'],
+      ['21','How to Control Losses as a Trader || Risk Management','20:21','Learn how to control losses and manage risk to protect your trading capital.','video-z0t-owvrugo.html','https://www.modelscope.ai/api/v1/datasets/navmansh/lumen-data-8472-545/repo?Revision=master&FilePath=Z0T-OWvruGo.jpg'],
       ['3','Chakke Wali Kursi','30m',"To make his life easier Abhishek buys a new comfortable chair, which has 'wheels'. In the proces…"],
       ['4','Hamara Netta Kaisa Ho?','25m','Under severe pressure to implement a government scheme, Abhishek pushes Pradhan Ji to make an…'],
       ['5','Computer Nahi Monitor','33m','Bored with his mundane life, Abhishek decides to have a little bit of fun. But sometimes with great fun come…'],
@@ -100,7 +101,7 @@ const FULL = "Learn the fundamentals of technical analysis and stock market trad
   }
   function renderEpisodes() {
     const all = SEASONS[currentSeason];
-    const list = (newest ? [...all].reverse() : all).slice(0, 20);
+    const list = (newest ? [...all].reverse() : all).slice(0, 21);
     document.getElementById('episodes').innerHTML = list.map((e, i) => `
       <a class="ep js-reveal" style="--d:${i * 80}ms" href="${e[4] || 'video-114655.html'}">
         <div class="ep__thumb t${(i % 8) + 1}">
