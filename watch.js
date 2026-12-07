@@ -38,8 +38,10 @@
 
   function fmt(s) {
     s = Math.max(0, Math.floor(s));
-    var m = Math.floor(s / 60);
-    return m + ':' + String(s % 60).padStart(2, '0');
+    var h = Math.floor(s / 3600);
+    var m = Math.floor((s % 3600) / 60);
+    var sec = String(s % 60).padStart(2, '0');
+    return h > 0 ? h + ':' + String(m).padStart(2, '0') + ':' + sec : m + ':' + sec;
   }
   var showEndsAt = false;
   function clockTime(d) {

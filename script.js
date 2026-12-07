@@ -46,7 +46,7 @@ const FULL = "Learn the fundamentals of technical analysis and stock market trad
       ['22','How Much LEVERAGE Is Right?','5:03','Learn how much leverage is right for your trading style and risk.','video-e5566kzbpak.html','https://www.modelscope.ai/api/v1/datasets/navmansh/flux-field-alpha-963/repo?Revision=master&FilePath=E5566kzBPAk.jpg'],
       ['23','Why Most Traders FAIL - Avoid These Mistakes!','6:35','Learn the common trading mistakes that hold most traders back.','video-zenggwgvinq.html','https://www.modelscope.ai/api/v1/datasets/navmansh/signal-data-flow-385/repo?Revision=master&FilePath=ZenGgWgvINQ.jpg'],
       ['24','How to Start Trading the Right Way in 2026? || Step by Step','28:20','Learn a step-by-step approach to start trading the right way in 2026.','video-9pjqcm-tvrm.html','https://www.modelscope.ai/api/v1/datasets/navmansh/quartz-frame-192-584/repo?Revision=master&FilePath=9pjqcM-TVrM.jpg'],
-      ['25','Forex Trading for Beginners Full Course!','60:38','Learn forex trading from scratch with this beginner-friendly full course.','video-runul7efx44.html','https://www.modelscope.ai/api/v1/datasets/navmansh/nova-drift-edge-154/repo?Revision=master&FilePath=RunUl7eFx44.jpg']
+      ['25','Forex Trading for Beginners Full Course!','1:00:38','Learn forex trading from scratch with this beginner-friendly full course.','video-runul7efx44.html','https://www.modelscope.ai/api/v1/datasets/navmansh/nova-drift-edge-154/repo?Revision=master&FilePath=RunUl7eFx44.jpg']
     ],
     2: [
       ['1','Krantikari','34m','Abhishek returns to Phulera to find the panchayat office in the middle of a heated protest…'],
