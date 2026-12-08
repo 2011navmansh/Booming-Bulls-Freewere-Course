@@ -108,7 +108,16 @@ const FULL = "Learn the fundamentals of technical analysis and stock market trad
       ['7','Best Nifty Intraday Trading Strategy','8:26','Learn a beginner-friendly intraday trading strategy for Nifty.','video-itwmiqyljg.html','https://www.modelscope.ai/api/v1/datasets/naveensem/lunar-vault-x92-917/repo?Revision=master&FilePath=iTWMIaqYLJg.jpg'],
       ['8','Nifty Options Live Trading Example','15:20','Watch a live Nifty options trading example with real trade setups.','video-eep21kg73ja.html','https://www.modelscope.ai/api/v1/datasets/naveensem/lunar-vault-x92-917/repo?Revision=master&FilePath=eep21kG73jA.jpg']
     ],
-    7: []
+    7: [
+      ['1','Trading for Beginners 2026 | Complete Step-by-Step Roadmap','23:24','Start with a complete step-by-step trading roadmap for beginners.','video-ngecbdqxs00-crypto.html','https://www.modelscope.ai/api/v1/datasets/naveensem/lunar-vault-x92-917/repo?Revision=master&FilePath=ngEcBdQxs00.jpg'],
+      ['2','How to Read Charts Like a Professional Trader','52:11','Build a strong foundation in reading price charts like a professional.','video-mb0aey9yypg-crypto.html','https://www.modelscope.ai/api/v1/datasets/naveensem/lunar-vault-x92-917/repo?Revision=master&FilePath=mb0AeY9YyPg.jpg'],
+      ['3','How to Control Losses as a Trader | Risk Management','20:21','Learn to control losses and manage risk before applying any strategy.','video-z0t-owvrugo-crypto.html','https://www.modelscope.ai/api/v1/datasets/naveensem/lunar-vault-x92-917/repo?Revision=master&FilePath=Z0T-OWvruGo.jpg'],
+      ['4','3 Trading Psychology Mistakes You Must Correct','24:18','Spot and fix the common trading psychology mistakes early.','video-lyr7pbtcors-crypto.html','https://www.modelscope.ai/api/v1/datasets/naveensem/lunar-vault-x92-917/repo?Revision=master&FilePath=lYr7pBtCORs.jpg'],
+      ['5','Complete ICT Trading Guide for Beginners','54:30','Learn the core concepts of ICT trading from scratch.','video-37upx6li-xe-crypto.html','https://www.modelscope.ai/api/v1/datasets/naveensem/lunar-vault-x92-917/repo?Revision=master&FilePath=37uPX6Li-xE.jpg'],
+      ['6','How to Use Liquidity in Trading | Masterclass','25:55','Understand liquidity concepts after learning the ICT basics.','video-ioboam71mua-crypto.html','https://www.modelscope.ai/api/v1/datasets/naveensem/lunar-vault-x92-917/repo?Revision=master&FilePath=IOBoaM71MUA.jpg'],
+      ['7','How to Use Order Flow in Trading | Masterclass','26:21','Explore advanced order flow concepts last in the sequence.','video-iez--wmesxe-crypto.html','https://www.modelscope.ai/api/v1/datasets/naveensem/lunar-vault-x92-917/repo?Revision=master&FilePath=ieZ--wMeSxE.jpg'],
+      ['8','Crypto Trading Full Course | Trade from India','51:25','A complete crypto trading course for traders from India.','video-qpbdlsiea3s-crypto.html','https://www.modelscope.ai/api/v1/datasets/naveensem/lunar-vault-x92-917/repo?Revision=master&FilePath=qPBdLsiEa3s.jpg']
+    ]
   };
   const SEASON_NAMES = { 6: 'Booming Bulls Option Trading course', 7: 'Crypto Trading Course By Booming bulls' };
   const SEASON_POSTERS = { 6: 'https://www.modelscope.ai/api/v1/datasets/naveensem/lunar-vault-x92-917/repo?Revision=master&FilePath=ngEcBdQxs00.jpg' };
