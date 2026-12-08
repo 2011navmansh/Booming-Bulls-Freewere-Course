@@ -43,9 +43,9 @@ python "<project>\.kilo\skills\bb-episode-publisher\upload_thumb.py" --youtube-i
 The helper does all of this automatically:
 1. Downloads `https://img.youtube.com/vi/<ID>/maxresdefault.jpg`; falls back `sddefault.jpg` -> `hqdefault.jpg` if needed.
 2. Logs in with `ms-hub login --token ... --endpoint ...`, resolves username with `ms-hub whoami` (fallback `GET /openapi/v1/users/me`).
-3. Generates a **fresh random, natural-looking dataset name** from word pools that match this project's naming style, e.g. `prism-vault-prime-318`, `onyx-drift-core-742`, `neon-archive-x92-451`. Every run gets a different name; it checks the tree API and regenerates on collision. Never reuse a name, never use a timestamp-only name — random timestamp names look like spam.
-4. Creates the dataset with `ms-hub create <user>/<name> --repo-type dataset --visibility public --exist-ok --endpoint ...`.
-5. Uploads the single thumbnail with `ms-hub upload <user>/<name> <localfile> --repo-type dataset --endpoint ...`.
+3. Uses the fixed existing dataset `navmansh/vertex-drift-core-634` for every thumbnail. Do **not** create a new dataset per episode — that looks like spam on ModelScope. Filenames are the YouTube ID, so they never collide.
+4. Ensures the dataset exists with `ms-hub create navmansh/vertex-drift-core-634 --repo-type dataset --visibility public --exist-ok --endpoint ...`.
+5. Uploads the single thumbnail with `ms-hub upload navmansh/vertex-drift-core-634 <localfile> --repo-type dataset --endpoint ...`.
 6. Verifies with the tree API, then always `ms-hub logout --endpoint ...` in a `finally` block.
 7. Prints `PERMANENT_URL=` — the stable image URL to paste into the site (and `DURATION=`, `DATASET_URL=`).
 

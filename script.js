@@ -51,7 +51,12 @@ const FULL = "Learn the fundamentals of technical analysis and stock market trad
     2: [
       ['1','Story of Trader Nicolas Darvas || Trader making $2 Million','24:26','Learn the story of trader Nicolas Darvas and how he made $2 million.','video-sv-afl-fbyc.html','https://www.modelscope.ai/api/v1/datasets/navmansh/vertex-drift-core-634/repo?Revision=master&FilePath=sv-AfL-fBYc.jpg'],
       ['2','How to do Market Analysis?','20:16','Learn how to read the market and do a proper market analysis.','video-pwqwapbfm.html','https://www.modelscope.ai/api/v1/datasets/navmansh/tensor-foundry-core-955/repo?Revision=master&FilePath=pwQwWAPBVfM.jpg'],
-      ['3','What is a TRADING PLAN?','39:53','Learn how to build a trading plan and trade with a clear roadmap.','video-0pewecxbn2m.html','https://www.modelscope.ai/api/v1/datasets/navmansh/vector-archive-studio-109/repo?Revision=master&FilePath=0PEWECxBN2M.jpg']
+      ['3','What is a TRADING PLAN?','39:53','Learn how to build a trading plan and trade with a clear roadmap.','video-0pewecxbn2m.html','https://www.modelscope.ai/api/v1/datasets/navmansh/vector-archive-studio-109/repo?Revision=master&FilePath=0PEWECxBN2M.jpg'],
+      ['4','BASIC WORDS IN TRADING!','16:18','Learn the basic trading terms every beginner should know.','video-vuza5r97meq.html','https://www.modelscope.ai/api/v1/datasets/navmansh/vertex-drift-core-634/repo?Revision=master&FilePath=vuZA5R97mEQ.jpg'],
+      ['5','How to Manage time for Trading?','4:09','Learn how to manage your time effectively as a trader.','video-8-bclxjoi04.html','https://www.modelscope.ai/api/v1/datasets/navmansh/vertex-drift-core-634/repo?Revision=master&FilePath=8-Bclxjoi04.jpg'],
+      ['8','7 Advices for New Traders!','12:05','Learn seven practical pieces of advice for new traders.','video-n6ww_v7k47i.html','https://www.modelscope.ai/api/v1/datasets/navmansh/vertex-drift-core-634/repo?Revision=master&FilePath=N6ww_V7K47I.jpg'],
+      ['10','What is INDIA VIX? || India's Volatility Index','10:34','Learn what India VIX is and how it measures market volatility.','video-ydizmf33iui.html','https://www.modelscope.ai/api/v1/datasets/navmansh/vertex-drift-core-634/repo?Revision=master&FilePath=ydIZmf33IuI.jpg'],
+      ['11','WHAT IS NIFTY 50?','11:51','Learn what Nifty 50 is and how this index represents the Indian stock market.','video-d6h01vp559i.html','https://www.modelscope.ai/api/v1/datasets/navmansh/vertex-drift-core-634/repo?Revision=master&FilePath=D6H01vp559I.jpg']
     ],
     3: [
       ['1','Naya Pradhan','38m','A new pradhan is elected and Abhishek worries about his job security…'],
