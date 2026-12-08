@@ -143,7 +143,7 @@ const FULL = "Learn the fundamentals of technical analysis and stock market trad
     var totalEpisodes = document.getElementById('totalEpisodes');
     if (totalEpisodes) totalEpisodes.textContent = Object.keys(SEASONS).reduce(function (n, k) { return n + SEASONS[k].length; }, 0);
     var runtime = 0;
-    [1, 2].forEach(function (k) {
+    Object.keys(SEASONS).forEach(function (k) {
       SEASONS[k].forEach(function (e) {
         var parts = e[2].split(':').map(Number);
         if (parts.length === 2) runtime += parts[0] * 60 + parts[1];
