@@ -17,7 +17,7 @@
   }
   .bg {
     position: fixed; inset: 0; z-index: 0; pointer-events: none;
-    background-image: url("https://www.modelscope.ai/api/v1/datasets/navmansh/dataset-stream-192-752/repo?Revision=master&FilePath=maxresdefault.jpg");
+    background-image: url("https://www.modelscope.ai/api/v1/datasets/navmansh/vertex-drift-core-634/repo?Revision=master&FilePath=jlxYMKXpS_c.jpg");
     background-size: cover; background-position: center;
     filter: blur(90rem) saturate(1.35) brightness(.4); transform: scale(1.2);
   }
@@ -113,21 +113,21 @@
 
 <main class="wrap">
   <div class="eyebrow">BOOMING BULLS • ORIGINAL SOUND</div>
-  <h1>Theme Song</h1>
+  <h1>Booming Bulls Theme Song</h1>
   <p class="sub">The sound that powers every trade.</p>
 
   <div class="player-card">
     <div class="cover">
-      <img src="https://www.modelscope.ai/api/v1/datasets/navmansh/dataset-stream-192-752/repo?Revision=master&FilePath=maxresdefault.jpg" alt="Booming Bulls Theme Music" />
+      <img src="https://www.modelscope.ai/api/v1/datasets/navmansh/vertex-drift-core-634/repo?Revision=master&FilePath=jlxYMKXpS_c.jpg" alt="Cp02" />
     </div>
     <div class="track">
-      <div class="track__title">Booming Bulls Theme Music</div>
+      <div class="track__title">Cp02</div>
       <div class="track__artist">Booming Bulls • Anish Singh Thakur</div>
       <div class="seek" id="seek">
         <div class="seek__fill" id="seekFill"></div>
         <div class="seek__knob" id="seekKnob"></div>
       </div>
-      <div class="times"><span id="cur">0:00</span><span id="dur">1:00</span></div>
+      <div class="times"><span id="cur">0:00</span><span id="dur">1:55</span></div>
       <div class="controls">
         <button class="ctrl" id="back5" aria-label="Back 5 seconds">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/><text x="12" y="15.5" text-anchor="middle" font-size="7" fill="currentColor" stroke="none">5</text></svg>
@@ -143,7 +143,7 @@
           <svg viewBox="0 0 24 24" fill="currentColor"><path d="M4 9v6h4l5 4V5L8 9z"/><path d="M16 9a4 4 0 0 1 0 6" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round"/></svg>
           <input type="range" id="vol" min="0" max="1" step="0.01" value="1" aria-label="Volume" />
         </label>
-        <a class="yt" href="https://youtu.be/5kskAsjgUc0" target="_blank" rel="noopener noreferrer">
+        <a class="yt" href="https://youtu.be/jlxYMKXpS_c" target="_blank" rel="noopener noreferrer">
           <svg viewBox="0 0 24 24" fill="currentColor"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8ZM9.6 15.6V8.4L16 12l-6.4 3.6Z"/></svg>
           YouTube
         </a>
@@ -154,7 +154,7 @@
   <div class="note">Created for educational purposes only — not for selling Booming Bulls content.</div>
 </main>
 
-<audio id="audio" preload="metadata" src="https://www.modelscope.ai/api/v1/datasets/navmansh/atlas-cache-edge-235/repo?Revision=master&FilePath=Booming%20Bulls%20Theme%20Music%20%5B5kskAsjgUc0%5D.mp3"></audio>
+<audio id="audio" preload="metadata" src="https://www.modelscope.ai/api/v1/datasets/navmansh/tensor-bay-prime-204/repo?Revision=master&FilePath=CP2%20%5BjlxYMKXpS_c%5D.mp4"></audio>
 
 <script>
 (function () {
@@ -171,7 +171,7 @@
     s = Math.max(0, Math.floor(s));
     return Math.floor(s / 60) + ':' + String(s % 60).padStart(2, '0');
   }
-  function length() { return isFinite(audio.duration) && audio.duration > 0 ? audio.duration : 60; }
+  function length() { return isFinite(audio.duration) && audio.duration > 0 ? audio.duration : 115; }
   function render() {
     var pct = audio.currentTime / length() * 100;
     fill.style.width = pct + '%';
