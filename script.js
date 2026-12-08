@@ -61,7 +61,9 @@ const FULL = "Learn the fundamentals of technical analysis and stock market trad
       ['10','How to Grow a Small Account?','3:59','Learn how to grow a small trading account with disciplined risk management.','video-oaadkc2i1we.html','https://www.modelscope.ai/api/v1/datasets/navmansh/vertex-drift-core-634/repo?Revision=master&FilePath=oaADkC2i1wE.jpg'],
       ['11','How to select Stocks for Trading?','20:38','Learn how to select stocks for trading with a clear process.','video-gm3s0zg1twm.html','https://www.modelscope.ai/api/v1/datasets/navmansh/vertex-drift-core-634/repo?Revision=master&FilePath=GM3S0Zg1twM.jpg'],
       ['12','How to Start Trading for Students in 2025!','33:31','Learn how students can start trading with the right mindset and plan.','video-hqxoztc2seu.html','https://www.modelscope.ai/api/v1/datasets/navmansh/vertex-drift-core-634/repo?Revision=master&FilePath=hqXoZtC2sEU.jpg'],
-      ['13','Beginner Trading Questions - Answered!','11:07','Get answers to the most common beginner trading questions.','video-seyd92lv2p0.html','https://www.modelscope.ai/api/v1/datasets/navmansh/vertex-drift-core-634/repo?Revision=master&FilePath=SEYD92Lv2p0.jpg']
+      ['13','Beginner Trading Questions - Answered!','11:07','Get answers to the most common beginner trading questions.','video-seyd92lv2p0.html','https://www.modelscope.ai/api/v1/datasets/navmansh/vertex-drift-core-634/repo?Revision=master&FilePath=SEYD92Lv2p0.jpg'],
+      ['14','Trading for Beginners - Answers to Your Top Questions!','17:03','Get answers to the top questions every beginner trader has.','video--cprtooz6q4.html','https://www.modelscope.ai/api/v1/datasets/navmansh/vertex-drift-core-634/repo?Revision=master&FilePath=-CprTOoz6Q4.jpg'],
+      ['15','Start STOCK MARKET TRADING in 2026! || Stock Market Course','16:55','Learn how to start stock market trading in 2026 with a clear course.','video-jfn15q62jqo.html','https://www.modelscope.ai/api/v1/datasets/navmansh/vertex-drift-core-634/repo?Revision=master&FilePath=Jfn15q62JQo.jpg']
     ],
     3: [
       ['1','Naya Pradhan','38m','A new pradhan is elected and Abhishek worries about his job security…'],
