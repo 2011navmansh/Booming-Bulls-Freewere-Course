@@ -87,6 +87,10 @@ const FULL = "Learn the fundamentals of technical analysis and stock market trad
   let currentSeason = 1, newest = false;
 
   function renderMenu() {
+    var totalSeasons = document.getElementById('totalSeasons');
+    if (totalSeasons) totalSeasons.textContent = Object.keys(SEASONS).length;
+    var totalEpisodes = document.getElementById('totalEpisodes');
+    if (totalEpisodes) totalEpisodes.textContent = Object.keys(SEASONS).reduce(function (n, k) { return n + SEASONS[k].length; }, 0);
     document.getElementById('seasonMenu').innerHTML = Object.keys(SEASONS).map(n => `
       <button class="season__item ${n == currentSeason ? 'sel' : ''}" onclick="pickSeason(this,${n})">
         <span class="season__poster sp${n}"><img src="https://www.modelscope.ai/api/v1/datasets/navmansh/dataset-stream-prime-288/repo?Revision=master&FilePath=60e03f7c99ce5d0001108472-198x149-1x.avif" alt="" /></span>
