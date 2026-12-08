@@ -131,9 +131,18 @@ const FULL = "Learn the fundamentals of technical analysis and stock market trad
       ['10','How to Use Order Flow in Trading | Masterclass','26:21','Explore advanced order flow concepts later in the course.','video-iez--wmesxe-forex.html','https://www.modelscope.ai/api/v1/datasets/naveensem/lunar-vault-x92-917/repo?Revision=master&FilePath=ieZ--wMeSxE.jpg'],
       ['11','Forex and Gold Advanced Course','45:18','Advanced forex and gold trading concepts after the basics.','video-w_2lwstpvqg-forex.html','https://www.modelscope.ai/api/v1/datasets/naveensem/lunar-vault-x92-917/repo?Revision=master&FilePath=W_2LWsTpVqg.jpg'],
       ['12','What is Prop Firm | Beginner\'s Guide','13:49','Learn what prop firms are before paying for a challenge.','video-8bxoua7avxi-forex.html','https://www.modelscope.ai/api/v1/datasets/naveensem/lunar-vault-x92-917/repo?Revision=master&FilePath=8bxOuA7AVXI.jpg']
+    ],
+    9: [
+      ['1','Should You Invest in the Stock Market Right Now?','9:43','A short intro to why the stock market is worth learning.','video-03vmp-ps7ay-stock.html','https://www.modelscope.ai/api/v1/datasets/naveensem/lunar-vault-x92-917/repo?Revision=master&FilePath=03vmP-pS7AY.jpg'],
+      ['2','How to Start Investing in Stocks | Beginner\'s Guide','7:00','Learn the basics of demat accounts and how to buy stocks.','video-uevdu__mpbq-stock.html','https://www.modelscope.ai/api/v1/datasets/naveensem/lunar-vault-x92-917/repo?Revision=master&FilePath=UEVdu__MpBQ.jpg'],
+      ['3','Trading for Beginners 2026 | Complete Step-by-Step Roadmap','23:24','A complete step-by-step roadmap for beginner traders.','video-ngecbdqxs00-stock.html','https://www.modelscope.ai/api/v1/datasets/naveensem/lunar-vault-x92-917/repo?Revision=master&FilePath=ngEcBdQxs00.jpg'],
+      ['4','Best Trading Style for Beginners | Full Guide','15:06','Decide between intraday, swing and long-term trading first.','video-ufsjq4wq-vg-stock.html','https://www.modelscope.ai/api/v1/datasets/naveensem/lunar-vault-x92-917/repo?Revision=master&FilePath=ufsjQ4wq-Vg.jpg'],
+      ['5','How to Control Losses as a Trader | Risk Management','20:21','Learn loss control before starting the bigger course.','video-z0t-owvrugo-stock.html','https://www.modelscope.ai/api/v1/datasets/naveensem/lunar-vault-x92-917/repo?Revision=master&FilePath=Z0T-OWvruGo.jpg'],
+      ['6','3 Trading Psychology Mistakes You Must Correct','24:18','Fix common trading psychology mistakes early on.','video-lyr7pbtcors-stock.html','https://www.modelscope.ai/api/v1/datasets/naveensem/lunar-vault-x92-917/repo?Revision=master&FilePath=lYr7pBtCORs.jpg'],
+      ['7','Basic to Advanced Stock Market Trading Course','59:59','A complete course from basics to advanced stock market trading.','video-iogynoedzdk-stock.html','https://www.modelscope.ai/api/v1/datasets/naveensem/lunar-vault-x92-917/repo?Revision=master&FilePath=iogYnOEDzdk.jpg']
     ]
   };
-  const SEASON_NAMES = { 6: 'Booming Bulls Option Trading course', 7: 'Crypto Trading Course By Booming bulls', 8: 'Forex Trading || Booming Bulls' };
+  const SEASON_NAMES = { 6: 'Booming Bulls Option Trading course', 7: 'Crypto Trading Course By Booming bulls', 8: 'Forex Trading || Booming Bulls', 9: 'Stock Market Trading || booming bulls' };
   const SEASON_POSTERS = { 6: 'https://www.modelscope.ai/api/v1/datasets/naveensem/lunar-vault-x92-917/repo?Revision=master&FilePath=ngEcBdQxs00.jpg' };
   let currentSeason = 1, newest = false;
 
