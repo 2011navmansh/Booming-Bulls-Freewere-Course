@@ -101,7 +101,8 @@ const FULL = "Learn the fundamentals of technical analysis and stock market trad
     6: [
       ['1','Trading for Beginners 2026 || Complete Step-by-Step Roadmap','23:24','Learn a complete step-by-step roadmap for beginner traders in 2026.','video-ngecbdqxs00-opt.html','https://www.modelscope.ai/api/v1/datasets/naveensem/lunar-vault-x92-917/repo?Revision=master&FilePath=ngEcBdQxs00.jpg'],
       ['2','How to Start Options Trading in 2026','50:06','Learn how to start options trading in 2026 with a clear beginner-friendly approach.','video-yyo7xsf8ris.html','https://www.modelscope.ai/api/v1/datasets/naveensem/lunar-vault-x92-917/repo?Revision=master&FilePath=YYO7xSF8Ris.jpg'],
-      ['3','How to Read Charts Like a Professional Trader','52:11','Learn how to read charts like a professional trader and make better trading decisions.','video-mb0ae9yypg.html','https://www.modelscope.ai/api/v1/datasets/naveensem/lunar-vault-x92-917/repo?Revision=master&FilePath=mb0AeY9YyPg.jpg']
+      ['3','How to Read Charts Like a Professional Trader','52:11','Learn how to read charts like a professional trader and make better trading decisions.','video-mb0ae9yypg.html','https://www.modelscope.ai/api/v1/datasets/naveensem/lunar-vault-x92-917/repo?Revision=master&FilePath=mb0AeY9YyPg.jpg'],
+      ['4','How to Control Losses as a Trader | Risk Management','20:21','Learn how to control losses and manage risk to protect your trading capital.','video-z0towvrugo.html','https://www.modelscope.ai/api/v1/datasets/naveensem/lunar-vault-x92-917/repo?Revision=master&FilePath=Z0T-OWvruGo.jpg']
     ]
   };
   const SEASON_NAMES = { 6: 'Booming Bulls Option Trading course' };
