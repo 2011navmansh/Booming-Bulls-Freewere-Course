@@ -99,7 +99,9 @@ const FULL = "Learn the fundamentals of technical analysis and stock market trad
       ['1','Naya Adhyay','42m','A new chapter begins in Phulera as Abhishek faces a fresh set of challenges…']
     ],
     6: [
-      ['1','Trading for Beginners 2026 || Complete Step-by-Step Roadmap','23:24','Learn a complete step-by-step roadmap for beginner traders in 2026.','video-ngecbdqxs00-opt.html','https://www.modelscope.ai/api/v1/datasets/naveensem/lunar-vault-x92-917/repo?Revision=master&FilePath=ngEcBdQxs00.jpg']
+      ['1','Trading for Beginners 2026 || Complete Step-by-Step Roadmap','23:24','Learn a complete step-by-step roadmap for beginner traders in 2026.','video-ngecbdqxs00-opt.html','https://www.modelscope.ai/api/v1/datasets/naveensem/lunar-vault-x92-917/repo?Revision=master&FilePath=ngEcBdQxs00.jpg'],
+      ['2','How to Start Options Trading in 2026','50:06','Learn how to start options trading in 2026 with a clear beginner-friendly approach.','video-yyo7xsf8ris.html','https://www.modelscope.ai/api/v1/datasets/naveensem/lunar-vault-x92-917/repo?Revision=master&FilePath=YYO7xSF8Ris.jpg'],
+      ['3','How to Read Charts Like a Professional Trader','52:11','Learn how to read charts like a professional trader and make better trading decisions.','video-mb0ae9yypg.html','https://www.modelscope.ai/api/v1/datasets/naveensem/lunar-vault-x92-917/repo?Revision=master&FilePath=mb0AeY9YyPg.jpg']
     ]
   };
   const SEASON_NAMES = { 6: 'Booming Bulls Option Trading course' };
