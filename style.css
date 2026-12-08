@@ -350,8 +350,25 @@ html { font-size: calc(100vw / 1920); scroll-behavior: smooth; }
   }
 
   @media (max-width: 760px) {
-    html { font-size: calc(100vw / 900); }
+    html { font-size: calc(100vw / 420); }
     .card, .prime { display: none; }
-    .info { width: 80%; }
-    .lower { padding: 0 40rem; }
+    .hero { height: 760rem; }
+    .info { left: 22rem; top: 250rem; width: calc(100% - 44rem); }
+    .info h1 { font-size: 34rem; letter-spacing: -.8rem; }
+    .genre { font-size: 15rem; margin-bottom: 18rem; }
+    .creators, .desc { font-size: 14rem; }
+    .meta { font-size: 13rem; gap: 10rem; flex-wrap: wrap; }
+    .season { left: 22rem; bottom: 26rem; }
+    .season__btn { font-size: 20rem; }
+    .season__menu { width: calc(100vw - 44rem); max-height: 62vh; }
+    .toolbar { left: 22rem; right: 22rem; bottom: 20rem; justify-content: space-between; }
+    .epsearch { width: 62%; }
+    .pill { padding: 0 12rem; font-size: 12rem; }
+    .lower { padding: 34rem 20rem 60rem; margin-top: 0; }
+    .episodes { gap: 14rem; }
+    .ep { flex: 0 0 220rem; width: 220rem; }
+    .ep__thumb { height: 130rem; }
+    .ep-arrow { display: none; }
+    .cast__row { flex-wrap: wrap; gap: 18rem; }
+    .footer { padding: 30rem 20rem; }
   }

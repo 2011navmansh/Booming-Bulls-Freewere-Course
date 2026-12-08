@@ -550,3 +550,30 @@ body.ui-hidden .ep-panel { opacity: 0; visibility: hidden; pointer-events: none;
 .ep-card__badge, .detail-ep__badge, .detail-ep__time, .detail-ep__playing { border-radius: 8px; }
 .about-stat span { color: rgba(255,255,255,.85); }
 
+@media (max-width: 700px) {
+  .title-block { top: 70px; }
+  .title-block p { font-size: 10px; }
+  .idle-overlay { left: 16px; top: 42%; width: 78%; }
+  .idle-overlay__desc { font-size: 12px; }
+  .ep-panel { left: 10px; right: 10px; bottom: 92px; }
+  .ep-panel__body { padding: 0 10px; }
+  .ep-panel__head { font-size: 12px; }
+  .ep-card { flex: 0 0 196px; width: 196px; }
+  .ep-panel__arrow { display: none; }
+  .controls { padding: 10px 12px 14px; flex-wrap: wrap; }
+  .controls__left, .controls__right { gap: 4px; }
+  .settings-btn, .ctrl { width: 34px; height: 34px; }
+  .time { font-size: 10px; }
+  .yt-btn { font-size: 10px; padding: 6px 8px; }
+  .detail-modal__inner { width: 100vw; height: 100vh; max-height: 100vh; border-radius: 0; }
+  .detail-modal__hero { height: 220px; }
+  .detail-modal__hero-title { left: 18px; bottom: 18px; font-size: 24px; }
+  .detail-modal__body { padding: 0 18px 26px; }
+  .detail-modal__actions { flex-wrap: wrap; }
+  .detail-modal__grid { grid-template-columns: 1fr; gap: 18px; }
+  .detail-eps { gap: 10px; }
+  .detail-ep { flex: 0 0 180px; width: 180px; }
+  .about-modal__inner { width: calc(100vw - 24px); }
+  .toast { left: 12px; right: 12px; width: auto; }
+}
+
