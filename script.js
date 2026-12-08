@@ -107,9 +107,10 @@ const FULL = "Learn the fundamentals of technical analysis and stock market trad
       ['6','How to Use VWAP for Intraday Trading','6:51','Learn how to use VWAP to time intraday trades and read market trends.','video-t04vdiuag4w.html','https://www.modelscope.ai/api/v1/datasets/naveensem/lunar-vault-x92-917/repo?Revision=master&FilePath=T04vDiuAG4w.jpg'],
       ['7','Best Nifty Intraday Trading Strategy','8:26','Learn a beginner-friendly intraday trading strategy for Nifty.','video-itwmiqyljg.html','https://www.modelscope.ai/api/v1/datasets/naveensem/lunar-vault-x92-917/repo?Revision=master&FilePath=iTWMIaqYLJg.jpg'],
       ['8','Nifty Options Live Trading Example','15:20','Watch a live Nifty options trading example with real trade setups.','video-eep21kg73ja.html','https://www.modelscope.ai/api/v1/datasets/naveensem/lunar-vault-x92-917/repo?Revision=master&FilePath=eep21kG73jA.jpg']
-    ]
+    ],
+    7: []
   };
-  const SEASON_NAMES = { 6: 'Booming Bulls Option Trading course' };
+  const SEASON_NAMES = { 6: 'Booming Bulls Option Trading course', 7: 'Crypto Trading Course By Booming bulls' };
   const SEASON_POSTERS = { 6: 'https://www.modelscope.ai/api/v1/datasets/naveensem/lunar-vault-x92-917/repo?Revision=master&FilePath=ngEcBdQxs00.jpg' };
   let currentSeason = 1, newest = false;
 
@@ -131,7 +132,7 @@ const FULL = "Learn the fundamentals of technical analysis and stock market trad
     document.getElementById('seasonMenu').innerHTML = Object.keys(SEASONS).map(n => `
       <button class="season__item ${n == currentSeason ? 'sel' : ''}" onclick="pickSeason(this,${n})">
         <span class="season__poster sp${n}"><img src="${SEASON_POSTERS[n] || 'https://www.modelscope.ai/api/v1/datasets/navmansh/dataset-stream-prime-288/repo?Revision=master&FilePath=60e03f7c99ce5d0001108472-198x149-1x.avif'}" alt="" /></span>
-        <span class="season__text"><span class="season__name">${SEASON_NAMES[n] || ("Season " + n)}</span><span class="season__count">${SEASONS[n].length} ${SEASONS[n].length === 1 ? 'episode' : 'episodes'}</span></span>
+        <span class="season__text"><span class="season__name">${SEASON_NAMES[n] || ("Season " + n)}</span><span class="season__count">${SEASONS[n].length ? (SEASONS[n].length + ' ' + (SEASONS[n].length === 1 ? 'episode' : 'episodes')) : 'Coming soon'}</span></span>
         <svg class="season__check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 4.5 4.5L19 7"/></svg>
       </button>`).join('') + `
       <button class="season__item season__song" onclick="location.href='booming-bulls-theme-song.html'">
