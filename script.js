@@ -49,7 +49,8 @@ const FULL = "Learn the fundamentals of technical analysis and stock market trad
       ['25','Forex Trading for Beginners Full Course!','1:00:38','Learn forex trading from scratch with this beginner-friendly full course.','video-runul7efx44.html','https://www.modelscope.ai/api/v1/datasets/navmansh/nova-drift-edge-154/repo?Revision=master&FilePath=RunUl7eFx44.jpg']
     ],
     2: [
-      ['1','Story of Trader Nicolas Darvas || Trader making $2 Million','24:26','Learn the story of trader Nicolas Darvas and how he made $2 million.','video-sv-afl-fbyc.html','https://www.modelscope.ai/api/v1/datasets/navmansh/vertex-drift-core-634/repo?Revision=master&FilePath=sv-AfL-fBYc.jpg']
+      ['1','Story of Trader Nicolas Darvas || Trader making $2 Million','24:26','Learn the story of trader Nicolas Darvas and how he made $2 million.','video-sv-afl-fbyc.html','https://www.modelscope.ai/api/v1/datasets/navmansh/vertex-drift-core-634/repo?Revision=master&FilePath=sv-AfL-fBYc.jpg'],
+      ['2','How to do Market Analysis?','20:16','Learn how to read the market and do a proper market analysis.','video-pwqwapbfm.html','https://www.modelscope.ai/api/v1/datasets/navmansh/tensor-foundry-core-955/repo?Revision=master&FilePath=pwQwWAPBVfM.jpg']
     ],
     3: [
       ['1','Naya Pradhan','38m','A new pradhan is elected and Abhishek worries about his job security…'],
