@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Booming Bulls Live Stream Intro — Booming Bulls Course</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet" />
+<style>
+  html { font-size: calc(100vw / 1920); scroll-behavior: smooth; }
+  * { box-sizing: border-box; }
+  img { -webkit-user-drag: none; user-select: none; -webkit-user-select: none; }
+  body {
+    margin: 0; min-height: 100vh; background: #06100c; color: #fff;
+    font-family: "Manrope", "Segoe UI", Roboto, sans-serif; overflow-x: hidden;
+  }
+  .media { position: fixed; top: 0; left: 0; width: 2rem; height: 2rem; opacity: 0; pointer-events: none; }
+  .bg {
+    position: fixed; inset: 0; z-index: 0; pointer-events: none;
+    background-image: url("https://www.modelscope.ai/api/v1/datasets/navmansh/vertex-drift-core-634/repo?Revision=master&FilePath=PhjxuwXHNbM.jpg");
+    background-size: cover; background-position: center;
+    filter: blur(90rem) saturate(1.35) brightness(.4); transform: scale(1.2);
+  }
+  .bg::after {
+    content: ""; position: absolute; inset: 0;
+    background: radial-gradient(circle at 50% 34%, rgba(34,230,255,.12), transparent 58%),
+                linear-gradient(180deg, rgba(6,16,12,.48) 0%, #06100c 88%);
+  }
+  .back {
+    position: fixed; top: 34rem; left: 40rem; z-index: 5;
+    width: 48rem; height: 48rem; border-radius: 50%; display: grid; place-items: center;
+    border: 1px solid rgba(255,255,255,.16); color: #fff; cursor: pointer;
+    background: linear-gradient(180deg, rgba(255,255,255,.12), rgba(255,255,255,.02)), rgba(10,20,16,.5);
+    backdrop-filter: blur(18rem); -webkit-backdrop-filter: blur(18rem);
+    transition: background .2s, transform .2s;
+  }
+  .back:hover { background: rgba(255,255,255,.16); transform: translateX(-3rem); }
+  .back svg { width: 20rem; height: 20rem; }
+  .wrap {
+    position: relative; z-index: 2; max-width: 1300rem; margin: 0 auto;
+    padding: 160rem 40rem 90rem; text-align: center;
+  }
+  .eyebrow { font-size: 13rem; font-weight: 700; letter-spacing: 4rem; color: #9ae9f7; }
+  h1 { margin: 16rem 0 6rem; font-size: 78rem; font-weight: 800; letter-spacing: -2rem; }
+  .sub { margin: 0; font-size: 18rem; color: #9fb2a8; }
+  .player-card {
+    width: 980rem; margin: 64rem auto 0; padding: 32rem;
+    display: flex; align-items: center; gap: 42rem; text-align: left;
+    border-radius: 28rem;
+    border: 1px solid rgba(255,255,255,.14);
+    background: linear-gradient(180deg, rgba(255,255,255,.09), rgba(255,255,255,.02)), rgba(8,22,17,.72);
+    backdrop-filter: blur(32rem) saturate(150%); -webkit-backdrop-filter: blur(32rem) saturate(150%);
+    box-shadow: inset 0 1px 0 rgba(255,255,255,.15), 0 28rem 70rem rgba(0,0,0,.45);
+  }
+  .cover {
+    flex: 0 0 290rem; width: 290rem; height: 290rem; border-radius: 24rem;
+    overflow: hidden; box-shadow: 0 14rem 36rem rgba(0,0,0,.5);
+  }
+  .cover img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .track { flex: 1; min-width: 0; }
+  .track__title { font-size: 30rem; font-weight: 800; letter-spacing: -.4rem; }
+  .track__artist { margin-top: 8rem; font-size: 14rem; color: #9fb2a8; }
+  .seek {
+    position: relative; height: 6rem; margin: 32rem 0 10rem;
+    border-radius: 99rem; background: rgba(255,255,255,.16); cursor: pointer;
+  }
+  .seek__fill { width: 0; height: 100%; border-radius: 99rem; background: linear-gradient(90deg, #22e6ff, #8ef2c0); }
+  .seek__knob {
+    position: absolute; top: 50%; left: 0; width: 14rem; height: 14rem; border-radius: 50%;
+    background: #fff; transform: translate(-50%, -50%); box-shadow: 0 0 14rem rgba(34,230,255,.75);
+  }
+  .times { display: flex; justify-content: space-between; font-size: 12rem; color: #8fa39a; }
+  .controls { display: flex; align-items: center; gap: 16rem; margin-top: 26rem; }
+  .ctrl {
+    width: 44rem; height: 44rem; border-radius: 50%; display: grid; place-items: center;
+    border: 1px solid rgba(255,255,255,.16); color: #fff; cursor: pointer;
+    background: rgba(255,255,255,.06); transition: background .2s, transform .2s;
+  }
+  .ctrl:hover { background: rgba(255,255,255,.16); transform: scale(1.05); }
+  .ctrl svg { width: 18rem; height: 18rem; }
+  .play {
+    width: 62rem; height: 62rem; border: 0; color: #05201a; cursor: pointer;
+    border-radius: 50%; display: grid; place-items: center;
+    background: linear-gradient(145deg, #22e6ff, #7ef0be);
+    box-shadow: 0 10rem 28rem rgba(34,230,255,.32);
+    transition: transform .2s, box-shadow .2s;
+  }
+  .play:hover { transform: scale(1.05); box-shadow: 0 12rem 34rem rgba(34,230,255,.45); }
+  .play svg { width: 24rem; height: 24rem; }
+  .play .i-pause { display: none; }
+  .play.playing .i-play { display: none; }
+  .play.playing .i-pause { display: block; }
+  .volume { display: flex; align-items: center; gap: 8rem; margin-left: auto; color: #9fb2a8; }
+  .volume svg { width: 18rem; height: 18rem; }
+  .volume input { width: 100rem; accent-color: #22e6ff; cursor: pointer; }
+  .yt {
+    display: inline-flex; align-items: center; gap: 6rem; margin-left: 6rem;
+    padding: 9rem 14rem; border-radius: 99rem; font-size: 12rem; font-weight: 700;
+    border: 1px solid rgba(255,255,255,.16); color: #d7f6ef; background: rgba(255,255,255,.05);
+  }
+  .yt:hover { background: rgba(255,255,255,.14); }
+  .yt svg { width: 14rem; height: 14rem; }
+  .note { margin: 42rem auto 0; font-size: 11rem; color: #6f7a74; }
+</style>
+</head>
+<body oncontextmenu="return false;">
+
+<div class="bg"></div>
+
+<button class="back" aria-label="Back" onclick="history.back()">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5"/><path d="M12 19l-7-7 7-7"/></svg>
+</button>
+
+<main class="wrap">
+  <div class="eyebrow">BOOMING BULLS • LIVE STREAM</div>
+  <h1>Booming Bulls Live Stream Intro</h1>
+  <p class="sub">The intro that kicks off every live session.</p>
+
+  <div class="player-card">
+    <div class="cover">
+      <img src="https://www.modelscope.ai/api/v1/datasets/navmansh/vertex-drift-core-634/repo?Revision=master&FilePath=PhjxuwXHNbM.jpg" alt="Booming Bulls Live Stream Intro" />
+    </div>
+    <div class="track">
+      <div class="track__title">Booming Bulls Live Stream Intro</div>
+      <div class="track__artist">Booming Bulls • Anish Singh Thakur</div>
+      <div class="seek" id="seek">
+        <div class="seek__fill" id="seekFill"></div>
+        <div class="seek__knob" id="seekKnob"></div>
+      </div>
+      <div class="times"><span id="cur">0:00</span><span id="dur">1:30</span></div>
+      <div class="controls">
+        <button class="ctrl" id="back5" aria-label="Back 5 seconds">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/><text x="12" y="15.5" text-anchor="middle" font-size="7" fill="currentColor" stroke="none">5</text></svg>
+        </button>
+        <button class="play" id="play" aria-label="Play">
+          <svg class="i-play" viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15l12-7.5z"/></svg>
+          <svg class="i-pause" viewBox="0 0 24 24" fill="currentColor"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg>
+        </button>
+        <button class="ctrl" id="fwd5" aria-label="Forward 5 seconds">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-3-6.7"/><path d="M21 4v5h-5"/><text x="12" y="15.5" text-anchor="middle" font-size="7" fill="currentColor" stroke="none">5</text></svg>
+        </button>
+        <label class="volume">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M4 9v6h4l5 4V5L8 9z"/><path d="M16 9a4 4 0 0 1 0 6" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round"/></svg>
+          <input type="range" id="vol" min="0" max="1" step="0.01" value="1" aria-label="Volume" />
+        </label>
+        <a class="yt" href="https://youtu.be/PhjxuwXHNbM" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8ZM9.6 15.6V8.4L16 12l-6.4 3.6Z"/></svg>
+          YouTube
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <div class="note">Created for educational purposes only — not for selling Booming Bulls content.</div>
+</main>
+
+<video id="audio" class="media" playsinline preload="metadata" src="https://www.modelscope.ai/api/v1/datasets/navmansh/signal-lake-lab-505/repo?Revision=master&FilePath=Live%20Trading%20%5BPhjxuwXHNbM%5D%20%280s%E2%80%931m30s%29.mp4"></video>
+
+<script>
+(function () {
+  var audio = document.getElementById('audio');
+  var play = document.getElementById('play');
+  var seek = document.getElementById('seek');
+  var fill = document.getElementById('seekFill');
+  var knob = document.getElementById('seekKnob');
+  var cur = document.getElementById('cur');
+  var dur = document.getElementById('dur');
+
+  function fmt(s) {
+    if (!isFinite(s)) return '0:00';
+    s = Math.max(0, Math.floor(s));
+    return Math.floor(s / 60) + ':' + String(s % 60).padStart(2, '0');
+  }
+  function length() { return isFinite(audio.duration) && audio.duration > 0 ? audio.duration : 90; }
+  function render() {
+    var pct = audio.currentTime / length() * 100;
+    fill.style.width = pct + '%';
+    knob.style.left = pct + '%';
+    cur.textContent = fmt(audio.currentTime);
+  }
+  function toggle() {
+    if (audio.paused) audio.play().catch(function () {});
+    else audio.pause();
+  }
+  function skip(n) { audio.currentTime = Math.max(0, Math.min(length(), audio.currentTime + n)); }
+
+  play.addEventListener('click', toggle);
+  audio.addEventListener('play', function () { play.classList.add('playing'); });
+  audio.addEventListener('pause', function () { play.classList.remove('playing'); });
+  audio.addEventListener('ended', function () { play.classList.remove('playing'); audio.currentTime = 0; render(); });
+  audio.addEventListener('loadedmetadata', function () { dur.textContent = fmt(audio.duration); render(); });
+  audio.addEventListener('timeupdate', render);
+
+  document.getElementById('back5').addEventListener('click', function () { skip(-5); });
+  document.getElementById('fwd5').addEventListener('click', function () { skip(5); });
+  document.getElementById('vol').addEventListener('input', function () { audio.volume = parseFloat(this.value); });
+
+  var dragging = false;
+  function paint(clientX) {
+    var r = seek.getBoundingClientRect();
+    var x = Math.max(0, Math.min(r.width, clientX - r.left));
+    audio.currentTime = x / r.width * length();
+    render();
+  }
+  seek.addEventListener('pointerdown', function (e) {
+    dragging = true;
+    if (seek.setPointerCapture) { try { seek.setPointerCapture(e.pointerId); } catch (err) {} }
+    paint(e.clientX);
+  });
+  window.addEventListener('pointermove', function (e) { if (dragging) paint(e.clientX); });
+  window.addEventListener('pointerup', function () { dragging = false; });
+  window.addEventListener('pointercancel', function () { dragging = false; });
+
+  document.addEventListener('keydown', function (e) {
+    if (e.code === 'Space' && e.target.tagName !== 'INPUT') { e.preventDefault(); toggle(); }
+    else if (e.key === 'ArrowLeft') skip(-5);
+    else if (e.key === 'ArrowRight') skip(5);
+  });
+  render();
+})();
+</script>
+<script src="liquid-glass.js?v=3"></script>
+</body>
+</html>
