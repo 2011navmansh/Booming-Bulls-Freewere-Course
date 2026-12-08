@@ -73,8 +73,8 @@ const FULL = "Learn the fundamentals of technical analysis and stock market trad
       ['22','Triangle Breakout Setup || Technical Setup','7:18','Learn how to identify and trade a triangle breakout setup.','video-_krohbfzk3i.html','https://www.modelscope.ai/api/v1/datasets/navmansh/vertex-drift-core-634/repo?Revision=master&FilePath=_kRoHbfzK3I.jpg'],
       ['23','Fake Retest Breakout || Technical Setup','6:44','Learn how to spot a fake retest breakout and avoid the trap.','video-a2mppv6qk_4.html','https://www.modelscope.ai/api/v1/datasets/navmansh/vertex-drift-core-634/repo?Revision=master&FilePath=a2mPpV6qK_4.jpg'],
       ['24','Symmetrical Triangle Breakout || Technical Setup','8:55','Learn how to trade a symmetrical triangle breakout setup.','video-ooilogjzudq.html','https://www.modelscope.ai/api/v1/datasets/navmansh/vertex-drift-core-634/repo?Revision=master&FilePath=OoilOgjzUdQ.jpg'],
-      ['24','Symmetrical Triangle Breakout || Technical Setup','8:55','Learn how to trade a symmetrical triangle breakout setup.','video-ooilogjzudq.html','https://www.modelscope.ai/api/v1/datasets/navmansh/vertex-drift-core-634/repo?Revision=master&FilePath=OoilOgjzUdQ.jpg'],
-      ['25','Nifty Flag & Pole Breakout || Technical Series','7:48','Learn the Nifty flag and pole breakout pattern with live examples.','video-zm9emzopbi0.html','https://www.modelscope.ai/api/v1/datasets/navmansh/vertex-drift-core-634/repo?Revision=master&FilePath=zm9emzopBi0.jpg']
+      ['25','Nifty Flag & Pole Breakout || Technical Series','7:48','Learn the Nifty flag and pole breakout pattern with live examples.','video-zm9emzopbi0.html','https://www.modelscope.ai/api/v1/datasets/navmansh/vertex-drift-core-634/repo?Revision=master&FilePath=zm9emzopBi0.jpg'],
+      ['26','Best Price Action FOREX Setups','29:02','Learn practical price action setups for FOREX trading.','video-a-vaxig4gzc.html','https://www.modelscope.ai/api/v1/datasets/navmansh/vertex-drift-core-634/repo?Revision=master&FilePath=a-VAXIg4gZc.jpg']
     ],
     3: [
       ['1','Naya Pradhan','38m','A new pradhan is elected and Abhishek worries about his job security…'],
