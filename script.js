@@ -67,7 +67,8 @@ const FULL = "Learn the fundamentals of technical analysis and stock market trad
       ['16','How to Start Trading in 2026? - In dubbed','30:07','Learn how to start trading in 2026 with dubbed explanations.','video-ty1j-dztm-q.html','https://www.modelscope.ai/api/v1/datasets/navmansh/vertex-drift-core-634/repo?Revision=master&FilePath=tY1j-dZtm-Q.jpg'],
       ['17','Trading for Beginners 2026 || Complete Step-by-Step Roadmap','23:24','Follow a complete step-by-step roadmap for beginner traders in 2026.','video-ngecbdqxs00.html','https://www.modelscope.ai/api/v1/datasets/navmansh/vertex-drift-core-634/repo?Revision=master&FilePath=ngEcBdQxs00.jpg'],
       ['18','How to Start Investing in Stocks || Beginner’s Guide','7:00','Learn how to start investing in stocks with this beginner guide.','video-uevdu__mpbq.html','https://www.modelscope.ai/api/v1/datasets/navmansh/vertex-drift-core-634/repo?Revision=master&FilePath=UEVdu__MpBQ.jpg'],
-      ['19','Best Trading Style for Beginners? || Full Guide','15:06','Learn which trading style suits beginners and how to pick one.','video-ufsjq4wq-vg.html','https://www.modelscope.ai/api/v1/datasets/navmansh/vertex-drift-core-634/repo?Revision=master&FilePath=ufsjQ4wq-Vg.jpg']
+      ['19','Best Trading Style for Beginners? || Full Guide','15:06','Learn which trading style suits beginners and how to pick one.','video-ufsjq4wq-vg.html','https://www.modelscope.ai/api/v1/datasets/navmansh/vertex-drift-core-634/repo?Revision=master&FilePath=ufsjQ4wq-Vg.jpg'],
+      ['20','Flag And Pole Pattern In Gold?','9:03','Learn how to spot and trade the flag and pole pattern in gold.','video-5xtdto4vpzw.html','https://www.modelscope.ai/api/v1/datasets/navmansh/vertex-drift-core-634/repo?Revision=master&FilePath=5XTDTo4VPZw.jpg']
     ],
     3: [
       ['1','Naya Pradhan','38m','A new pradhan is elected and Abhishek worries about his job security…'],
