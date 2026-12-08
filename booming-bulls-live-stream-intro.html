@@ -15,7 +15,7 @@
     margin: 0; min-height: 100vh; background: #06100c; color: #fff;
     font-family: "Manrope", "Segoe UI", Roboto, sans-serif; overflow-x: hidden;
   }
-  .media { position: fixed; top: 0; left: 0; width: 2rem; height: 2rem; opacity: 0; pointer-events: none; }
+  .media { width: 100%; aspect-ratio: 16/9; display: block; border-radius: 18rem; background: #000; }
   .bg {
     position: fixed; inset: 0; z-index: 0; pointer-events: none;
     background-image: url("https://www.modelscope.ai/api/v1/datasets/navmansh/vertex-drift-core-634/repo?Revision=master&FilePath=PhjxuwXHNbM.jpg");
@@ -45,8 +45,8 @@
   h1 { margin: 16rem 0 6rem; font-size: 78rem; font-weight: 800; letter-spacing: -2rem; }
   .sub { margin: 0; font-size: 18rem; color: #9fb2a8; }
   .player-card {
-    width: 980rem; margin: 64rem auto 0; padding: 32rem;
-    display: flex; align-items: center; gap: 42rem; text-align: left;
+    width: min(980rem, 92vw); margin: 64rem auto 0; padding: 32rem;
+    text-align: left;
     border-radius: 28rem;
     border: 1px solid rgba(255,255,255,.14);
     background: linear-gradient(180deg, rgba(255,255,255,.09), rgba(255,255,255,.02)), rgba(8,22,17,.72);
@@ -118,38 +118,7 @@
   <p class="sub">The intro that kicks off every live session.</p>
 
   <div class="player-card">
-    <div class="cover">
-      <img src="https://www.modelscope.ai/api/v1/datasets/navmansh/vertex-drift-core-634/repo?Revision=master&FilePath=PhjxuwXHNbM.jpg" alt="Booming Bulls Live Stream Intro" />
-    </div>
-    <div class="track">
-      <div class="track__title">Booming Bulls Live Stream Intro</div>
-      <div class="track__artist">Booming Bulls • Anish Singh Thakur</div>
-      <div class="seek" id="seek">
-        <div class="seek__fill" id="seekFill"></div>
-        <div class="seek__knob" id="seekKnob"></div>
-      </div>
-      <div class="times"><span id="cur">0:00</span><span id="dur">1:30</span></div>
-      <div class="controls">
-        <button class="ctrl" id="back5" aria-label="Back 5 seconds">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/><text x="12" y="15.5" text-anchor="middle" font-size="7" fill="currentColor" stroke="none">5</text></svg>
-        </button>
-        <button class="play" id="play" aria-label="Play">
-          <svg class="i-play" viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15l12-7.5z"/></svg>
-          <svg class="i-pause" viewBox="0 0 24 24" fill="currentColor"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg>
-        </button>
-        <button class="ctrl" id="fwd5" aria-label="Forward 5 seconds">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-3-6.7"/><path d="M21 4v5h-5"/><text x="12" y="15.5" text-anchor="middle" font-size="7" fill="currentColor" stroke="none">5</text></svg>
-        </button>
-        <label class="volume">
-          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M4 9v6h4l5 4V5L8 9z"/><path d="M16 9a4 4 0 0 1 0 6" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round"/></svg>
-          <input type="range" id="vol" min="0" max="1" step="0.01" value="1" aria-label="Volume" />
-        </label>
-        <a class="yt" href="https://youtu.be/PhjxuwXHNbM" target="_blank" rel="noopener noreferrer">
-          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8ZM9.6 15.6V8.4L16 12l-6.4 3.6Z"/></svg>
-          YouTube
-        </a>
-      </div>
-    </div>
+    <video id="audio" class="media" controls playsinline preload="metadata" poster="https://www.modelscope.ai/api/v1/datasets/navmansh/vertex-drift-core-634/repo?Revision=master&FilePath=PhjxuwXHNbM.jpg" src="https://www.modelscope.ai/api/v1/datasets/navmansh/signal-lake-lab-505/repo?Revision=master&FilePath=Live%20Trading%20%5BPhjxuwXHNbM%5D%20%280s%E2%80%931m30s%29.mp4"></video>
   </div>
 
   <div class="note">Created for educational purposes only — not for selling Booming Bulls content.</div>
@@ -157,69 +126,6 @@
 
 <video id="audio" class="media" playsinline preload="metadata" src="https://www.modelscope.ai/api/v1/datasets/navmansh/signal-lake-lab-505/repo?Revision=master&FilePath=Live%20Trading%20%5BPhjxuwXHNbM%5D%20%280s%E2%80%931m30s%29.mp4"></video>
 
-<script>
-(function () {
-  var audio = document.getElementById('audio');
-  var play = document.getElementById('play');
-  var seek = document.getElementById('seek');
-  var fill = document.getElementById('seekFill');
-  var knob = document.getElementById('seekKnob');
-  var cur = document.getElementById('cur');
-  var dur = document.getElementById('dur');
-
-  function fmt(s) {
-    if (!isFinite(s)) return '0:00';
-    s = Math.max(0, Math.floor(s));
-    return Math.floor(s / 60) + ':' + String(s % 60).padStart(2, '0');
-  }
-  function length() { return isFinite(audio.duration) && audio.duration > 0 ? audio.duration : 90; }
-  function render() {
-    var pct = audio.currentTime / length() * 100;
-    fill.style.width = pct + '%';
-    knob.style.left = pct + '%';
-    cur.textContent = fmt(audio.currentTime);
-  }
-  function toggle() {
-    if (audio.paused) audio.play().catch(function () {});
-    else audio.pause();
-  }
-  function skip(n) { audio.currentTime = Math.max(0, Math.min(length(), audio.currentTime + n)); }
-
-  play.addEventListener('click', toggle);
-  audio.addEventListener('play', function () { play.classList.add('playing'); });
-  audio.addEventListener('pause', function () { play.classList.remove('playing'); });
-  audio.addEventListener('ended', function () { play.classList.remove('playing'); audio.currentTime = 0; render(); });
-  audio.addEventListener('loadedmetadata', function () { dur.textContent = fmt(audio.duration); render(); });
-  audio.addEventListener('timeupdate', render);
-
-  document.getElementById('back5').addEventListener('click', function () { skip(-5); });
-  document.getElementById('fwd5').addEventListener('click', function () { skip(5); });
-  document.getElementById('vol').addEventListener('input', function () { audio.volume = parseFloat(this.value); });
-
-  var dragging = false;
-  function paint(clientX) {
-    var r = seek.getBoundingClientRect();
-    var x = Math.max(0, Math.min(r.width, clientX - r.left));
-    audio.currentTime = x / r.width * length();
-    render();
-  }
-  seek.addEventListener('pointerdown', function (e) {
-    dragging = true;
-    if (seek.setPointerCapture) { try { seek.setPointerCapture(e.pointerId); } catch (err) {} }
-    paint(e.clientX);
-  });
-  window.addEventListener('pointermove', function (e) { if (dragging) paint(e.clientX); });
-  window.addEventListener('pointerup', function () { dragging = false; });
-  window.addEventListener('pointercancel', function () { dragging = false; });
-
-  document.addEventListener('keydown', function (e) {
-    if (e.code === 'Space' && e.target.tagName !== 'INPUT') { e.preventDefault(); toggle(); }
-    else if (e.key === 'ArrowLeft') skip(-5);
-    else if (e.key === 'ArrowRight') skip(5);
-  });
-  render();
-})();
-</script>
 <script src="liquid-glass.js?v=3"></script>
 </body>
 </html>
