@@ -9,6 +9,52 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="watch.css?v=9" />
+<style>
+  .shortcut-settings {
+    position: absolute; top: 44px; left: 50%; transform: translateX(-50%); z-index: 30;
+    display: inline-flex; align-items: center; gap: 8px;
+    padding: 9px 16px; border-radius: 999px;
+    border: 1px solid rgba(255,255,255,.18);
+    background: linear-gradient(180deg, rgba(255,255,255,.13), rgba(255,255,255,.03)), rgba(10,12,16,.5);
+    backdrop-filter: blur(18px) saturate(150%); -webkit-backdrop-filter: blur(18px) saturate(150%);
+    box-shadow: inset 0 1px 0 rgba(255,255,255,.16), 0 6px 18px rgba(0,0,0,.35);
+    color: #fff; font-size: 12px; font-weight: 700; white-space: nowrap;
+    transition: background .2s, transform .2s, opacity .35s;
+  }
+  .shortcut-settings:hover { background: rgba(255,255,255,.18); transform: translateX(-50%) translateY(-2px); }
+  .shortcut-settings svg { width: 15px; height: 15px; }
+  body.ui-hidden .shortcut-settings { opacity: 0; pointer-events: none; }
+  .shortcut-modal {
+    position: fixed; inset: 0; z-index: 80; display: grid; place-items: center;
+    background: rgba(0,0,0,.62); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px);
+    opacity: 0; visibility: hidden; pointer-events: none; transition: opacity .25s ease, visibility .25s;
+  }
+  .shortcut-modal.open { opacity: 1; visibility: visible; pointer-events: auto; }
+  .shortcut-modal__card {
+    width: min(760px, 92vw); max-height: 92vh; display: flex; flex-direction: column;
+    border-radius: 20px; overflow: hidden;
+    background: linear-gradient(180deg, rgba(255,255,255,.08), rgba(255,255,255,.02)), rgba(16,18,22,.94);
+    border: 1px solid rgba(255,255,255,.16); box-shadow: 0 24px 70px rgba(0,0,0,.6);
+    transform: translateY(14px) scale(.97); transition: transform .28s cubic-bezier(.22,.61,.36,1);
+  }
+  .shortcut-modal.open .shortcut-modal__card { transform: none; }
+  .shortcut-modal__head { display: flex; align-items: center; padding: 14px 18px; border-bottom: 1px solid rgba(255,255,255,.08); font-size: 14px; }
+  .shortcut-modal__tools { display: flex; align-items: center; gap: 6px; margin-left: auto; }
+  .shortcut-modal__tool { width: 28px; height: 28px; border-radius: 8px; border: 1px solid rgba(255,255,255,.16); background: rgba(255,255,255,.07); color: #fff; display: grid; place-items: center; }
+  .shortcut-modal__tool:hover { background: rgba(255,255,255,.16); }
+  .shortcut-modal__tool svg { width: 14px; height: 14px; }
+  .shortcut-modal__zoom { min-width: 46px; border: 0; background: transparent; color: #bbb; font-size: 11px; font-weight: 700; }
+  .shortcut-modal__close { width: 30px; height: 30px; border-radius: 50%; border: 1px solid rgba(255,255,255,.16); background: rgba(255,255,255,.08); color: #fff; font-size: 20px; line-height: 1; }
+  .shortcut-modal__body { flex: 1; min-height: 0; padding: 18px; overflow: hidden; display: grid; place-items: center; background: #111; touch-action: none; }
+  .shortcut-modal__body img { display: block; max-width: 100%; max-height: 68vh; border-radius: 18px; cursor: grab; user-select: none; -webkit-user-select: none; transform-origin: center center; }
+  .shortcut-modal__body img.dragging { cursor: grabbing; }
+  .shortcut-modal__card:fullscreen { width: 100vw; height: 100vh; max-height: none; border-radius: 0; }
+  .shortcut-modal__card:fullscreen .shortcut-modal__body img { max-height: 100%; }
+  .shortcut-modal__foot { display: flex; align-items: center; gap: 12px; padding: 14px 18px; border-top: 1px solid rgba(255,255,255,.08); }
+  .shortcut-modal__hint { margin-right: auto; font-size: 11px; color: #8a8a8a; }
+  .shortcut-modal__download { display: inline-flex; align-items: center; gap: 8px; padding: 9px 16px; border-radius: 999px; background: #fff; color: #0b0b0b; font-size: 12px; font-weight: 700; text-decoration: none; }
+  .shortcut-modal__download svg { width: 14px; height: 14px; }
+</style>
 </head>
 <body oncontextmenu="return false;">
 
@@ -18,6 +64,12 @@
 
 <div class="stage" id="stage">
   <video class="video" id="video" oncontextmenu="return false;" src="https://www.modelscope.ai/api/v1/datasets/naveensem/dataset-stream-x92-130/repo?Revision=master&FilePath=(5)%20TradingView%20for%20Beginners%20__%20Complete%20Step-by-Step%20Guide%20(2026)%20%5B7kzdK0vZ38I%5D.mp4" playsinline preload="metadata"></video>
+
+  <button type="button" class="shortcut-settings" id="shortcutBtn" onclick="event.stopPropagation()" aria-label="TradingView Shortcut Keys">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .34 1.87l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06A1.7 1.7 0 0 0 15 19.4a1.7 1.7 0 0 0-1 1.55V21a2 2 0 1 1-4 0v-.05A1.7 1.7 0 0 0 9 19.4a1.7 1.7 0 0 0-1.87.34l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.7 1.7 0 0 0 4.6 15a1.7 1.7 0 0 0-1.55-1H3a2 2 0 1 1 0-4h.05A1.7 1.7 0 0 0 4.6 9a1.7 1.7 0 0 0-.34-1.87l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.7 1.7 0 0 0 9 4.6a1.7 1.7 0 0 0 1-1.55V3a2 2 0 1 1 4 0v.05A1.7 1.7 0 0 0 15 4.6a1.7 1.7 0 0 0 1.87-.34l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.7 1.7 0 0 0 19.4 9v.05a1.7 1.7 0 0 0 1.55 1H21a2 2 0 1 1 0 4h-.05a1.7 1.7 0 0 0-1.55 1Z"/></svg>
+    TradingView Shortcut Keys
+  </button>
+
 
   <div class="loader" id="loader">
     <svg class="loader__logo" viewBox="0 0 48 48" fill="currentColor" aria-hidden="true">
@@ -276,7 +328,111 @@
   </div>
 </div>
 
+<div class="shortcut-modal" id="shortcutModal" aria-hidden="true">
+  <div class="shortcut-modal__card" role="dialog" aria-modal="true" aria-label="TradingView Shortcut Keys">
+    <div class="shortcut-modal__head">
+      <b>TradingView Shortcut Keys</b>
+      <div class="shortcut-modal__tools">
+        <button class="shortcut-modal__tool" id="shortcutZoomOut" aria-label="Zoom out">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14"/></svg>
+        </button>
+        <button class="shortcut-modal__zoom" id="shortcutZoomReset" aria-label="Reset zoom">100%</button>
+        <button class="shortcut-modal__tool" id="shortcutZoomIn" aria-label="Zoom in">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
+        </button>
+        <button class="shortcut-modal__tool" id="shortcutFull" aria-label="Fullscreen">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3H3v5M16 3h5v5M8 21H3v-5M16 21h5v-5"/></svg>
+        </button>
+        <button class="shortcut-modal__close" id="shortcutClose" aria-label="Close">×</button>
+      </div>
+    </div>
+    <div class="shortcut-modal__body">
+      <img id="shortcutImage" draggable="false" src="https://www.modelscope.ai/api/v1/datasets/naveensem/lunar-vault-x92-917/repo?Revision=master&FilePath=shortkey%20keys_.png" alt="TradingView Shortcut Keys" />
+    </div>
+    <div class="shortcut-modal__foot">
+      <span class="shortcut-modal__hint">Scroll to zoom · Drag to move · Double-click to reset</span>
+      <a class="shortcut-modal__download" href="https://www.modelscope.ai/api/v1/datasets/naveensem/lunar-vault-x92-917/repo?Revision=master&FilePath=shortkey%20keys_.png" download="shortkey keys_.png">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M4 19h16"/></svg>
+        Download PNG
+      </a>
+    </div>
+  </div>
+</div>
+
 <script src="watch.js?v=8"></script>
-<script src="liquid-glass.js?v=6"></script>
+<script src="liquid-glass.js?v=7"></script>
+<script>
+(function () {
+  var btn = document.getElementById('shortcutBtn');
+  var modal = document.getElementById('shortcutModal');
+  var card = modal.querySelector('.shortcut-modal__card');
+  var close = document.getElementById('shortcutClose');
+  var img = document.getElementById('shortcutImage');
+  var zoomLabel = document.getElementById('shortcutZoomReset');
+  var scale = 1, tx = 0, ty = 0, dragging = false, startX = 0, startY = 0;
+
+  function apply() {
+    img.style.transform = 'translate(' + tx + 'px, ' + ty + 'px) scale(' + scale + ')';
+    zoomLabel.textContent = Math.round(scale * 100) + '%';
+  }
+  function setScale(value) {
+    scale = Math.min(5, Math.max(.5, value));
+    apply();
+  }
+  function reset() { scale = 1; tx = 0; ty = 0; apply(); }
+  function open() {
+    document.body.classList.remove('ui-hidden');
+    modal.classList.add('open');
+    modal.setAttribute('aria-hidden', 'false');
+    reset();
+  }
+  function hide() {
+    modal.classList.remove('open');
+    modal.setAttribute('aria-hidden', 'true');
+    if (document.fullscreenElement) document.exitFullscreen().catch(function () {});
+  }
+
+  btn.addEventListener('click', function (e) { e.stopPropagation(); open(); });
+  close.addEventListener('click', hide);
+  modal.addEventListener('click', function (e) { if (e.target === modal) hide(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') hide(); });
+
+  document.getElementById('shortcutZoomIn').addEventListener('click', function (e) { e.stopPropagation(); setScale(scale + .25); });
+  document.getElementById('shortcutZoomOut').addEventListener('click', function (e) { e.stopPropagation(); setScale(scale - .25); });
+  zoomLabel.addEventListener('click', function (e) { e.stopPropagation(); reset(); });
+  document.getElementById('shortcutFull').addEventListener('click', function (e) {
+    e.stopPropagation();
+    if (document.fullscreenElement) document.exitFullscreen();
+    else if (card.requestFullscreen) card.requestFullscreen();
+  });
+
+  img.addEventListener('wheel', function (e) {
+    e.preventDefault();
+    setScale(scale + (e.deltaY < 0 ? .15 : -.15));
+  }, { passive: false });
+  img.addEventListener('dragstart', function (e) { e.preventDefault(); });
+  img.addEventListener('pointerdown', function (e) {
+    e.preventDefault();
+    e.stopPropagation();
+    dragging = true;
+    startX = e.clientX - tx;
+    startY = e.clientY - ty;
+    img.classList.add('dragging');
+    if (img.setPointerCapture) { try { img.setPointerCapture(e.pointerId); } catch (err) {} }
+  });
+  window.addEventListener('pointermove', function (e) {
+    if (!dragging) return;
+    e.preventDefault();
+    tx = e.clientX - startX;
+    ty = e.clientY - startY;
+    apply();
+  }, { passive: false });
+  function endDrag() { dragging = false; img.classList.remove('dragging'); }
+  window.addEventListener('pointerup', endDrag);
+  window.addEventListener('pointercancel', endDrag);
+  img.addEventListener('dblclick', function (e) { e.stopPropagation(); reset(); });
+  apply();
+})();
+</script>
 </body>
 </html>

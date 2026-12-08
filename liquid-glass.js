@@ -20,9 +20,11 @@
     '.card', '.round', '.back',
     '.title-block h1', '.progress__tip', '.ctx-menu', '.ep-panel',
     '.yt-btn', '.fib-settings', '.fib-modal__card',
+    '.shortcut-settings', '.shortcut-modal__card',
     '.fib-modal__download', '.player-card',
     '.title-tip', '.time',
-    '.about-modal__head button', '.fib-modal__close', '.fib-modal__hint'
+    '.about-modal__head button', '.fib-modal__close', '.fib-modal__hint',
+    '.shortcut-modal__download', '.shortcut-modal__close', '.shortcut-modal__hint'
   ];
 
   var VERTEX = '#version 300 es\n' +
