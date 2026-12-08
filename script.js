@@ -117,9 +117,23 @@ const FULL = "Learn the fundamentals of technical analysis and stock market trad
       ['6','How to Use Liquidity in Trading | Masterclass','25:55','Understand liquidity concepts after learning the ICT basics.','video-ioboam71mua-crypto.html','https://www.modelscope.ai/api/v1/datasets/naveensem/lunar-vault-x92-917/repo?Revision=master&FilePath=IOBoaM71MUA.jpg'],
       ['7','How to Use Order Flow in Trading | Masterclass','26:21','Explore advanced order flow concepts last in the sequence.','video-iez--wmesxe-crypto.html','https://www.modelscope.ai/api/v1/datasets/naveensem/lunar-vault-x92-917/repo?Revision=master&FilePath=ieZ--wMeSxE.jpg'],
       ['8','Crypto Trading Full Course | Trade from India','51:25','A complete crypto trading course for traders from India.','video-qpbdlsiea3s-crypto.html','https://www.modelscope.ai/api/v1/datasets/naveensem/lunar-vault-x92-917/repo?Revision=master&FilePath=qPBdLsiEa3s.jpg']
+    ],
+    8: [
+      ['1','Trading for Beginners 2026 | Complete Step-by-Step Roadmap','23:24','Start with a complete step-by-step trading roadmap for beginners.','video-ngecbdqxs00-forex.html','https://www.modelscope.ai/api/v1/datasets/naveensem/lunar-vault-x92-917/repo?Revision=master&FilePath=ngEcBdQxs00.jpg'],
+      ['2','Best Trading Style for Beginners | Full Guide','15:06','Find the trading style that fits you before choosing a strategy.','video-ufsjq4wq-vg-forex.html','https://www.modelscope.ai/api/v1/datasets/naveensem/lunar-vault-x92-917/repo?Revision=master&FilePath=ufsjQ4wq-Vg.jpg'],
+      ['3','How to Read Charts Like a Professional Trader','52:11','Build a strong foundation in reading price charts like a professional.','video-mb0aey9yypg-forex.html','https://www.modelscope.ai/api/v1/datasets/naveensem/lunar-vault-x92-917/repo?Revision=master&FilePath=mb0AeY9YyPg.jpg'],
+      ['4','How to Read Trading Charts | Market Structure Explained','11:50','Learn market structure with trend, high and low explained.','video-k5tcx5y4yvi-forex.html','https://www.modelscope.ai/api/v1/datasets/naveensem/lunar-vault-x92-917/repo?Revision=master&FilePath=k5tcx5y4yVI.jpg'],
+      ['5','How to Control Losses as a Trader | Risk Management','20:21','Learn to control losses and manage risk before applying any strategy.','video-z0t-owvrugo-forex.html','https://www.modelscope.ai/api/v1/datasets/naveensem/lunar-vault-x92-917/repo?Revision=master&FilePath=Z0T-OWvruGo.jpg'],
+      ['6','3 Trading Psychology Mistakes You Must Correct','24:18','Spot and fix the common trading psychology mistakes early.','video-lyr7pbtcors-forex.html','https://www.modelscope.ai/api/v1/datasets/naveensem/lunar-vault-x92-917/repo?Revision=master&FilePath=lYr7pBtCORs.jpg'],
+      ['7','Forex Trading Full Course 2026','46:37','A complete forex trading course covering the full market base.','video-pvobytxaltw-forex.html','https://www.modelscope.ai/api/v1/datasets/naveensem/lunar-vault-x92-917/repo?Revision=master&FilePath=PvObytxaLTw.jpg'],
+      ['8','Complete ICT Trading Guide for Beginners','54:30','Learn the core concepts of ICT trading from scratch.','video-37upx6li-xe-forex.html','https://www.modelscope.ai/api/v1/datasets/naveensem/lunar-vault-x92-917/repo?Revision=master&FilePath=37uPX6Li-xE.jpg'],
+      ['9','How to Use Liquidity in Trading | Masterclass','25:55','Understand liquidity concepts after learning the ICT basics.','video-ioboam71mua-forex.html','https://www.modelscope.ai/api/v1/datasets/naveensem/lunar-vault-x92-917/repo?Revision=master&FilePath=IOBoaM71MUA.jpg'],
+      ['10','How to Use Order Flow in Trading | Masterclass','26:21','Explore advanced order flow concepts later in the course.','video-iez--wmesxe-forex.html','https://www.modelscope.ai/api/v1/datasets/naveensem/lunar-vault-x92-917/repo?Revision=master&FilePath=ieZ--wMeSxE.jpg'],
+      ['11','Forex and Gold Advanced Course','45:18','Advanced forex and gold trading concepts after the basics.','video-w_2lwstpvqg-forex.html','https://www.modelscope.ai/api/v1/datasets/naveensem/lunar-vault-x92-917/repo?Revision=master&FilePath=W_2LWsTpVqg.jpg'],
+      ['12','What is Prop Firm | Beginner\'s Guide','13:49','Learn what prop firms are before paying for a challenge.','video-8bxoua7avxi-forex.html','https://www.modelscope.ai/api/v1/datasets/naveensem/lunar-vault-x92-917/repo?Revision=master&FilePath=8bxOuA7AVXI.jpg']
     ]
   };
-  const SEASON_NAMES = { 6: 'Booming Bulls Option Trading course', 7: 'Crypto Trading Course By Booming bulls' };
+  const SEASON_NAMES = { 6: 'Booming Bulls Option Trading course', 7: 'Crypto Trading Course By Booming bulls', 8: 'Forex Trading || Booming Bulls' };
   const SEASON_POSTERS = { 6: 'https://www.modelscope.ai/api/v1/datasets/naveensem/lunar-vault-x92-917/repo?Revision=master&FilePath=ngEcBdQxs00.jpg' };
   let currentSeason = 1, newest = false;
 
