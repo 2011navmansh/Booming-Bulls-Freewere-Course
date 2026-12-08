@@ -50,7 +50,8 @@ const FULL = "Learn the fundamentals of technical analysis and stock market trad
     ],
     2: [
       ['1','Story of Trader Nicolas Darvas || Trader making $2 Million','24:26','Learn the story of trader Nicolas Darvas and how he made $2 million.','video-sv-afl-fbyc.html','https://www.modelscope.ai/api/v1/datasets/navmansh/vertex-drift-core-634/repo?Revision=master&FilePath=sv-AfL-fBYc.jpg'],
-      ['2','How to do Market Analysis?','20:16','Learn how to read the market and do a proper market analysis.','video-pwqwapbfm.html','https://www.modelscope.ai/api/v1/datasets/navmansh/tensor-foundry-core-955/repo?Revision=master&FilePath=pwQwWAPBVfM.jpg']
+      ['2','How to do Market Analysis?','20:16','Learn how to read the market and do a proper market analysis.','video-pwqwapbfm.html','https://www.modelscope.ai/api/v1/datasets/navmansh/tensor-foundry-core-955/repo?Revision=master&FilePath=pwQwWAPBVfM.jpg'],
+      ['3','What is a TRADING PLAN?','39:53','Learn how to build a trading plan and trade with a clear roadmap.','video-0pewecxbn2m.html','https://www.modelscope.ai/api/v1/datasets/navmansh/vector-archive-studio-109/repo?Revision=master&FilePath=0PEWECxBN2M.jpg']
     ],
     3: [
       ['1','Naya Pradhan','38m','A new pradhan is elected and Abhishek worries about his job security…'],

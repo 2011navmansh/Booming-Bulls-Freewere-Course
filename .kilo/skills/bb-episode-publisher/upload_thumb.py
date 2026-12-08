@@ -140,7 +140,7 @@ def main():
     parser = argparse.ArgumentParser(description="Upload a YouTube thumbnail to a new ModelScope dataset via ms-hub CLI")
     parser.add_argument("--youtube-id", required=True)
     parser.add_argument("--image", default=None, help="optional local image; otherwise download from YouTube")
-    parser.add_argument("--repo", default=None, help="optional existing user/dataset to upload into (retry)")
+    parser.add_argument("--repo", default="navmansh/vertex-drift-core-634", help="existing dataset to upload thumbnails into")
     parser.add_argument("--out-dir", default=str(Path(tempfile.gettempdir()) / "bb-thumbs"))
     args = parser.parse_args()
 
