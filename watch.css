@@ -383,7 +383,8 @@ body.ui-hidden .ep-panel { opacity: 0; visibility: hidden; pointer-events: none;
 }
 .detail-modal.open { opacity: 1; visibility: visible; }
 .detail-modal__inner {
-  position: relative; width: min(920px, 94vw); max-height: 88vh; overflow-y: auto;
+  position: relative; width: min(920px, 94vw); max-height: 88vh; overflow-y: auto !important;
+  -webkit-overflow-scrolling: touch; overscroll-behavior: contain;
   border-radius: 18px; background: rgba(16,18,22,.97);
   border: 1px solid rgba(255,255,255,.14);
   box-shadow: 0 30px 80px rgba(0,0,0,.75);
