@@ -5,126 +5,308 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Booming Bulls Live Stream Intro — Booming Bulls Course</title>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://www.modelscope.ai" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet" />
-<style>
-  html { font-size: calc(100vw / 1920); scroll-behavior: smooth; }
-  * { box-sizing: border-box; }
-  img { -webkit-user-drag: none; user-select: none; -webkit-user-select: none; }
-  body {
-    margin: 0; min-height: 100vh; background: #06100c; color: #fff;
-    font-family: "Manrope", "Segoe UI", Roboto, sans-serif; overflow-x: hidden;
-  }
-  .media { width: 100%; aspect-ratio: 16/9; display: block; border-radius: 18rem; background: #000; }
-  .bg {
-    position: fixed; inset: 0; z-index: 0; pointer-events: none;
-    background-image: url("https://www.modelscope.ai/api/v1/datasets/navmansh/vertex-drift-core-634/repo?Revision=master&FilePath=PhjxuwXHNbM.jpg");
-    background-size: cover; background-position: center;
-    filter: blur(90rem) saturate(1.35) brightness(.4); transform: scale(1.2);
-  }
-  .bg::after {
-    content: ""; position: absolute; inset: 0;
-    background: radial-gradient(circle at 50% 34%, rgba(34,230,255,.12), transparent 58%),
-                linear-gradient(180deg, rgba(6,16,12,.48) 0%, #06100c 88%);
-  }
-  .back {
-    position: fixed; top: 34rem; left: 40rem; z-index: 5;
-    width: 48rem; height: 48rem; border-radius: 50%; display: grid; place-items: center;
-    border: 1px solid rgba(255,255,255,.16); color: #fff; cursor: pointer;
-    background: linear-gradient(180deg, rgba(255,255,255,.12), rgba(255,255,255,.02)), rgba(10,20,16,.5);
-    backdrop-filter: blur(18rem); -webkit-backdrop-filter: blur(18rem);
-    transition: background .2s, transform .2s;
-  }
-  .back:hover { background: rgba(255,255,255,.16); transform: translateX(-3rem); }
-  .back svg { width: 20rem; height: 20rem; }
-  .wrap {
-    position: relative; z-index: 2; max-width: 1300rem; margin: 0 auto;
-    padding: 160rem 40rem 90rem; text-align: center;
-  }
-  .eyebrow { font-size: 13rem; font-weight: 700; letter-spacing: 4rem; color: #9ae9f7; }
-  h1 { margin: 16rem 0 6rem; font-size: 78rem; font-weight: 800; letter-spacing: -2rem; }
-  .sub { margin: 0; font-size: 18rem; color: #9fb2a8; }
-  .player-card {
-    width: min(980rem, 92vw); margin: 64rem auto 0; padding: 32rem;
-    text-align: left;
-    border-radius: 28rem;
-    border: 1px solid rgba(255,255,255,.14);
-    background: linear-gradient(180deg, rgba(255,255,255,.09), rgba(255,255,255,.02)), rgba(8,22,17,.72);
-    backdrop-filter: blur(32rem) saturate(150%); -webkit-backdrop-filter: blur(32rem) saturate(150%);
-    box-shadow: inset 0 1px 0 rgba(255,255,255,.15), 0 28rem 70rem rgba(0,0,0,.45);
-  }
-  .cover {
-    flex: 0 0 290rem; width: 290rem; height: 290rem; border-radius: 24rem;
-    overflow: hidden; box-shadow: 0 14rem 36rem rgba(0,0,0,.5);
-  }
-  .cover img { width: 100%; height: 100%; object-fit: cover; display: block; }
-  .track { flex: 1; min-width: 0; }
-  .track__title { font-size: 30rem; font-weight: 800; letter-spacing: -.4rem; }
-  .track__artist { margin-top: 8rem; font-size: 14rem; color: #9fb2a8; }
-  .seek {
-    position: relative; height: 6rem; margin: 32rem 0 10rem;
-    border-radius: 99rem; background: rgba(255,255,255,.16); cursor: pointer;
-  }
-  .seek__fill { width: 0; height: 100%; border-radius: 99rem; background: linear-gradient(90deg, #22e6ff, #8ef2c0); }
-  .seek__knob {
-    position: absolute; top: 50%; left: 0; width: 14rem; height: 14rem; border-radius: 50%;
-    background: #fff; transform: translate(-50%, -50%); box-shadow: 0 0 14rem rgba(34,230,255,.75);
-  }
-  .times { display: flex; justify-content: space-between; font-size: 12rem; color: #8fa39a; }
-  .controls { display: flex; align-items: center; gap: 16rem; margin-top: 26rem; }
-  .ctrl {
-    width: 44rem; height: 44rem; border-radius: 50%; display: grid; place-items: center;
-    border: 1px solid rgba(255,255,255,.16); color: #fff; cursor: pointer;
-    background: rgba(255,255,255,.06); transition: background .2s, transform .2s;
-  }
-  .ctrl:hover { background: rgba(255,255,255,.16); transform: scale(1.05); }
-  .ctrl svg { width: 18rem; height: 18rem; }
-  .play {
-    width: 62rem; height: 62rem; border: 0; color: #05201a; cursor: pointer;
-    border-radius: 50%; display: grid; place-items: center;
-    background: linear-gradient(145deg, #22e6ff, #7ef0be);
-    box-shadow: 0 10rem 28rem rgba(34,230,255,.32);
-    transition: transform .2s, box-shadow .2s;
-  }
-  .play:hover { transform: scale(1.05); box-shadow: 0 12rem 34rem rgba(34,230,255,.45); }
-  .play svg { width: 24rem; height: 24rem; }
-  .play .i-pause { display: none; }
-  .play.playing .i-play { display: none; }
-  .play.playing .i-pause { display: block; }
-  .volume { display: flex; align-items: center; gap: 8rem; margin-left: auto; color: #9fb2a8; }
-  .volume svg { width: 18rem; height: 18rem; }
-  .volume input { width: 100rem; accent-color: #22e6ff; cursor: pointer; }
-  .yt {
-    display: inline-flex; align-items: center; gap: 6rem; margin-left: 6rem;
-    padding: 9rem 14rem; border-radius: 99rem; font-size: 12rem; font-weight: 700;
-    border: 1px solid rgba(255,255,255,.16); color: #d7f6ef; background: rgba(255,255,255,.05);
-  }
-  .yt:hover { background: rgba(255,255,255,.14); }
-  .yt svg { width: 14rem; height: 14rem; }
-  .note { margin: 42rem auto 0; font-size: 11rem; color: #6f7a74; }
-</style>
+<link rel="stylesheet" href="watch.css?v=6" />
 </head>
 <body oncontextmenu="return false;">
-
-<div class="bg"></div>
 
 <button class="back" aria-label="Back" onclick="history.back()">
   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5"/><path d="M12 19l-7-7 7-7"/></svg>
 </button>
 
-<main class="wrap">
-  <div class="eyebrow">BOOMING BULLS • LIVE STREAM</div>
-  <h1>Booming Bulls Live Stream Intro</h1>
-  <p class="sub">The intro that kicks off every live session.</p>
+<div class="stage" id="stage">
+  <video class="video" id="video" oncontextmenu="return false;" src="https://www.modelscope.ai/api/v1/datasets/navmansh/signal-lake-lab-505/repo?Revision=master&FilePath=Live%20Trading%20%5BPhjxuwXHNbM%5D%20%280s%E2%80%931m30s%29.mp4" playsinline preload="metadata"></video>
 
-  <div class="player-card">
-    <video id="audio" class="media" controls playsinline preload="metadata" poster="https://www.modelscope.ai/api/v1/datasets/navmansh/vertex-drift-core-634/repo?Revision=master&FilePath=PhjxuwXHNbM.jpg" src="https://www.modelscope.ai/api/v1/datasets/navmansh/signal-lake-lab-505/repo?Revision=master&FilePath=Live%20Trading%20%5BPhjxuwXHNbM%5D%20%280s%E2%80%931m30s%29.mp4"></video>
-    <a class="yt" href="https://youtu.be/PhjxuwXHNbM" target="_blank" rel="noopener noreferrer" style="margin-top:18rem;">YouTube</a>
+  <div class="loader" id="loader">
+    <svg class="loader__logo" viewBox="0 0 48 48" fill="currentColor" aria-hidden="true">
+      <path d="M10 16 4 8l8 4 4 6zM38 16l6-8-8 4-4 6z"/>
+      <rect x="8" y="16" width="32" height="24" rx="8"/>
+      <circle cx="19" cy="27" r="2.2" fill="#0b0b0b"/>
+      <circle cx="29" cy="27" r="2.2" fill="#0b0b0b"/>
+      <path d="M18 34c3 3 9 3 12 0" stroke="#0b0b0b" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+    </svg>
+    <div class="loader__text">Testing Connection<span class="dots"><i>.</i><i>.</i><i>.</i></span></div>
   </div>
 
-  <div class="note">Created for educational purposes only — not for selling Booming Bulls content.</div>
-</main>
+  <div class="title-block" id="titleBlock" role="button" tabindex="0">
+    <h1>BOOMING BULLS LIVE STREAM INTRO<span class="title-tip" id="titleTip">View details</span></h1>
+    <p>S2 E10</p>
+  </div>
 
+  <div class="idle-overlay-bg" id="idleOverlayBg" aria-hidden="true"></div>
+  <div class="idle-overlay" id="idleOverlay" aria-hidden="true">
+    <img class="idle-overlay__title" src="https://www.modelscope.ai/api/v1/datasets/navmansh/vertex-drift-core-634/repo?Revision=master&FilePath=PhjxuwXHNbM.jpg" alt="Booming Bulls Live Stream Intro" />
+    <div class="idle-overlay__meta"><span>2026</span><span class="tv-badge">TV</span><span>S2 E10</span></div>
+    <p class="idle-overlay__desc">The intro that kicks off every live session.</p>
+  </div>
+
+  <div class="ep-panel" id="epPanel">
+    <div class="ep-panel__head">Season 2</div>
+    <div class="ep-panel__body">
+      <button class="ep-panel__arrow prev" id="epPrev" aria-label="Previous"><img src="https://www.modelscope.ai/api/v1/datasets/navmansh/lumen-archive-zero-717/repo?Revision=master&FilePath=Untitled.png" alt="" /></button>
+      <div class="ep-panel__row" id="epRow">
+        <a class="ep-card" href="video-sv-afl-fbyc.html">
+          <div class="ep-card__thumb" style="background-image:url('https://www.modelscope.ai/api/v1/datasets/navmansh/vertex-drift-core-634/repo?Revision=master&FilePath=sv-AfL-fBYc.jpg')"><span class="ep-card__badge">S2E1</span></div>
+          <div class="ep-card__title">Story of Trader Nicolas Darvas || Trader making $2 Million</div>
+          <div class="ep-card__desc">Learn the story of trader Nicolas Darvas and how he made $2 million.</div>
+          <div class="ep-card__more">Show more</div>
+        </a>
+        <a class="ep-card" href="video-pwqwapbfm.html">
+          <div class="ep-card__thumb" style="background-image:url('https://www.modelscope.ai/api/v1/datasets/navmansh/tensor-foundry-core-955/repo?Revision=master&FilePath=pwQwWAPBVfM.jpg')"><span class="ep-card__badge">S2E2</span></div>
+          <div class="ep-card__title">How to do Market Analysis?</div>
+          <div class="ep-card__desc">Learn how to read the market and do a proper market analysis.</div>
+          <div class="ep-card__more">Show more</div>
+        </a>
+        <a class="ep-card" href="video-0pewecxbn2m.html">
+          <div class="ep-card__thumb" style="background-image:url('https://www.modelscope.ai/api/v1/datasets/navmansh/vector-archive-studio-109/repo?Revision=master&FilePath=0PEWECxBN2M.jpg')"><span class="ep-card__badge">S2E3</span></div>
+          <div class="ep-card__title">What is a TRADING PLAN?</div>
+          <div class="ep-card__desc">Learn how to build a trading plan and trade with a clear roadmap.</div>
+          <div class="ep-card__more">Show more</div>
+        </a>
+        <a class="ep-card" href="video-vuza5r97meq.html">
+          <div class="ep-card__thumb" style="background-image:url('https://www.modelscope.ai/api/v1/datasets/navmansh/vertex-drift-core-634/repo?Revision=master&FilePath=vuZA5R97mEQ.jpg')"><span class="ep-card__badge">S2E4</span></div>
+          <div class="ep-card__title">BASIC WORDS IN TRADING!</div>
+          <div class="ep-card__desc">Learn the basic trading terms every beginner should know.</div>
+          <div class="ep-card__more">Show more</div>
+        </a>
+        <a class="ep-card" href="video-8-bclxjoi04.html">
+          <div class="ep-card__thumb" style="background-image:url('https://www.modelscope.ai/api/v1/datasets/navmansh/vertex-drift-core-634/repo?Revision=master&FilePath=8-Bclxjoi04.jpg')"><span class="ep-card__badge">S2E5</span></div>
+          <div class="ep-card__title">How to Manage time for Trading?</div>
+          <div class="ep-card__desc">Learn how to manage your time effectively as a trader.</div>
+          <div class="ep-card__more">Show more</div>
+        </a>
+        <a class="ep-card" href="video-n6ww_v7k47i.html">
+          <div class="ep-card__thumb" style="background-image:url('https://www.modelscope.ai/api/v1/datasets/navmansh/vertex-drift-core-634/repo?Revision=master&FilePath=N6ww_V7K47I.jpg')"><span class="ep-card__badge">S2E6</span></div>
+          <div class="ep-card__title">7 Advices for New Traders!</div>
+          <div class="ep-card__desc">Learn seven practical pieces of advice for new traders.</div>
+          <div class="ep-card__more">Show more</div>
+        </a>
+        <a class="ep-card" href="video-ydizmf33iui.html">
+          <div class="ep-card__thumb" style="background-image:url('https://www.modelscope.ai/api/v1/datasets/navmansh/vertex-drift-core-634/repo?Revision=master&FilePath=ydIZmf33IuI.jpg')"><span class="ep-card__badge">S2E7</span></div>
+          <div class="ep-card__title">What is INDIA VIX? || India's Volatility Index</div>
+          <div class="ep-card__desc">Learn what India VIX is and how it measures market volatility.</div>
+          <div class="ep-card__more">Show more</div>
+        </a>
+        <a class="ep-card" href="video-d6h01vp559i.html">
+          <div class="ep-card__thumb" style="background-image:url('https://www.modelscope.ai/api/v1/datasets/navmansh/vertex-drift-core-634/repo?Revision=master&FilePath=D6H01vp559I.jpg')"><span class="ep-card__badge">S2E8</span></div>
+          <div class="ep-card__title">WHAT IS NIFTY 50?</div>
+          <div class="ep-card__desc">Learn what Nifty 50 is and how this index represents the Indian stock market.</div>
+          <div class="ep-card__more">Show more</div>
+        </a>
+        <a class="ep-card" href="video-mrg3p-6ctye.html">
+          <div class="ep-card__thumb" style="background-image:url('https://www.modelscope.ai/api/v1/datasets/navmansh/vertex-drift-core-634/repo?Revision=master&FilePath=MrG3P-6ctyE.jpg')"><span class="ep-card__badge">S2E9</span></div>
+          <div class="ep-card__title">WHAT IS SHORT SELLING?</div>
+          <div class="ep-card__desc">Learn what short selling is and how traders profit from falling markets.</div>
+          <div class="ep-card__more">Show more</div>
+        </a>
+        <a class="ep-card" href="booming-bulls-live-stream-intro.html">
+          <div class="ep-card__thumb" style="background-image:url('https://www.modelscope.ai/api/v1/datasets/navmansh/vertex-drift-core-634/repo?Revision=master&FilePath=PhjxuwXHNbM.jpg')"><span class="ep-card__badge">S2E10</span></div>
+          <div class="ep-card__title">Booming Bulls Live Stream Intro</div>
+          <div class="ep-card__desc">The intro that kicks off every live session.</div>
+          <div class="ep-card__more">Show more</div>
+        </a>
+      </div>
+      <button class="ep-panel__arrow next" id="epNext" aria-label="Next"><img src="https://www.modelscope.ai/api/v1/datasets/navmansh/quartz-grid-prime-415/repo?Revision=master&FilePath=Untitled.png" alt="" /></button>
+    </div>
+  </div>
+
+  <div class="player" id="player">
+    <div class="progress" id="progress"><div class="progress__track"><div class="progress__fill" id="progressFill"></div></div><div class="progress__tip" id="progressTip">0:00</div></div>
+    <div class="controls">
+      <div class="controls__left">
+        <button class="ctrl" id="playBtn" aria-label="Play">
+          <svg class="i-play" viewBox="0 0 24 24" fill="currentColor"><path d="M8 4.8a1 1 0 0 1 1.5-.86l10.2 6.4a1.9 1.9 0 0 1 0 3.32l-10.2 6.4A1 1 0 0 1 8 19.2z"/></svg>
+          <svg class="i-pause" viewBox="0 0 24 24" fill="currentColor"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg>
+        </button>
+        <button class="ctrl" id="back10" aria-label="Back 10 seconds">
+          <img src="https://www.modelscope.ai/api/v1/datasets/navmansh/lumen-archive-lab-834/repo?Revision=master&FilePath=Untitled.png" alt="" />
+        </button>
+        <button class="ctrl" id="fwd10" aria-label="Forward 10 seconds">
+          <img src="https://www.modelscope.ai/api/v1/datasets/navmansh/lumen-archive-lab-159/repo?Revision=master&FilePath=Untitled.png" alt="" />
+        </button>
+        <button class="ctrl" id="muteBtn" aria-label="Volume">
+          <svg class="i-vol" viewBox="0 0 24 24" fill="currentColor"><path d="M4 9v6h4l5 4V5L8 9z"/><path d="M16 9a4 4 0 0 1 0 6M18.5 6.5a7.5 7.5 0 0 1 0 11" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round"/></svg>
+          <svg class="i-muted" viewBox="0 0 24 24" fill="currentColor"><path d="M4 9v6h4l5 4V5L8 9z"/><path d="m17 9 5 6m0-6-5 6" stroke="currentColor" stroke-width="2.2" fill="none" stroke-linecap="round"/></svg>
+        </button>
+        <span class="time" id="time">0:00 / 1:30</span>
+      </div>
+      <div class="controls__right">
+        <a class="yt-btn" href="https://youtu.be/PhjxuwXHNbM" target="_blank" rel="noopener noreferrer" aria-label="View on YouTube">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8ZM9.6 15.6V8.4L16 12l-6.4 3.6Z"/></svg>
+          <span>View on YouTube</span>
+        </a>
+        <button class="ctrl" id="queueBtn" aria-label="Episodes">
+          <img src="https://www.modelscope.ai/api/v1/datasets/navmansh/echo-field-192-981/repo?Revision=master&FilePath=Untitled.png" alt="" />
+        </button>
+        <button class="ctrl" id="settingsBtn" aria-label="Settings">
+          <img src="https://www.modelscope.ai/api/v1/datasets/navmansh/lumen-archive-zero-406/repo?Revision=master&FilePath=Untitled.png" alt="" />
+        </button>
+        <button class="ctrl" id="fullBtn" aria-label="Fullscreen">
+          <img src="https://www.modelscope.ai/api/v1/datasets/navmansh/quartz-grid-x92-448/repo?Revision=master&FilePath=Untitled.png" alt="" />
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- settings -->
+  <div class="sheet" id="settingsSheet">
+    <div class="sheet__page" data-page="main">
+      <button class="row" id="speedRow"><span>Playback Speed</span><span class="row__right"><span id="speedLabel">1x</span> <b>›</b></span></button>
+      <button class="row" id="sleepRow"><span>Sleep Timer</span><span class="row__right">›</span></button>
+    </div>
+    <div class="sheet__page" data-page="speed" hidden>
+      <button class="sheet__back" data-back><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M19 12H5M12 19l-7-7 7-7"/></svg> Playback Speed</button>
+      <div class="sheet__title">Speed</div>
+      <button class="speed-opt" data-speed="0.5">0.5x</button>
+      <button class="speed-opt active" data-speed="1">1x</button>
+      <button class="speed-opt" data-speed="1.5">1.5x</button>
+      <button class="speed-opt" data-speed="2">2x</button>
+    </div>
+    <div class="sheet__page" data-page="sleep" hidden>
+      <button class="sheet__back" data-back><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M19 12H5M12 19l-7-7 7-7"/></svg> Sleep Timer</button>
+      <div class="timer-row">
+        <div><div class="timer-row__t">Timer</div><div class="timer-row__s" id="timerState">Off</div></div>
+        <div class="stepper"><button id="minus">−</button><span id="timerValue">30</span><button id="plus">+</button></div>
+      </div>
+      <div class="toggle-row"><span>End of episode</span><label class="switch"><input type="checkbox" id="endToggle" /><span></span></label></div>
+    </div>
+  </div>
+</div>
+
+<div class="ctx-menu" id="ctxMenu">
+  <button id="ctxAbout"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg> About this video</button>
+</div>
+
+<div class="about-modal" id="aboutModal">
+  <div class="about-modal__inner">
+    <div class="about-modal__head"><b>About this video</b><button id="aboutClose" aria-label="Close">×</button></div>
+    <div class="about-modal__grid">
+      <div class="about-stat"><span>Resolution</span><b>1920 x 1080p</b></div>
+      <div class="about-stat"><span>Frame rate</span><b>60 fps</b></div>
+      <div class="about-stat"><span>Engine</span><b>hls.js 1.6.15</b></div>
+      <div class="about-stat"><span>Server</span><b>Cloudflare</b></div>
+    </div>
+  </div>
+</div>
+
+<div class="detail-modal" id="detailModal">
+  <div class="detail-modal__inner">
+    <button class="detail-modal__close" id="detailClose" aria-label="Close">×</button>
+    <div class="detail-modal__hero">
+      <img class="detail-modal__hero-title" src="https://www.modelscope.ai/api/v1/datasets/navmansh/vertex-drift-core-634/repo?Revision=master&FilePath=PhjxuwXHNbM.jpg" alt="Booming Bulls Live Stream Intro" />
+    </div>
+    <div class="detail-modal__body">
+      <div class="detail-modal__actions">
+        <button class="resume"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15l12-7.5z"/></svg> Resume S2:E10</button>
+      </div>
+      <div class="detail-modal__grid">
+        <div>
+          <div class="detail-meta"><span>2026</span><span class="tv-badge">TV</span><span class="star">★ 8.2</span><span>↗ 0</span><span>↯ 0</span></div>
+          <p class="detail-desc">Learn the fundamentals of technical analysis and stock market trading in this comprehensive masterclass led by Anish Singh Thakur. Designed for aspiring traders, this series breaks down chart patterns, market trends, and actionable trading strategies into easy-to-follow lessons.</p>
+        </div>
+        <div class="detail-cast"><span>Creator:</span> <a href="https://www.youtube.com/@BoomingBulls" target="_blank" rel="noopener noreferrer">Anish Singh Thakur</a>, <a href="https://github.com/2011navmansh" target="_blank" rel="noopener noreferrer">Navmansh Sen</a> — the people behind Booming Bulls free course.</div>
+      </div>
+      <div class="detail-season"><b>Season 2</b><label><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input placeholder="Search episodes" /></label></div>
+      <div class="detail-eps">
+        <a class="detail-ep" href="video-sv-afl-fbyc.html">
+          <div class="detail-ep__thumb" style="background-image:url('https://www.modelscope.ai/api/v1/datasets/navmansh/vertex-drift-core-634/repo?Revision=master&FilePath=sv-AfL-fBYc.jpg')">
+            <span class="detail-ep__badge">E1</span>
+            <span class="detail-ep__eye"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 12s3.6-6 10-6 10 6 10 6-3.6 6-10 6-10-6-10-6Z"/><circle cx="12" cy="12" r="2.6"/></svg></span>
+            <span class="detail-ep__time">24:26</span>
+          </div>
+          <div class="detail-ep__title">Story of Trader Nicolas Darvas || Trader making $2 Million</div>
+          <div class="detail-ep__desc">Learn the story of trader Nicolas Darvas and how he made $2 million.</div>
+        </a>
+        <a class="detail-ep" href="video-pwqwapbfm.html">
+          <div class="detail-ep__thumb" style="background-image:url('https://www.modelscope.ai/api/v1/datasets/navmansh/tensor-foundry-core-955/repo?Revision=master&FilePath=pwQwWAPBVfM.jpg')">
+            <span class="detail-ep__badge">E2</span>
+            <span class="detail-ep__eye"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 12s3.6-6 10-6 10 6 10 6-3.6 6-10 6-10-6-10-6Z"/><circle cx="12" cy="12" r="2.6"/></svg></span>
+            <span class="detail-ep__time">20:16</span>
+          </div>
+          <div class="detail-ep__title">How to do Market Analysis?</div>
+          <div class="detail-ep__desc">Learn how to read the market and do a proper market analysis.</div>
+        </a>
+        <a class="detail-ep" href="video-0pewecxbn2m.html">
+          <div class="detail-ep__thumb" style="background-image:url('https://www.modelscope.ai/api/v1/datasets/navmansh/vector-archive-studio-109/repo?Revision=master&FilePath=0PEWECxBN2M.jpg')">
+            <span class="detail-ep__badge">E3</span>
+            <span class="detail-ep__eye"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 12s3.6-6 10-6 10 6 10 6-3.6 6-10 6-10-6-10-6Z"/><circle cx="12" cy="12" r="2.6"/></svg></span>
+            <span class="detail-ep__time">39:53</span>
+          </div>
+          <div class="detail-ep__title">What is a TRADING PLAN?</div>
+          <div class="detail-ep__desc">Learn how to build a trading plan and trade with a clear roadmap.</div>
+        </a>
+        <a class="detail-ep" href="video-vuza5r97meq.html">
+          <div class="detail-ep__thumb" style="background-image:url('https://www.modelscope.ai/api/v1/datasets/navmansh/vertex-drift-core-634/repo?Revision=master&FilePath=vuZA5R97mEQ.jpg')">
+            <span class="detail-ep__badge">E4</span>
+            <span class="detail-ep__eye"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 12s3.6-6 10-6 10 6 10 6-3.6 6-10 6-10-6-10-6Z"/><circle cx="12" cy="12" r="2.6"/></svg></span>
+            <span class="detail-ep__time">16:18</span>
+          </div>
+          <div class="detail-ep__title">BASIC WORDS IN TRADING!</div>
+          <div class="detail-ep__desc">Learn the basic trading terms every beginner should know.</div>
+        </a>
+        <a class="detail-ep" href="video-8-bclxjoi04.html">
+          <div class="detail-ep__thumb" style="background-image:url('https://www.modelscope.ai/api/v1/datasets/navmansh/vertex-drift-core-634/repo?Revision=master&FilePath=8-Bclxjoi04.jpg')">
+            <span class="detail-ep__badge">E5</span>
+            <span class="detail-ep__eye"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 12s3.6-6 10-6 10 6 10 6-3.6 6-10 6-10-6-10-6Z"/><circle cx="12" cy="12" r="2.6"/></svg></span>
+            <span class="detail-ep__time">4:09</span>
+          </div>
+          <div class="detail-ep__title">How to Manage time for Trading?</div>
+          <div class="detail-ep__desc">Learn how to manage your time effectively as a trader.</div>
+        </a>
+        <a class="detail-ep" href="video-n6ww_v7k47i.html">
+          <div class="detail-ep__thumb" style="background-image:url('https://www.modelscope.ai/api/v1/datasets/navmansh/vertex-drift-core-634/repo?Revision=master&FilePath=N6ww_V7K47I.jpg')">
+            <span class="detail-ep__badge">E6</span>
+            <span class="detail-ep__eye"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 12s3.6-6 10-6 10 6 10 6-3.6 6-10 6-10-6-10-6Z"/><circle cx="12" cy="12" r="2.6"/></svg></span>
+            <span class="detail-ep__time">12:05</span>
+          </div>
+          <div class="detail-ep__title">7 Advices for New Traders!</div>
+          <div class="detail-ep__desc">Learn seven practical pieces of advice for new traders.</div>
+        </a>
+        <a class="detail-ep" href="video-ydizmf33iui.html">
+          <div class="detail-ep__thumb" style="background-image:url('https://www.modelscope.ai/api/v1/datasets/navmansh/vertex-drift-core-634/repo?Revision=master&FilePath=ydIZmf33IuI.jpg')">
+            <span class="detail-ep__badge">E7</span>
+            <span class="detail-ep__eye"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 12s3.6-6 10-6 10 6 10 6-3.6 6-10 6-10-6-10-6Z"/><circle cx="12" cy="12" r="2.6"/></svg></span>
+            <span class="detail-ep__time">10:34</span>
+          </div>
+          <div class="detail-ep__title">What is INDIA VIX? || India's Volatility Index</div>
+          <div class="detail-ep__desc">Learn what India VIX is and how it measures market volatility.</div>
+        </a>
+        <a class="detail-ep" href="video-d6h01vp559i.html">
+          <div class="detail-ep__thumb" style="background-image:url('https://www.modelscope.ai/api/v1/datasets/navmansh/vertex-drift-core-634/repo?Revision=master&FilePath=D6H01vp559I.jpg')">
+            <span class="detail-ep__badge">E8</span>
+            <span class="detail-ep__eye"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 12s3.6-6 10-6 10 6 10 6-3.6 6-10 6-10-6-10-6Z"/><circle cx="12" cy="12" r="2.6"/></svg></span>
+            <span class="detail-ep__time">11:51</span>
+          </div>
+          <div class="detail-ep__title">WHAT IS NIFTY 50?</div>
+          <div class="detail-ep__desc">Learn what Nifty 50 is and how this index represents the Indian stock market.</div>
+        </a>
+        <a class="detail-ep" href="video-mrg3p-6ctye.html">
+          <div class="detail-ep__thumb" style="background-image:url('https://www.modelscope.ai/api/v1/datasets/navmansh/vertex-drift-core-634/repo?Revision=master&FilePath=MrG3P-6ctyE.jpg')">
+            <span class="detail-ep__badge">E9</span>
+            <span class="detail-ep__eye"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 12s3.6-6 10-6 10 6 10 6-3.6 6-10 6-10-6-10-6Z"/><circle cx="12" cy="12" r="2.6"/></svg></span>
+            <span class="detail-ep__time">9:42</span>
+          </div>
+          <div class="detail-ep__title">WHAT IS SHORT SELLING?</div>
+          <div class="detail-ep__desc">Learn what short selling is and how traders profit from falling markets.</div>
+        </a>
+        <a class="detail-ep" href="booming-bulls-live-stream-intro.html">
+          <div class="detail-ep__thumb" style="background-image:url('https://www.modelscope.ai/api/v1/datasets/navmansh/vertex-drift-core-634/repo?Revision=master&FilePath=PhjxuwXHNbM.jpg')">
+            <span class="detail-ep__badge">E10</span>
+            <span class="detail-ep__eye"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 12s3.6-6 10-6 10 6 10 6-3.6 6-10 6-10-6-10-6Z"/><circle cx="12" cy="12" r="2.6"/></svg></span>
+            <span class="detail-ep__time">1:30</span>
+            <span class="detail-ep__playing">S2E10</span>
+          </div>
+          <div class="detail-ep__title">Booming Bulls Live Stream Intro</div>
+          <div class="detail-ep__desc">The intro that kicks off every live session.</div>
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="watch.js?v=8"></script>
 <script src="liquid-glass.js?v=3"></script>
 </body>
 </html>
