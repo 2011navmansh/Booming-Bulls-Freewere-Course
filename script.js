@@ -74,7 +74,9 @@ const FULL = "Learn the fundamentals of technical analysis and stock market trad
       ['23','Fake Retest Breakout || Technical Setup','6:44','Learn how to spot a fake retest breakout and avoid the trap.','video-a2mppv6qk_4.html','https://www.modelscope.ai/api/v1/datasets/navmansh/vertex-drift-core-634/repo?Revision=master&FilePath=a2mPpV6qK_4.jpg'],
       ['24','Symmetrical Triangle Breakout || Technical Setup','8:55','Learn how to trade a symmetrical triangle breakout setup.','video-ooilogjzudq.html','https://www.modelscope.ai/api/v1/datasets/navmansh/vertex-drift-core-634/repo?Revision=master&FilePath=OoilOgjzUdQ.jpg'],
       ['25','Nifty Flag & Pole Breakout || Technical Series','7:48','Learn the Nifty flag and pole breakout pattern with live examples.','video-zm9emzopbi0.html','https://www.modelscope.ai/api/v1/datasets/navmansh/vertex-drift-core-634/repo?Revision=master&FilePath=zm9emzopBi0.jpg'],
-      ['26','Best Price Action FOREX Setups','29:02','Learn practical price action setups for FOREX trading.','video-a-vaxig4gzc.html','https://www.modelscope.ai/api/v1/datasets/navmansh/vertex-drift-core-634/repo?Revision=master&FilePath=a-VAXIg4gZc.jpg']
+      ['26','Best Price Action FOREX Setups','29:02','Learn practical price action setups for FOREX trading.','video-a-vaxig4gzc.html','https://www.modelscope.ai/api/v1/datasets/navmansh/vertex-drift-core-634/repo?Revision=master&FilePath=a-VAXIg4gZc.jpg'],
+      ['27','PRICE ACTION + EMA STRATEGY!','12:42','Learn how to combine price action with the EMA to find high-probability trade setups.','video-vlds7qhIYE8.html','https://www.modelscope.ai/api/v1/datasets/naveensem/lunar-vault-x92-917/repo?Revision=master&FilePath=vldS7qhIYE8.jpg'],
+      ['28','What is ADX Indicator? || Trading','17:22','Learn what the ADX indicator measures and how to use it to spot strong trends.','video-lxx5pqjr16c.html','https://www.modelscope.ai/api/v1/datasets/naveensem/lunar-vault-x92-917/repo?Revision=master&FilePath=lxx5PQJr16c.jpg']
     ],
     3: [
       ['1','Naya Pradhan','38m','A new pradhan is elected and Abhishek worries about his job security…'],
@@ -136,7 +138,7 @@ const FULL = "Learn the fundamentals of technical analysis and stock market trad
   }
   function renderEpisodes() {
     const all = SEASONS[currentSeason];
-    const list = (newest ? [...all].reverse() : all).slice(0, 25);
+    const list = (newest ? [...all].reverse() : all).slice(0, 28);
     document.getElementById('episodes').innerHTML = list.map((e, i) => `
       <a class="ep js-reveal" style="--d:${i * 80}ms" href="${e[4] || 'video-114655.html'}">
         <div class="ep__thumb t${(i % 8) + 1}">
