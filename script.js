@@ -49,14 +49,7 @@ const FULL = "Learn the fundamentals of technical analysis and stock market trad
       ['25','Forex Trading for Beginners Full Course!','1:00:38','Learn forex trading from scratch with this beginner-friendly full course.','video-runul7efx44.html','https://www.modelscope.ai/api/v1/datasets/navmansh/nova-drift-edge-154/repo?Revision=master&FilePath=RunUl7eFx44.jpg']
     ],
     2: [
-      ['1','Krantikari','34m','Abhishek returns to Phulera to find the panchayat office in the middle of a heated protest…'],
-      ['2','Bhoot Bangla','31m','A rumour about a haunted house spreads through the village and reaches the panchayat…'],
-      ['3','Pani','29m','Water supply becomes the biggest issue in Phulera, and Abhishek is caught in the middle…'],
-      ['4','Rojgar','36m','A new employment scheme brings unexpected visitors to the panchayat office…'],
-      ['5','Mela','30m','The annual fair turns into a headache for the secretary as disputes pile up…'],
-      ['6','Chai','27m','A simple cup of tea becomes the centre of a very serious village debate…'],
-      ['7','Sabha','33m','An important meeting tests Abhishek’s patience and his position in the village…'],
-      ['8','Naya Saal','35m','The year ends with a celebration and a decision Abhishek never expected…']
+      ['1','Story of Trader Nicolas Darvas || Trader making $2 Million','24:26','Learn the story of trader Nicolas Darvas and how he made $2 million.','video-sv-afl-fbyc.html','https://www.modelscope.ai/api/v1/datasets/navmansh/vertex-drift-core-634/repo?Revision=master&FilePath=sv-AfL-fBYc.jpg']
     ],
     3: [
       ['1','Naya Pradhan','38m','A new pradhan is elected and Abhishek worries about his job security…'],
