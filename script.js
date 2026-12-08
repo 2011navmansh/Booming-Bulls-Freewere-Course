@@ -70,7 +70,8 @@ const FULL = "Learn the fundamentals of technical analysis and stock market trad
       ['19','Best Trading Style for Beginners? || Full Guide','15:06','Learn which trading style suits beginners and how to pick one.','video-ufsjq4wq-vg.html','https://www.modelscope.ai/api/v1/datasets/navmansh/vertex-drift-core-634/repo?Revision=master&FilePath=ufsjQ4wq-Vg.jpg'],
       ['20','Flag And Pole Pattern In Gold?','9:03','Learn how to spot and trade the flag and pole pattern in gold.','video-5xtdto4vpzw.html','https://www.modelscope.ai/api/v1/datasets/navmansh/vertex-drift-core-634/repo?Revision=master&FilePath=5XTDTo4VPZw.jpg'],
       ['21','Special Candlestick Pattern || Live Trading Example || Anish Singh Thakur','12:06','Learn a special candlestick pattern with a live trading example.','video-vp-3morug0y.html','https://www.modelscope.ai/api/v1/datasets/navmansh/vertex-drift-core-634/repo?Revision=master&FilePath=vp-3Morug0Y.jpg'],
-      ['22','Triangle Breakout Setup || Technical Setup','7:18','Learn how to identify and trade a triangle breakout setup.','video-_krohbfzk3i.html','https://www.modelscope.ai/api/v1/datasets/navmansh/vertex-drift-core-634/repo?Revision=master&FilePath=_kRoHbfzK3I.jpg']
+      ['22','Triangle Breakout Setup || Technical Setup','7:18','Learn how to identify and trade a triangle breakout setup.','video-_krohbfzk3i.html','https://www.modelscope.ai/api/v1/datasets/navmansh/vertex-drift-core-634/repo?Revision=master&FilePath=_kRoHbfzK3I.jpg'],
+      ['23','Fake Retest Breakout || Technical Setup','6:44','Learn how to spot a fake retest breakout and avoid the trap.','video-a2mppv6qk_4.html','https://www.modelscope.ai/api/v1/datasets/navmansh/vertex-drift-core-634/repo?Revision=master&FilePath=a2mPpV6qK_4.jpg']
     ],
     3: [
       ['1','Naya Pradhan','38m','A new pradhan is elected and Abhishek worries about his job security…'],
