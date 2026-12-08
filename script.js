@@ -49,7 +49,7 @@ const FULL = "Learn the fundamentals of technical analysis and stock market trad
       ['25','Forex Trading for Beginners Full Course!','1:00:38','Learn forex trading from scratch with this beginner-friendly full course.','video-runul7efx44.html','https://www.modelscope.ai/api/v1/datasets/navmansh/nova-drift-edge-154/repo?Revision=master&FilePath=RunUl7eFx44.jpg']
     ],
     2: [
-      ['1','Story of Trader Nicolas Darvas || Trader making $2 Million','24:26','Learn the story of trader Nicolas Darvas and how he made $2 million.','video-sv-afl-fbyc.html','https://www.modelscope.ai/api/v1/datasets/navmansh/vertex-drift-core-634/repo?Revision=master&FilePath=sv-AfL-fBYc.jpg'],
+['1','Story of Trader Nicolas Darvas || Trader making $2 Million','24:26','Learn the story of trader Nicolas Darvas and how he made $2 million.','video-sv-afl-fbyc.html','https://www.modelscope.ai/api/v1/datasets/navmansh/vertex-drift-core-634/repo?Revision=master&FilePath=sv-AfL-fBYc.jpg'],
       ['2','How to do Market Analysis?','20:16','Learn how to read the market and do a proper market analysis.','video-pwqwapbfm.html','https://www.modelscope.ai/api/v1/datasets/navmansh/tensor-foundry-core-955/repo?Revision=master&FilePath=pwQwWAPBVfM.jpg'],
       ['3','What is a TRADING PLAN?','39:53','Learn how to build a trading plan and trade with a clear roadmap.','video-0pewecxbn2m.html','https://www.modelscope.ai/api/v1/datasets/navmansh/vector-archive-studio-109/repo?Revision=master&FilePath=0PEWECxBN2M.jpg'],
       ['4','BASIC WORDS IN TRADING!','16:18','Learn the basic trading terms every beginner should know.','video-vuza5r97meq.html','https://www.modelscope.ai/api/v1/datasets/navmansh/vertex-drift-core-634/repo?Revision=master&FilePath=vuZA5R97mEQ.jpg'],
@@ -73,20 +73,16 @@ const FULL = "Learn the fundamentals of technical analysis and stock market trad
       ['22','Triangle Breakout Setup || Technical Setup','7:18','Learn how to identify and trade a triangle breakout setup.','video-_krohbfzk3i.html','https://www.modelscope.ai/api/v1/datasets/navmansh/vertex-drift-core-634/repo?Revision=master&FilePath=_kRoHbfzK3I.jpg'],
       ['23','Fake Retest Breakout || Technical Setup','6:44','Learn how to spot a fake retest breakout and avoid the trap.','video-a2mppv6qk_4.html','https://www.modelscope.ai/api/v1/datasets/navmansh/vertex-drift-core-634/repo?Revision=master&FilePath=a2mPpV6qK_4.jpg'],
       ['24','Symmetrical Triangle Breakout || Technical Setup','8:55','Learn how to trade a symmetrical triangle breakout setup.','video-ooilogjzudq.html','https://www.modelscope.ai/api/v1/datasets/navmansh/vertex-drift-core-634/repo?Revision=master&FilePath=OoilOgjzUdQ.jpg'],
-      ['25','Nifty Flag & Pole Breakout || Technical Series','7:48','Learn the Nifty flag and pole breakout pattern with live examples.','video-zm9emzopbi0.html','https://www.modelscope.ai/api/v1/datasets/navmansh/vertex-drift-core-634/repo?Revision=master&FilePath=zm9emzopBi0.jpg'],
-      ['26','Best Price Action FOREX Setups','29:02','Learn practical price action setups for FOREX trading.','video-a-vaxig4gzc.html','https://www.modelscope.ai/api/v1/datasets/navmansh/vertex-drift-core-634/repo?Revision=master&FilePath=a-VAXIg4gZc.jpg'],
-      ['27','PRICE ACTION + EMA STRATEGY!','12:42','Learn how to combine price action with the EMA to find high-probability trade setups.','video-vlds7qhIYE8.html','https://www.modelscope.ai/api/v1/datasets/naveensem/lunar-vault-x92-917/repo?Revision=master&FilePath=vldS7qhIYE8.jpg'],
-      ['28','What is ADX Indicator? || Trading','17:22','Learn what the ADX indicator measures and how to use it to spot strong trends.','video-lxx5pqjr16c.html','https://www.modelscope.ai/api/v1/datasets/naveensem/lunar-vault-x92-917/repo?Revision=master&FilePath=lxx5PQJr16c.jpg']
+      ['25','Nifty Flag & Pole Breakout || Technical Series','7:48','Learn the Nifty flag and pole breakout pattern with live examples.','video-zm9emzopbi0.html','https://www.modelscope.ai/api/v1/datasets/navmansh/vertex-drift-core-634/repo?Revision=master&FilePath=zm9emzopBi0.jpg']
     ],
     3: [
-      ['1','Naya Pradhan','38m','A new pradhan is elected and Abhishek worries about his job security…'],
-      ['2','Chunaav','34m','Election season arrives in Phulera and every vote suddenly matters…'],
-      ['3','Kisan','31m','Farmers gather at the panchayat office with a demand that cannot be ignored…'],
-      ['4','School','29m','A school-related complaint takes Abhishek on a tour of the village…'],
-      ['5','Doctor','33m','A medical camp turns chaotic when the whole village shows up at once…'],
-      ['6','Paise','30m','A missing file about funds sends the secretary into a panic…'],
-      ['7','Mukadma','36m','A legal notice lands at the panchayat office and nobody knows what to do…'],
-      ['8','Faisla','37m','Abhishek finally has to choose between his career and the village…']
+['1','Best Price Action FOREX Setups','29:02','Learn practical price action setups for FOREX trading.','video-a-vaxig4gzc.html','https://www.modelscope.ai/api/v1/datasets/navmansh/vertex-drift-core-634/repo?Revision=master&FilePath=a-VAXIg4gZc.jpg'],
+      ['2','PRICE ACTION + EMA STRATEGY!','12:42','Learn how to combine price action with the EMA to find high-probability trade setups.','video-vlds7qhIYE8.html','https://www.modelscope.ai/api/v1/datasets/naveensem/lunar-vault-x92-917/repo?Revision=master&FilePath=vldS7qhIYE8.jpg'],
+      ['3','What is ADX Indicator? || Trading','17:22','Learn what the ADX indicator measures and how to use it to spot strong trends.','video-lxx5pqjr16c.html','https://www.modelscope.ai/api/v1/datasets/naveensem/lunar-vault-x92-917/repo?Revision=master&FilePath=lxx5PQJr16c.jpg'],
+      ['4','What is VOLUME PROFILE?','6:53','Learn what volume profile is and how to read it to spot high-volume price zones.','video-kkoig1duvei.html','https://www.modelscope.ai/api/v1/datasets/naveensem/lunar-vault-x92-917/repo?Revision=master&FilePath=KkoIG1DUVeI.jpg'],
+      ['5','Top 5 Technical Mistakes Traders make in Trading!','5:50','Learn the five technical mistakes traders make most often and how to avoid them.','video-7lvh5e6xdie.html','https://www.modelscope.ai/api/v1/datasets/naveensem/lunar-vault-x92-917/repo?Revision=master&FilePath=7LVH5e6XDiE.jpg'],
+      ['6','Best Indicator for Intraday Trading in Trading View!','10:36','Learn which indicator works best for intraday trading on TradingView and how to use it.','video-v4fyrc5szve.html','https://www.modelscope.ai/api/v1/datasets/naveensem/lunar-vault-x92-917/repo?Revision=master&FilePath=V4fYRC5sZYE.jpg'],
+      ['7','How to identify Breakouts in Trading? || Types of Breakouts Explained','8:44','Learn how to spot breakouts and understand the different types of breakout setups.','video-r3cbksuitwm.html','https://www.modelscope.ai/api/v1/datasets/naveensem/lunar-vault-x92-917/repo?Revision=master&FilePath=r3cbKsUItwM.jpg']
     ],
     4: [
       ['1','Case-Mukadma','38m','Abhishek fears the police case for slapping Bhushan could ruin his career. Drunk and frustrated, he vents…'],
@@ -138,7 +134,7 @@ const FULL = "Learn the fundamentals of technical analysis and stock market trad
   }
   function renderEpisodes() {
     const all = SEASONS[currentSeason];
-    const list = (newest ? [...all].reverse() : all).slice(0, 28);
+    const list = (newest ? [...all].reverse() : all).slice(0, 25);
     document.getElementById('episodes').innerHTML = list.map((e, i) => `
       <a class="ep js-reveal" style="--d:${i * 80}ms" href="${e[4] || 'video-114655.html'}">
         <div class="ep__thumb t${(i % 8) + 1}">
