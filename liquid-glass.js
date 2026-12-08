@@ -19,7 +19,7 @@
   var AUTO_SELECTORS = [
     '.card', '.round', '.back',
     '.title-block h1', '.progress__tip', '.ctx-menu', '.ep-panel',
-    '.about-modal__inner', '.detail-modal__inner', '.resume',
+    '.about-modal__inner', '.detail-modal__inner',
     '.yt-btn', '.fib-settings', '.fib-modal__card',
     '.fib-modal__download', '.player-card',
     '.title-tip', '.time', '.detail-modal__close',
