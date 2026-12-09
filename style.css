@@ -220,6 +220,8 @@ html { font-size: calc(100vw / 1920); scroll-behavior: smooth; }
   }
   .lower > * { position: relative; z-index: 1; }
   .ep-rail { position: relative; }
+  .hscroll-tip { font-size: 13rem; font-weight: 600; letter-spacing: .02em; color: rgba(255,255,255,.45); margin: 0 0 10rem; }
+  .hscroll-tip kbd { font-family: inherit; font-size: 11rem; font-weight: 700; padding: 2rem 7rem; margin: 0 1rem; border-radius: 6rem; border: 1px solid rgba(255,255,255,.22); background: rgba(255,255,255,.08); color: rgba(255,255,255,.78); }
   .episodes {
     display: flex; gap: 23rem; overflow-x: auto; overflow-y: hidden;
     padding: 0 0 20rem; scrollbar-width: none;

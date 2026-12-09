@@ -118,10 +118,13 @@ body.ui-hidden .sheet { opacity: 0; visibility: hidden; pointer-events: none; }
 }
 .ep-panel.open { opacity: 1; visibility: visible; transform: none; pointer-events: auto; }
 body.ui-hidden .ep-panel { opacity: 0; visibility: hidden; pointer-events: none; }
-.ep-panel__head { font-size: 14px; font-weight: 700; padding: 2px 4px 14px; border-bottom: 1px solid rgba(255,255,255,.08); }
+.ep-panel__head { display: flex; align-items: center; justify-content: space-between; gap: 16px; font-size: 14px; font-weight: 700; padding: 2px 4px 14px; border-bottom: 1px solid rgba(255,255,255,.08); }
 .ep-panel__body { position: relative; display: flex; align-items: center; margin-top: 14px; padding: 0 76px; }
 .ep-panel__row { display: flex; gap: 14px; overflow-x: auto; scrollbar-width: none; scroll-behavior: smooth; }
 .ep-panel__row::-webkit-scrollbar { display: none; }
+.hscroll-tip { font-size: 11px; font-weight: 600; letter-spacing: .02em; color: rgba(255,255,255,.45); white-space: nowrap; }
+.hscroll-tip kbd { font-family: inherit; font-size: 10px; font-weight: 700; padding: 1px 6px; margin: 0 1px; border-radius: 6px; border: 1px solid rgba(255,255,255,.22); background: rgba(255,255,255,.08); color: rgba(255,255,255,.78); }
+.hscroll-tip--detail { display: block; margin: 10px 2px 0; }
 .ep-card { flex: 0 0 260px; width: 260px; color: #fff; text-decoration: none; }
 .reveal-armed .ep-card, .reveal-armed .detail-ep { opacity: 0; transform: translateY(14px) scale(.98); transition: opacity .34s ease, transform .34s cubic-bezier(.22,.61,.36,1); }
 .reveal-armed .ep-card.in-view, .reveal-armed .detail-ep.in-view { opacity: 1; transform: none; }
