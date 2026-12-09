@@ -103,14 +103,8 @@ const FULL = "Learn the fundamentals of technical analysis and stock market trad
       ['25','What is SMC or SMART MONEY CONCEPT?','26:57','Learn what SMC and smart money concepts are in trading.','video-qvhghbfur8.html','https://www.modelscope.ai/api/v1/datasets/naveensem/lunar-vault-x92-917/repo?Revision=master&FilePath=QVHGHFBfur8.jpg']
     ],
     4: [
-      ['1','Case-Mukadma','38m','Abhishek fears the police case for slapping Bhushan could ruin his career. Drunk and frustrated, he vents…'],
-      ['2','Zamidar','36m','A land dispute brings old rivalries back to the surface in Phulera…'],
-      ['3','Bijli','32m','Power cuts return, and this time Abhishek has a plan of his own…'],
-      ['4','Laptop','30m','A missing laptop creates confusion at the panchayat office…'],
-      ['5','Khel','34m','A village sports event turns competitive in ways nobody expected…'],
-      ['6','Khoj','31m','Abhishek takes on the role of detective for a missing possession…'],
-      ['7','Dawa','29m','A health camp reveals a surprising side of the village…'],
-      ['8','Samapti','40m','The season closes with a choice that will change Phulera forever…']
+['1','Options OI is a TRAP!','9:23','Learn why options open interest can trap traders and how to trade smarter.','video-61lsfgorjfk.html','https://www.modelscope.ai/api/v1/datasets/naveensem/lunar-vault-x92-917/repo?Revision=master&FilePath=61LsfgoRJFk.jpg'],
+      ['2','Secret Trap Trading Strategy REVEALED!','16:35','Learn the secret trap trading strategy revealed with live examples.','video-di3ydbq9b6m.html','https://www.modelscope.ai/api/v1/datasets/naveensem/lunar-vault-x92-917/repo?Revision=master&FilePath=DI3ydbq9b6M.jpg']
     ],
     5: [
       ['1','Naya Adhyay','42m','A new chapter begins in Phulera as Abhishek faces a fresh set of challenges…']
@@ -157,9 +151,6 @@ const FULL = "Learn the fundamentals of technical analysis and stock market trad
       ['5','How to Control Losses as a Trader | Risk Management','20:21','Learn loss control before starting the bigger course.','video-z0t-owvrugo-stock.html','https://www.modelscope.ai/api/v1/datasets/naveensem/lunar-vault-x92-917/repo?Revision=master&FilePath=Z0T-OWvruGo.jpg'],
       ['6','3 Trading Psychology Mistakes You Must Correct','24:18','Fix common trading psychology mistakes early on.','video-lyr7pbtcors-stock.html','https://www.modelscope.ai/api/v1/datasets/naveensem/lunar-vault-x92-917/repo?Revision=master&FilePath=lYr7pBtCORs.jpg'],
       ['7','Basic to Advanced Stock Market Trading Course','59:59','A complete course from basics to advanced stock market trading.','video-iogynoedzdk-stock.html','https://www.modelscope.ai/api/v1/datasets/naveensem/lunar-vault-x92-917/repo?Revision=master&FilePath=iogYnOEDzdk.jpg']
-    ],
-    10: [
-      ['1','Options OI is a TRAP!','9:23','Learn why options open interest can trap traders and how to trade smarter.','video-61lsfgorjfk.html','https://www.modelscope.ai/api/v1/datasets/naveensem/lunar-vault-x92-917/repo?Revision=master&FilePath=61LsfgoRJFk.jpg']
     ]
   };
   const SEASON_NAMES = { 6: 'Booming Bulls Option Trading course', 7: 'Crypto Trading Course By Booming bulls', 8: 'Forex Trading || Booming Bulls', 9: 'Stock Market Trading || booming bulls' };
