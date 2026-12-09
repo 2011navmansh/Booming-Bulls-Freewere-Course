@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Download — Booming Bulls</title>
+<style>
+  body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: #0b0d10; color: #fff; font-family: Manrope, Arial, sans-serif; }
+  .box { text-align: center; padding: 24px; }
+  .box h1 { font-size: 18px; margin: 0 0 8px; }
+  .box p { color: #9aa3ad; font-size: 14px; margin: 0 0 18px; }
+  .box a { display: inline-flex; padding: 10px 18px; border-radius: 999px; background: #fff; color: #0b0d10; font-size: 13px; font-weight: 700; text-decoration: none; }
+</style>
+</head>
+<body>
+<div class="box">
+  <h1>Fib Master Setup.pdf</h1>
+  <p>Preparing your download…</p>
+  <a id="dl" href="#" download="Fib Master Setup.pdf">Download again</a>
+</div>
+<script>
+var KEY = 'linkhold';
+var FILES = {
+  '426zsgfwufhl': { name: 'Fib Master Setup.pdf', brand: 'Booming Bulls', creator: '@Booming Bulls', page: 'video-3gj7mbz0vhs.html', payload: 'BB0aGxtVQ0sbHhlFBQAIAQAaDQQYCkIFBUYPGwFAGlVDDQ8fCRwJEB9GAAoeCgkKHwwDRA0MBAtBDwcOBAtBXFheXEZeXV5LHgweBFc9CRIFGgcEBlIBBR8dCxlOKQUICTkPHwBSKg0OTFxbJQ4fEAkbS1lYPAkQGRlAGwwJ' }
+};
+function unpack(p) {
+  var s = atob(p), o = '';
+  for (var i = 0; i < s.length; i++) { o += String.fromCharCode(s.charCodeAt(i) ^ KEY.charCodeAt(i % KEY.length)); }
+  return o;
+}
+var id = new URLSearchParams(location.search).get('f');
+var entry = id ? FILES[id] : null;
+if (entry) {
+  var url = unpack(entry.payload);
+  document.getElementById('dl').href = url;
+  var t = document.createElement('a');
+  t.href = url;
+  t.download = entry.name;
+  document.body.appendChild(t);
+  t.click();
+  t.remove();
+}
+</script>
+</body>
+</html>

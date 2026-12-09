@@ -21,6 +21,7 @@
     '.title-block h1', '.progress__tip', '.ctx-menu', '.ep-panel',
     '.yt-btn', '.fib-settings', '.fib-modal__card',
     '.shortcut-settings', '.shortcut-modal__card',
+    '.fibpdf-settings',
     '.fib-modal__download', '.player-card',
     '.title-tip', '.time',
     '.about-modal__head button', '.fib-modal__close', '.fib-modal__hint',
