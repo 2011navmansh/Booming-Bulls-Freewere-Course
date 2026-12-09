@@ -104,7 +104,12 @@ const FULL = "Learn the fundamentals of technical analysis and stock market trad
     ],
     4: [
 ['1','Options OI is a TRAP!','9:23','Learn why options open interest can trap traders and how to trade smarter.','video-61lsfgorjfk.html','https://www.modelscope.ai/api/v1/datasets/naveensem/lunar-vault-x92-917/repo?Revision=master&FilePath=61LsfgoRJFk.jpg'],
-      ['2','Secret Trap Trading Strategy REVEALED!','16:35','Learn the secret trap trading strategy revealed with live examples.','video-di3ydbq9b6m.html','https://www.modelscope.ai/api/v1/datasets/naveensem/lunar-vault-x92-917/repo?Revision=master&FilePath=DI3ydbq9b6M.jpg']
+      ['2','Secret Trap Trading Strategy REVEALED!','16:35','Learn the secret trap trading strategy revealed with live examples.','video-di3ydbq9b6m.html','https://www.modelscope.ai/api/v1/datasets/naveensem/lunar-vault-x92-917/repo?Revision=master&FilePath=DI3ydbq9b6M.jpg'],
+      ['3','This Strategy will make you Profitable! 💸','18:30','Learn a practical trading strategy that can help you trade profitably.','video-kakfchv-ylo.html','https://www.modelscope.ai/api/v1/datasets/naveensem/lunar-vault-x92-917/repo?Revision=master&FilePath=kakFchv-ylo.jpg'],
+      ['4','What is Liquidity in Trading? || Explained in ENGLISH!','14:57','Learn what liquidity is in trading, explained clearly in English.','video-jg_rcghyd1u.html','https://www.modelscope.ai/api/v1/datasets/naveensem/lunar-vault-x92-917/repo?Revision=master&FilePath=jG_RCGhYd1U.jpg'],
+      ['5','What is FAIR VALUE GAP &amp; Inverse FVG? || Explained in ENGLISH!','23:25','Learn what fair value gaps and inverse FVGs are, explained in English.','video-wlidafawvq.html','https://www.modelscope.ai/api/v1/datasets/naveensem/lunar-vault-x92-917/repo?Revision=master&FilePath=wLIdaNFAWVQ.jpg'],
+      ['6','Best Intraday Trading Strategy!🚀 || Sniper Headshot Entry in ENGLISH','20:31','Learn a sniper-style intraday entry strategy in clear English.','video-8huu4p25zea.html','https://www.modelscope.ai/api/v1/datasets/naveensem/lunar-vault-x92-917/repo?Revision=master&FilePath=8Huu4P25ZEA.jpg'],
+      ['7','Best Trading Strategy Anyone Can Learn! (Works in 2025)','10:51','Learn a simple trading strategy anyone can learn and apply.','video-t_vlpxyqj0u.html','https://www.modelscope.ai/api/v1/datasets/naveensem/lunar-vault-x92-917/repo?Revision=master&FilePath=T_VlPXyqj0U.jpg']
     ],
     5: [
       ['1','Naya Adhyay','42m','A new chapter begins in Phulera as Abhishek faces a fresh set of challenges…']
