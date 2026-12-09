@@ -87,7 +87,9 @@ const FULL = "Learn the fundamentals of technical analysis and stock market trad
       ['9','Candlestick Patterns Explained || Stock Market Trading','16:42','Learn to read candlestick patterns and what they signal on the chart.','video-6sv6edxkkjk.html','https://www.modelscope.ai/api/v1/datasets/naveensem/lunar-vault-x92-917/repo?Revision=master&FilePath=6SV6EDXkKJk.jpg'],
       ['10','Master Chart Patterns in Trading | Complete Chart Pattern Guide','16:29','Learn to identify and trade the most common chart patterns.','video-w8xurv63ao.html','https://www.modelscope.ai/api/v1/datasets/naveensem/lunar-vault-x92-917/repo?Revision=master&FilePath=W8XueRV63Ao.jpg'],
       ['11','What is VOLUME PROFILE &amp; POC || Full Guide','23:55','Learn how volume profile and POC reveal high-volume price levels.','video-99fq_as8wuo.html','https://www.modelscope.ai/api/v1/datasets/naveensem/lunar-vault-x92-917/repo?Revision=master&FilePath=99fQ_As8Wuo.jpg'],
-      ['12','How to Use FRVP in Live Trading?','13:36','Learn how to apply FRVP in live trading setups.','video-et4kr2hdxoe.html','https://www.modelscope.ai/api/v1/datasets/naveensem/lunar-vault-x92-917/repo?Revision=master&FilePath=eT4kr2HDXoE.jpg']
+      ['12','How to Use FRVP in Live Trading?','13:36','Learn how to apply FRVP in live trading setups.','video-et4kr2hdxoe.html','https://www.modelscope.ai/api/v1/datasets/naveensem/lunar-vault-x92-917/repo?Revision=master&FilePath=eT4kr2HDXoE.jpg'],
+      ['13','Basics of Candlesticks for Beginners','19:01','Learn the basics of candlesticks and how to read them on a chart.','video-hwiq-7ug2k4.html','https://www.modelscope.ai/api/v1/datasets/naveensem/lunar-vault-x92-917/repo?Revision=master&FilePath=HwIQ-7ug2K4.jpg'],
+      ['14','How to get TradingView Premium Features for Free?','8:34','Learn how to access TradingView premium features for free.','video-rfszp7hjdsu.html','https://www.modelscope.ai/api/v1/datasets/naveensem/lunar-vault-x92-917/repo?Revision=master&FilePath=RFSZP7HjDSU.jpg']
     ],
     4: [
       ['1','Case-Mukadma','38m','Abhishek fears the police case for slapping Bhushan could ruin his career. Drunk and frustrated, he vents…'],
