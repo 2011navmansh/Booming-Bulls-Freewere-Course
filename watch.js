@@ -238,6 +238,16 @@
     b.addEventListener('click', function () { page('main'); });
   });
 
+  if (!sheet.querySelector('.speed-opt[data-speed="0.25"]')) {
+    var firstSpeedOpt = sheet.querySelector('.speed-opt[data-speed="0.5"]');
+    if (firstSpeedOpt) {
+      var slowOpt = document.createElement('button');
+      slowOpt.className = 'speed-opt';
+      slowOpt.dataset.speed = '0.25';
+      slowOpt.textContent = '0.25x';
+      firstSpeedOpt.parentNode.insertBefore(slowOpt, firstSpeedOpt);
+    }
+  }
   document.getElementById('speedRow').addEventListener('click', function () { page('speed'); });
   document.getElementById('sleepRow').addEventListener('click', function () { page('sleep'); });
   sheet.querySelectorAll('.speed-opt').forEach(function (btn) {

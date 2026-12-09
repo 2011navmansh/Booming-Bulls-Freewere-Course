@@ -17,6 +17,7 @@
   };
 
   var AUTO_SELECTORS = [
+    '.sheet',
     '.card', '.round', '.back',
     '.title-block h1', '.progress__tip', '.ctx-menu', '.ep-panel',
     '.yt-btn', '.fib-settings', '.fib-modal__card',
