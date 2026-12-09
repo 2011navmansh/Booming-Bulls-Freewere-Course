@@ -157,6 +157,9 @@ const FULL = "Learn the fundamentals of technical analysis and stock market trad
       ['5','How to Control Losses as a Trader | Risk Management','20:21','Learn loss control before starting the bigger course.','video-z0t-owvrugo-stock.html','https://www.modelscope.ai/api/v1/datasets/naveensem/lunar-vault-x92-917/repo?Revision=master&FilePath=Z0T-OWvruGo.jpg'],
       ['6','3 Trading Psychology Mistakes You Must Correct','24:18','Fix common trading psychology mistakes early on.','video-lyr7pbtcors-stock.html','https://www.modelscope.ai/api/v1/datasets/naveensem/lunar-vault-x92-917/repo?Revision=master&FilePath=lYr7pBtCORs.jpg'],
       ['7','Basic to Advanced Stock Market Trading Course','59:59','A complete course from basics to advanced stock market trading.','video-iogynoedzdk-stock.html','https://www.modelscope.ai/api/v1/datasets/naveensem/lunar-vault-x92-917/repo?Revision=master&FilePath=iogYnOEDzdk.jpg']
+    ],
+    10: [
+      ['1','Options OI is a TRAP!','9:23','Learn why options open interest can trap traders and how to trade smarter.','video-61lsfgorjfk.html','https://www.modelscope.ai/api/v1/datasets/naveensem/lunar-vault-x92-917/repo?Revision=master&FilePath=61LsfgoRJFk.jpg']
     ]
   };
   const SEASON_NAMES = { 6: 'Booming Bulls Option Trading course', 7: 'Crypto Trading Course By Booming bulls', 8: 'Forex Trading || Booming Bulls', 9: 'Stock Market Trading || booming bulls' };
