@@ -110,7 +110,8 @@ const FULL = "Learn the fundamentals of technical analysis and stock market trad
       ['5','What is FAIR VALUE GAP &amp; Inverse FVG? || Explained in ENGLISH!','23:25','Learn what fair value gaps and inverse FVGs are, explained in English.','video-wlidafawvq.html','https://www.modelscope.ai/api/v1/datasets/naveensem/lunar-vault-x92-917/repo?Revision=master&FilePath=wLIdaNFAWVQ.jpg'],
       ['6','Best Intraday Trading Strategy!🚀 || Sniper Headshot Entry in ENGLISH','20:31','Learn a sniper-style intraday entry strategy in clear English.','video-8huu4p25zea.html','https://www.modelscope.ai/api/v1/datasets/naveensem/lunar-vault-x92-917/repo?Revision=master&FilePath=8Huu4P25ZEA.jpg'],
       ['7','Best Trading Strategy Anyone Can Learn! (Works in 2025)','10:51','Learn a simple trading strategy anyone can learn and apply.','video-t_vlpxyqj0u.html','https://www.modelscope.ai/api/v1/datasets/naveensem/lunar-vault-x92-917/repo?Revision=master&FilePath=T_VlPXyqj0U.jpg'],
-      ['8','Nifty Strategy for Intraday Trading || How to Trade Nifty','34:59','Learn an intraday Nifty strategy and how to trade Nifty confidently.','video-gnobyc3zeoo.html','https://www.modelscope.ai/api/v1/datasets/naveensem/lunar-vault-x92-917/repo?Revision=master&FilePath=gNoByC3ZEOo.jpg']
+      ['8','Nifty Strategy for Intraday Trading || How to Trade Nifty','34:59','Learn an intraday Nifty strategy and how to trade Nifty confidently.','video-gnobyc3zeoo.html','https://www.modelscope.ai/api/v1/datasets/naveensem/lunar-vault-x92-917/repo?Revision=master&FilePath=gNoByC3ZEOo.jpg'],
+      ['9','Forex Trap Trading Strategy!','19:22','Learn the forex trap trading strategy and spot trap moves early.','video-uua61jn45vm.html','https://www.modelscope.ai/api/v1/datasets/naveensem/lunar-vault-x92-917/repo?Revision=master&FilePath=uUa61jN45vM.jpg']
     ],
     5: [
       ['1','Naya Adhyay','42m','A new chapter begins in Phulera as Abhishek faces a fresh set of challenges…']
