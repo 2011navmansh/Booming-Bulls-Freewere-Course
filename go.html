@@ -21,7 +21,8 @@
 <script>
 var KEY = 'linkhold';
 var FILES = {
-  '426zsgfwufhl': { name: 'Fib Master Setup.pdf', brand: 'Booming Bulls', creator: '@Booming Bulls', page: 'video-3gj7mbz0vhs.html', payload: 'BB0aGxtVQ0sIBUAHAQEHDAMaGkUMHwgKH0cBGQ9ADRQFRhhaRwsNEA0aCx8bQAIFGgwLBRsKAUsJCgYERQkFAQANQ1NcWF5JWltcRBoKHAtTOwsdARwFCwJUAwobGwkWSi8HBw0/DRAEVCgCCkpeVCEIHR8NHUlWXDoLHx0fQhQIDw==' }
+  '426zsgfwufhl': { name: 'Fib Master Setup.pdf', brand: 'Booming Bulls', creator: '@Booming Bulls', page: 'video-3gj7mbz0vhs.html', payload: 'BB0aGxtVQ0sIBUAHAQEHDAMaGkUMHwgKH0cBGQ9ADRQFRhhaRwsNEA0aCx8bQAIFGgwLBRsKAUsJCgYERQkFAQANQ1NcWF5JWltcRBoKHAtTOwsdARwFCwJUAwobGwkWSi8HBw0/DRAEVCgCCkpeVCEIHR8NHUlWXDoLHx0fQhQIDw==' },
+  'cvj1861p7vdd': { name: 'Negative RRR Strategy Part 1 + 2 .pdf', brand: 'Booming Bulls', creator: '@Booming Bulls', page: 'video-lb4yel3ncws.html', payload: 'BB0aGxtVQ0sIBUAHAQEHDAMaGkUMHwgKH0cBGQ9ADRQFRhhaRwsNEA0aCx8bQAIFGgwLBRsKAUsdHA8ZHBVBAx4ACkYEDg5JW15WRBoKHAtTOwsdARwFCwJUAwobGwkWSi8HBw0/DRAEVCAODw4YDRoMS1lYPT42SVteOBwdDRAJDhdOWl88BR4dS1lYXklWXExcKU1dXFZJW15FGAsK' }
 };
 function unpack(p) {
   var s = atob(p), o = '';
@@ -32,6 +33,8 @@ var id = new URLSearchParams(location.search).get('f');
 var entry = id ? FILES[id] : null;
 if (entry) {
   var url = unpack(entry.payload);
+  document.querySelector('h1').textContent = entry.name;
+  document.getElementById('dl').download = entry.name;
   document.getElementById('dl').href = url;
   var t = document.createElement('a');
   t.href = url;
