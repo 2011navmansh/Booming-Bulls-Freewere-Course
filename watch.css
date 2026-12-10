@@ -72,7 +72,7 @@ body.ui-hidden .sheet { opacity: 0; visibility: hidden; pointer-events: none; }
 
 /* idle overlay — appears 1.5s after the cursor stops while paused */
 .idle-overlay {
-  position: absolute; left: 5.5%; top: 50%; z-index: 8;
+  position: absolute; left: 5.5%; top: 50%; z-index: 4;
   width: min(430px, 46%); transform: translateY(-46%);
   opacity: 0; visibility: hidden; pointer-events: none;
   transition: opacity .4s ease, transform .4s ease, visibility .4s;
@@ -373,7 +373,7 @@ body.ui-hidden .ep-panel { opacity: 0; visibility: hidden; pointer-events: none;
 .about-stat b { display: block; margin-top: 5px; font-size: 13px; color: #fff; }
 
 /* title hover tooltip */
-.title-block { cursor: pointer; }
+.title-block h1 { cursor: pointer; }
 .title-tip {
   position: absolute; left: 50%; top: calc(100% + 8px); transform: translateX(-50%) scale(.82);
   padding: 4px 8px; border-radius: 5px; white-space: nowrap;
@@ -564,7 +564,7 @@ body.ui-hidden .ep-panel { opacity: 0; visibility: hidden; pointer-events: none;
 @media (max-width: 700px) {
   .title-block { top: 70px; }
   .title-block p { font-size: 10px; }
-  .idle-overlay { left: 16px; top: 42%; width: 78%; }
+  .idle-overlay { left: 16px; top: 40%; width: min(300px, 76%); }
   .idle-overlay__desc { font-size: 12px; }
   .ep-panel { left: 10px; right: 10px; bottom: 92px; }
   .hscroll-tip { display: none; } /* touch devices swipe — no Shift key */
@@ -576,13 +576,15 @@ body.ui-hidden .ep-panel { opacity: 0; visibility: hidden; pointer-events: none;
   .ep-panel__arrow { display: none; }
   .back { top: 14px; left: 14px; width: 34px; height: 34px; }
   .back svg { width: 19px; height: 19px; }
-  .title-block h1 { font-size: 13px; padding: 6px 12px; max-width: 92%; }
+  .title-block h1 { font-size: 13px; padding: 6px 12px; max-width: 92%; text-shadow: 0 1px 3px rgba(0,0,0,.9), 0 0 14px rgba(0,0,0,.55); }
+  .title-block p { text-shadow: 0 1px 3px rgba(0,0,0,.9), 0 0 10px rgba(0,0,0,.5); }
   /* all controls in ONE row: compact buttons, plain-text timer, icon-only YouTube button */
   .progress { margin: 0 12px; }
   .controls { padding: 6px 10px 10px; flex-wrap: nowrap; }
   .controls__left, .controls__right { gap: 4px; flex: none; }
   .controls__right { gap: 6px; }
   .settings-btn, .ctrl { width: 26px; height: 26px; }
+  #back10, #fwd10 { width: 26px; height: 26px; }
   .ctrl svg { width: 17px; height: 17px; }
   #playBtn svg { width: 21px; height: 21px; }
   .ctrl img, #back10 img, #fwd10 img, #queueBtn img, #settingsBtn img, #fullBtn img { width: 17px; height: 17px; }
@@ -613,12 +615,13 @@ body.ui-hidden .ep-panel { opacity: 0; visibility: hidden; pointer-events: none;
   .back { top: 12px; left: 12px; width: 32px; height: 32px; }
   .back svg { width: 18px; height: 18px; }
   .title-block { top: 32px; }
-  .title-block h1 { font-size: 13px; padding: 6px 14px; max-width: 70%; }
-  .title-block p { font-size: 10px; margin-top: 5px; }
+  .title-block h1 { font-size: 13px; padding: 6px 14px; max-width: 70%; text-shadow: 0 1px 3px rgba(0,0,0,.9), 0 0 14px rgba(0,0,0,.55); }
+  .title-block p { font-size: 10px; margin-top: 5px; text-shadow: 0 1px 3px rgba(0,0,0,.9), 0 0 10px rgba(0,0,0,.5); }
   .progress { margin: 0 16px; height: 14px; }
   .controls { padding: 2px 14px 8px; }
   .controls__left, .controls__right { gap: 8px; }
   .ctrl { width: 26px; height: 26px; }
+  #back10, #fwd10 { width: 26px; height: 26px; }
   .ctrl svg { width: 17px; height: 17px; }
   #playBtn svg { width: 21px; height: 21px; }
   .ctrl img, #back10 img, #fwd10 img, #queueBtn img, #settingsBtn img, #fullBtn img { width: 17px; height: 17px; }
@@ -626,7 +629,7 @@ body.ui-hidden .ep-panel { opacity: 0; visibility: hidden; pointer-events: none;
   .time { font-size: 11px; padding: 4px 8px; }
   .yt-btn { padding: 5px 9px; font-size: 10px; }
   .yt-btn svg { width: 15px; height: 15px; }
-  .idle-overlay { left: 20px; top: 44%; width: min(340px, 42vw); }
+  .idle-overlay { left: 24px; top: 52%; width: min(250px, 34vw); }
   .idle-overlay__desc { font-size: 12px; }
   .ep-panel { bottom: 78px; max-height: calc(100vh - 140px); overflow-y: auto; }
   .ep-panel__head { font-size: 12px; padding-bottom: 10px; }
@@ -649,6 +652,7 @@ body.ui-hidden .ep-panel { opacity: 0; visibility: hidden; pointer-events: none;
   .controls__left, .controls__right { gap: 2px; }
   .controls__right { gap: 4px; }
   .settings-btn, .ctrl { width: 24px; height: 24px; }
+  #back10, #fwd10 { width: 24px; height: 24px; }
   .ctrl svg, .ctrl img, #back10 img, #fwd10 img, #queueBtn img, #settingsBtn img, #fullBtn img { width: 16px; height: 16px; }
   #playBtn svg { width: 19px; height: 19px; }
   .time { font-size: 9px; padding: 3px 2px; }

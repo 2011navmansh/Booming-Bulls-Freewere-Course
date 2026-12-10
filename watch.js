@@ -147,7 +147,7 @@
   stage.addEventListener('mousemove', showUI);
   stage.addEventListener('click', function (e) {
     if (dragging) return;
-    if (e.target.closest('.player, .sheet, .title-block, .back')) return;
+    if (e.target.closest('.player, .sheet, .title-block h1, .back')) return;
     showUI();
     setPlaying(!playing);
   });
@@ -280,7 +280,7 @@
   var modal = document.getElementById('detailModal');
   function openModal() { document.body.classList.remove('ui-hidden'); modal.classList.add('open'); if (checkDetailRow) checkDetailRow(); }
   function closeModal() { modal.classList.remove('open'); }
-  document.getElementById('titleBlock').addEventListener('click', openModal);
+  document.getElementById('titleBlock').addEventListener('click', function (e) { if (e.target.closest('h1')) openModal(); });
   document.getElementById('titleBlock').addEventListener('keydown', function (e) {
     if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openModal(); }
   });
