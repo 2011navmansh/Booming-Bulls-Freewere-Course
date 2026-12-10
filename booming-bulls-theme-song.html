@@ -62,10 +62,13 @@
   .track__title { font-size: 30rem; font-weight: 800; letter-spacing: -.4rem; }
   .track__artist { margin-top: 8rem; font-size: 14rem; color: #9fb2a8; }
   .seek {
-    position: relative; height: 6rem; margin: 32rem 0 10rem;
-    border-radius: 99rem; background: rgba(255,255,255,.16); cursor: pointer;
+    position: relative; height: 24rem; margin: 20rem 0 2rem; cursor: pointer; touch-action: none;
   }
-  .seek__fill { width: 0; height: 100%; border-radius: 99rem; background: linear-gradient(90deg, #22e6ff, #8ef2c0); }
+  .seek::before {
+    content: ""; position: absolute; left: 0; right: 0; top: 50%; height: 6rem;
+    transform: translateY(-50%); border-radius: 99rem; background: rgba(255,255,255,.16);
+  }
+  .seek__fill { position: absolute; top: 50%; transform: translateY(-50%); width: 0; height: 6rem; border-radius: 99rem; background: linear-gradient(90deg, #22e6ff, #8ef2c0); }
   .seek__knob {
     position: absolute; top: 50%; left: 0; width: 14rem; height: 14rem; border-radius: 50%;
     background: #fff; transform: translate(-50%, -50%); box-shadow: 0 0 14rem rgba(34,230,255,.75);
@@ -110,13 +113,42 @@
     h1 { font-size: 40rem; letter-spacing: -1rem; }
     .sub { font-size: 15rem; }
     .player-card { width: 100%; padding: 22rem; flex-direction: column; gap: 22rem; }
-    .cover { flex: none; width: 100%; height: 210rem; }
+    .cover { flex: none; width: 100%; height: 190rem; }
     .track__title { font-size: 24rem; }
     .track__artist { font-size: 13rem; }
-    .controls { flex-wrap: wrap; gap: 12rem; }
-    .volume { width: 100%; margin-left: 0; }
+    .controls { flex-wrap: wrap; gap: 12rem; justify-content: center; }
+    .volume { width: 100%; margin: 6rem 0 0; order: 3; }
     .volume input { flex: 1; }
+    .yt { order: 4; margin: 2rem auto 0; }
     .back { top: 20rem; left: 20rem; }
+  }
+</style>
+<style>
+  /* landscape phones: width >760 gets desktop rem-scaling (everything ~42% tiny) — override key sizes in px */
+  @media (max-height: 500px) {
+    .wrap { padding: 56px 20px 28px; }
+    .eyebrow { font-size: 11px; letter-spacing: 3px; }
+    h1 { font-size: 34px; margin: 10px 0 4px; letter-spacing: -.5px; }
+    .sub { font-size: 14px; }
+    .player-card { width: min(680px, 100%); margin-top: 26px; padding: 18px; gap: 24px; border-radius: 22px; }
+    .cover { flex: 0 0 150px; width: 150px; height: 150px; border-radius: 16px; }
+    .track__title { font-size: 22px; }
+    .track__artist { font-size: 13px; }
+    .seek { height: 28px; margin: 18px 0 4px; }
+    .seek::before, .seek__fill { height: 5px; }
+    .times { font-size: 11px; }
+    .controls { margin-top: 14px; gap: 12px; }
+    .ctrl { width: 38px; height: 38px; }
+    .ctrl svg { width: 16px; height: 16px; }
+    .play { width: 52px; height: 52px; }
+    .play svg { width: 20px; height: 20px; }
+    .volume svg { width: 18px; height: 18px; }
+    .volume input { width: 80px; }
+    .yt { padding: 8px 12px; font-size: 12px; }
+    .yt svg { width: 14px; height: 14px; }
+    .note { margin-top: 20px; font-size: 11px; }
+    .back { top: 12px; left: 12px; width: 36px; height: 36px; }
+    .back svg { width: 18px; height: 18px; }
   }
 </style>
 </head>

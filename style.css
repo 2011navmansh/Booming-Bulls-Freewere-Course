@@ -351,7 +351,9 @@ html { font-size: calc(100vw / 1920); scroll-behavior: smooth; }
     .scroll-reveal { opacity: 1; transform: none; transition: none; }
   }
 
-  @media (max-width: 760px) {
+  /* mobile layout on narrow screens AND on short landscape phones (width >760 but height tiny),
+     otherwise landscape phones get the desktop rem-scaled layout with ~7px unreadable text */
+  @media (max-width: 760px), (max-height: 500px) and (max-width: 1100px) {
     html { font-size: calc(100vw / 420); }
     .card, .prime { display: none; }
     /* landscape backdrop shown full-width at the top (no zoomed portrait crop),

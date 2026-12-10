@@ -130,7 +130,8 @@ const FULL = "Learn the fundamentals of technical analysis and stock market trad
       ['25','The Real Truth About Funded Trading! || Prop Firm Trading','22:45','Learn the real truth about funded trading and how prop firm trading actually works.','video-spjmelwhzk0.html','https://dl.linkhost.dpdns.org/api/v1/datasets/naveensem/lunar-vault-x92-917/repo?Revision=master&FilePath=SpjmELwHzK0.jpg']
     ],
     5: [
-      ['1','Best Trading Strategy for Prop Firms with Notes and Examples!','14:02','Learn the best trading strategy for prop firms with notes and examples to clear funding challenges.','video-lb4yel3ncws.html','https://dl.linkhost.dpdns.org/api/v1/datasets/naveensem/lunar-vault-x92-917/repo?Revision=master&FilePath=Lb4yel3nCws.jpg']
+      ['1','Best Trading Strategy for Prop Firms with Notes and Examples!','14:02','Learn the best trading strategy for prop firms with notes and examples to clear funding challenges.','video-lb4yel3ncws.html','https://dl.linkhost.dpdns.org/api/v1/datasets/naveensem/lunar-vault-x92-917/repo?Revision=master&FilePath=Lb4yel3nCws.jpg'],
+      ['2','Prop Firm Rules Explained || Funded Friday','23:25','Learn the prop firm rules and how funded accounts work in this Funded Friday session.','video-y1tss__5cbo.html','https://dl.linkhost.dpdns.org/api/v1/datasets/naveensem/lunar-vault-x92-917/repo?Revision=master&FilePath=y1TsS__5Cbo.jpg']
     ],
     6: [
       ['1','Trading for Beginners 2026 || Complete Step-by-Step Roadmap','23:24','Learn a complete step-by-step roadmap for beginner traders in 2026.','video-ngecbdqxs00-opt.html','https://dl.linkhost.dpdns.org/api/v1/datasets/naveensem/lunar-vault-x92-917/repo?Revision=master&FilePath=ngEcBdQxs00.jpg'],
