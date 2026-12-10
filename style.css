@@ -14,7 +14,7 @@ html { font-size: calc(100vw / 1920); scroll-behavior: smooth; }
     position: relative; z-index: 5;
     height: 970rem; overflow: visible;
     background-color: #24170b;
-    background-image: url("https://www.modelscope.ai/api/v1/datasets/navmansh/hyper-data-one-244/repo?Revision=master&FilePath=thumbnail-mb0AeY9YyPg-1280x720.jpg");
+    background-image: url("https://dl.linkhost.dpdns.org/api/v1/datasets/navmansh/hyper-data-one-244/repo?Revision=master&FilePath=thumbnail-mb0AeY9YyPg-1280x720.jpg");
     background-position: center 32%;
     background-size: cover;
     background-repeat: no-repeat;
@@ -206,7 +206,7 @@ html { font-size: calc(100vw / 1920); scroll-behavior: smooth; }
   /* blurred continuation of the hero image */
   .lower::before {
     content: ""; position: absolute; inset: -80rem -60rem;
-    background-image: url("https://www.modelscope.ai/api/v1/datasets/navmansh/hyper-data-one-244/repo?Revision=master&FilePath=thumbnail-mb0AeY9YyPg-1280x720.jpg");
+    background-image: url("https://dl.linkhost.dpdns.org/api/v1/datasets/navmansh/hyper-data-one-244/repo?Revision=master&FilePath=thumbnail-mb0AeY9YyPg-1280x720.jpg");
     background-size: cover; background-position: center 32%;
     filter: blur(70px) saturate(1.15) brightness(.42);
     transform: scale(1.08);
