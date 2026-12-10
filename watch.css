@@ -583,16 +583,16 @@ body.ui-hidden .ep-panel { opacity: 0; visibility: hidden; pointer-events: none;
   .controls { padding: 6px 10px 10px; flex-wrap: nowrap; }
   .controls__left, .controls__right { gap: 4px; flex: none; }
   .controls__right { gap: 6px; }
-  .settings-btn, .ctrl { width: 26px; height: 26px; }
-  #back10, #fwd10 { width: 26px; height: 26px; }
-  .ctrl svg { width: 17px; height: 17px; }
-  #playBtn svg { width: 21px; height: 21px; }
-  .ctrl img, #back10 img, #fwd10 img, #queueBtn img, #settingsBtn img, #fullBtn img { width: 17px; height: 17px; }
-  #muteBtn svg { width: 18px; height: 18px; }
-  .time { font-size: 10px; padding: 3px 6px; margin-left: 0; background: transparent; border-color: transparent; backdrop-filter: none; -webkit-backdrop-filter: none; box-shadow: none; }
+  .settings-btn, .ctrl { width: 28px; height: 28px; }
+  #back10, #fwd10 { width: 28px; height: 28px; }
+  .ctrl svg { width: 19px; height: 19px; }
+  #playBtn svg { width: 23px; height: 23px; }
+  .ctrl img, #back10 img, #fwd10 img, #queueBtn img, #settingsBtn img, #fullBtn img { width: 19px; height: 19px; }
+  #muteBtn svg { width: 20px; height: 20px; }
+  .time { font-size: 11px; padding: 3px 6px; margin-left: 0; background: transparent; border-color: transparent; backdrop-filter: none; -webkit-backdrop-filter: none; box-shadow: none; }
   .yt-btn { padding: 4px; gap: 0; }
   .yt-btn span { display: none; }
-  .yt-btn svg { width: 17px; height: 17px; }
+  .yt-btn svg { width: 19px; height: 19px; }
   .detail-modal__inner { width: 100vw; height: 100vh; max-height: 100vh; border-radius: 0; }
   .detail-modal__hero { height: 220px; }
   .detail-modal__hero-title { left: 18px; bottom: 18px; font-size: 24px; }
@@ -620,15 +620,15 @@ body.ui-hidden .ep-panel { opacity: 0; visibility: hidden; pointer-events: none;
   .progress { margin: 0 16px; height: 14px; }
   .controls { padding: 2px 14px 8px; }
   .controls__left, .controls__right { gap: 8px; }
-  .ctrl { width: 26px; height: 26px; }
-  #back10, #fwd10 { width: 26px; height: 26px; }
-  .ctrl svg { width: 17px; height: 17px; }
-  #playBtn svg { width: 21px; height: 21px; }
-  .ctrl img, #back10 img, #fwd10 img, #queueBtn img, #settingsBtn img, #fullBtn img { width: 17px; height: 17px; }
-  #muteBtn svg { width: 18px; height: 18px; }
-  .time { font-size: 11px; padding: 4px 8px; }
-  .yt-btn { padding: 5px 9px; font-size: 10px; }
-  .yt-btn svg { width: 15px; height: 15px; }
+  .ctrl { width: 28px; height: 28px; }
+  #back10, #fwd10 { width: 28px; height: 28px; }
+  .ctrl svg { width: 19px; height: 19px; }
+  #playBtn svg { width: 23px; height: 23px; }
+  .ctrl img, #back10 img, #fwd10 img, #queueBtn img, #settingsBtn img, #fullBtn img { width: 19px; height: 19px; }
+  #muteBtn svg { width: 20px; height: 20px; }
+  .time { font-size: 12px; padding: 4px 8px; }
+  .yt-btn { padding: 5px 9px; font-size: 11px; }
+  .yt-btn svg { width: 17px; height: 17px; }
   .idle-overlay { left: 24px; top: 52%; width: min(250px, 34vw); }
   .idle-overlay__desc { font-size: 12px; }
   .ep-panel { bottom: 78px; max-height: calc(100vh - 140px); overflow-y: auto; }
@@ -651,11 +651,11 @@ body.ui-hidden .ep-panel { opacity: 0; visibility: hidden; pointer-events: none;
 @media (max-width: 350px) {
   .controls__left, .controls__right { gap: 2px; }
   .controls__right { gap: 4px; }
-  .settings-btn, .ctrl { width: 24px; height: 24px; }
-  #back10, #fwd10 { width: 24px; height: 24px; }
-  .ctrl svg, .ctrl img, #back10 img, #fwd10 img, #queueBtn img, #settingsBtn img, #fullBtn img { width: 16px; height: 16px; }
-  #playBtn svg { width: 19px; height: 19px; }
-  .time { font-size: 9px; padding: 3px 2px; }
+  .settings-btn, .ctrl { width: 26px; height: 26px; }
+  #back10, #fwd10 { width: 26px; height: 26px; }
+  .ctrl svg, .ctrl img, #back10 img, #fwd10 img, #queueBtn img, #settingsBtn img, #fullBtn img { width: 18px; height: 18px; }
+  #playBtn svg { width: 21px; height: 21px; }
+  .time { font-size: 10px; padding: 3px 2px; }
   .title-block h1 { font-size: 12px; }
 }
 
