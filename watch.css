@@ -2,6 +2,8 @@
 html, body { margin: 0; height: 100%; background: #000; color: #fff; font-family: Arial, Helvetica, sans-serif; overflow: hidden; }
 button { font-family: inherit; color: inherit; cursor: pointer; }
 img { -webkit-user-drag: none; user-select: none; -webkit-user-select: none; }
+/* VS Code Live Server dev overlay badge — not part of the site, hide it so it never collides with the back button in local preview */
+.vsc-controller { display: none !important; }
 
 .back {
   position: absolute; top: 26px; left: 34px; z-index: 30;
@@ -572,11 +574,23 @@ body.ui-hidden .ep-panel { opacity: 0; visibility: hidden; pointer-events: none;
   .ep-panel__head { font-size: 12px; }
   .ep-card { flex: 0 0 196px; width: 196px; }
   .ep-panel__arrow { display: none; }
-  .controls { padding: 10px 12px 14px; flex-wrap: wrap; }
-  .controls__left, .controls__right { gap: 4px; }
-  .settings-btn, .ctrl { width: 34px; height: 34px; }
-  .time { font-size: 10px; }
-  .yt-btn { font-size: 10px; padding: 6px 8px; }
+  .back { top: 16px; left: 16px; width: 40px; height: 40px; }
+  .back svg { width: 22px; height: 22px; }
+  .title-block h1 { font-size: 13px; padding: 6px 12px; max-width: 92%; }
+  /* all controls in ONE row: compact buttons, plain-text timer, icon-only YouTube button */
+  .progress { margin: 0 12px; }
+  .controls { padding: 8px 10px 12px; flex-wrap: nowrap; }
+  .controls__left, .controls__right { gap: 4px; flex: none; }
+  .controls__right { gap: 6px; }
+  .settings-btn, .ctrl { width: 30px; height: 30px; }
+  .ctrl svg { width: 20px; height: 20px; }
+  #playBtn svg { width: 25px; height: 25px; }
+  .ctrl img, #back10 img, #fwd10 img, #queueBtn img, #settingsBtn img, #fullBtn img { width: 20px; height: 20px; }
+  #muteBtn svg { width: 21px; height: 21px; }
+  .time { font-size: 11px; padding: 4px 6px; margin-left: 0; background: transparent; border-color: transparent; backdrop-filter: none; -webkit-backdrop-filter: none; box-shadow: none; }
+  .yt-btn { padding: 5px; gap: 0; }
+  .yt-btn span { display: none; }
+  .yt-btn svg { width: 20px; height: 20px; }
   .detail-modal__inner { width: 100vw; height: 100vh; max-height: 100vh; border-radius: 0; }
   .detail-modal__hero { height: 220px; }
   .detail-modal__hero-title { left: 18px; bottom: 18px; font-size: 24px; }
@@ -587,5 +601,15 @@ body.ui-hidden .ep-panel { opacity: 0; visibility: hidden; pointer-events: none;
   .detail-ep { flex: 0 0 180px; width: 180px; }
   .about-modal__inner { width: calc(100vw - 24px); }
   .toast { left: 12px; right: 12px; width: auto; }
+}
+
+@media (max-width: 350px) {
+  .controls__left, .controls__right { gap: 2px; }
+  .controls__right { gap: 4px; }
+  .settings-btn, .ctrl { width: 27px; height: 27px; }
+  .ctrl svg, .ctrl img, #back10 img, #fwd10 img, #queueBtn img, #settingsBtn img, #fullBtn img { width: 18px; height: 18px; }
+  #playBtn svg { width: 22px; height: 22px; }
+  .time { font-size: 10px; padding: 4px 2px; }
+  .title-block h1 { font-size: 12px; }
 }
 
