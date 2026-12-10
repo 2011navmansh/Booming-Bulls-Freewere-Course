@@ -565,6 +565,9 @@ body.ui-hidden .ep-panel { opacity: 0; visibility: hidden; pointer-events: none;
   .idle-overlay { left: 16px; top: 42%; width: 78%; }
   .idle-overlay__desc { font-size: 12px; }
   .ep-panel { left: 10px; right: 10px; bottom: 92px; }
+  .hscroll-tip { display: none; } /* touch devices swipe — no Shift key */
+  .detail-season { flex-wrap: wrap; gap: 10px; }
+  .detail-season label { width: 170px; }
   .ep-panel__body { padding: 0 10px; }
   .ep-panel__head { font-size: 12px; }
   .ep-card { flex: 0 0 196px; width: 196px; }

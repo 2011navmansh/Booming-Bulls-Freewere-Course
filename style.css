@@ -354,23 +354,41 @@ html { font-size: calc(100vw / 1920); scroll-behavior: smooth; }
   @media (max-width: 760px) {
     html { font-size: calc(100vw / 420); }
     .card, .prime { display: none; }
-    .hero { height: 760rem; }
-    .info { left: 22rem; top: 250rem; width: calc(100% - 44rem); }
-    .info h1 { font-size: 34rem; letter-spacing: -.8rem; }
+    /* landscape backdrop shown full-width at the top (no zoomed portrait crop),
+       text sits below it on dark — height leaves room for season + search rows
+       stacked under the info block, even when the description is expanded */
+    .hero { height: 714rem; background-size: 100% auto; background-position: center top; background-color: #171008; }
+    .hero::after {
+      background:
+        linear-gradient(180deg, rgba(3,1,2,.55) 0%, rgba(3,1,2,.42) 30%, rgba(3,1,2,.30) 48%, rgba(8,5,3,.62) 74%, rgba(12,7,3,.97) 100%),
+        linear-gradient(0deg, rgba(12,7,3,.90) 0%, rgba(10,6,3,.55) 24%, transparent 48%);
+    }
+    .info { left: 22rem; top: 190rem; width: calc(100% - 44rem); }
+    .info h1 { font-size: 34rem; letter-spacing: -.8rem; text-shadow: 0 2rem 12rem rgba(0,0,0,.8), 0 1rem 3rem rgba(0,0,0,.65); }
     .genre { font-size: 15rem; margin-bottom: 18rem; }
-    .creators, .desc { font-size: 14rem; }
+    .creators, .desc { font-size: 14rem; color: #e2d5c3; text-shadow: 0 1rem 8rem rgba(0,0,0,.85), 0 1rem 2rem rgba(0,0,0,.6); }
     .meta { font-size: 13rem; gap: 10rem; flex-wrap: wrap; }
-    .season { left: 22rem; bottom: 26rem; }
-    .season__btn { font-size: 20rem; }
-    .season__menu { width: calc(100vw - 44rem); max-height: 62vh; }
-    .toolbar { left: 22rem; right: 22rem; bottom: 20rem; justify-content: space-between; }
-    .epsearch { width: 62%; }
+    .readmore { font-size: 14rem; padding: 6rem 0; }
+    /* season row sits ABOVE the search row (previously both shared the bottom-left corner and overlapped) */
+    .season { left: 22rem; right: 22rem; bottom: 78rem; }
+    .season__btn { font-size: 20rem; min-height: 40rem; max-width: 100%; }
+    .season__btn span { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    /* menu opens upward over the hero instead of covering the episode cards below */
+    .season__menu { top: auto; bottom: calc(100% + 8rem); width: calc(100vw - 44rem); max-height: 56vh; transform-origin: bottom left; }
+    .toolbar { left: 22rem; right: 22rem; bottom: 24rem; }
+    .epsearch { width: 100%; height: 42rem; }
+    .epsearch input { font-size: 16px; } /* real px: stops iOS auto-zoom on focus */
     .pill { padding: 0 12rem; font-size: 12rem; }
-    .lower { padding: 34rem 20rem 60rem; margin-top: 0; }
-    .episodes { gap: 14rem; }
-    .ep { flex: 0 0 220rem; width: 220rem; }
-    .ep__thumb { height: 130rem; }
+    .hscroll-tip { display: none; } /* touch devices swipe — no Shift key */
+    .lower { padding: 28rem 20rem 56rem; margin-top: 0; }
+    .episodes { gap: 14rem; scroll-snap-type: x proximity; padding-bottom: 16rem; }
+    /* one card dominant + small peek of the next = reads as a swipeable row, titles never cut mid-word */
+    .ep { flex: 0 0 min(302rem, 84vw); width: min(302rem, 84vw); scroll-snap-align: start; }
+    .ep__thumb { height: 170rem; }
+    .ep__title { font-size: 15rem; line-height: 1.35; min-height: 41rem; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; }
+    .ep__desc { height: 34rem; }
     .ep-arrow { display: none; }
+    .cast { margin-top: 64rem; }
     .cast__row { flex-wrap: wrap; gap: 18rem; }
     .footer { padding: 30rem 20rem; }
   }
