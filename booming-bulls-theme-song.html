@@ -237,7 +237,7 @@
   audio.addEventListener('play', function () { play.classList.add('playing'); });
   audio.addEventListener('pause', function () { play.classList.remove('playing'); });
   audio.addEventListener('ended', function () { play.classList.remove('playing'); audio.currentTime = 0; render(); });
-  audio.addEventListener('loadedmetadata', function () { dur.textContent = fmt(audio.duration); render(); });
+  audio.addEventListener('loadedmetadata', function () { dur.textContent = fmt(Math.round(audio.duration)); render(); });
   audio.addEventListener('timeupdate', render);
 
   document.getElementById('back5').addEventListener('click', function () { skip(-5); });

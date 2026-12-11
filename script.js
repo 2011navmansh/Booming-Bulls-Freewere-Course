@@ -205,7 +205,7 @@ const FULL = "Learn the fundamentals of technical analysis and stock market trad
       </button>`).join('') + `
       <button class="season__item season__song" onclick="location.href='booming-bulls-theme-song.html'">
         <span class="season__poster sp6"><img src="https://dl.linkhost.dpdns.org/api/v1/datasets/navmansh/dataset-stream-192-752/repo?Revision=master&amp;FilePath=maxresdefault.jpg" alt="" /></span>
-        <span class="season__text"><span class="season__name">Booming Bulls Theme Song</span><span class="season__count">Audio • 1:00</span></span>
+        <span class="season__text"><span class="season__name">Booming Bulls Theme Song</span><span class="season__count">Audio • 1:55</span></span>
         <svg class="season__go" viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15l12-7.5z"/></svg>
       </button>
       <button class="season__item season__song" onclick="location.href='booming-bulls-live-stream-intro.html'">
