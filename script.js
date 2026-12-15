@@ -141,7 +141,9 @@ const FULL = "Learn the fundamentals of technical analysis and stock market trad
       ['9','Learn Forex Trading || Live Trading || Anish Singh Thakur || Booming Bulls','11:22','Learn forex trading with a live trading session and real market examples.','video-inj5xtlcfda-s5.html','https://i.imageupload.app/e7b31e428683483031c5.jpeg'],
       ['10','BEST FOREX INTRADAY STRATEGY! || Learn Forex Trading || Anish Singh Thakur || Booming Bulls','22:41','Learn the best forex intraday trading strategy with clear entries and rules.','video-hj56fabq2c8-s5.html','https://i.imageupload.app/e1bc70df1cd5bf9d1fdb.jpeg'],
       ['11','BASICS OF FOREX TRADING 2024 || Anish Singh Thakur || Booming Bulls','18:41','Learn the basics of forex trading and how the forex market works from scratch.','video-v-ellqqs0rq-s5.html','https://i.imageupload.app/34aa4c94e5fd51b167e1.jpeg'],
-      ['12','The Only Forex Video You Will Ever Need || Anish Singh Thakur || Booming Bulls','1:26:49','The complete forex guide — everything you need to trade forex in one video.','video-e2omijlhcbo-s5.html','https://i.imageupload.app/a1cbbea5d7ff269e5b16.jpeg']
+      ['12','The Only Forex Video You Will Ever Need || Anish Singh Thakur || Booming Bulls','1:26:49','The complete forex guide — everything you need to trade forex in one video.','video-e2omijlhcbo-s5.html','https://i.imageupload.app/a1cbbea5d7ff269e5b16.jpeg'],
+      ['13','How to start CRYPTO TRADING?','21:26','Learn how to start crypto trading from scratch with a simple beginner guide.','video-bs8lhixjrsg-s5.html','https://i.imageupload.app/e506b0fbff6423eeee8a.jpeg'],
+      ['14','Forex Trading in India || Exposed','15:23','Learn the truth about forex trading in India — is it legal, safe and how to trade properly.','video-spp0kh4c-4e-s5.html','https://i.imageupload.app/9fdb7463da6d7773f6fa.jpeg']
     ],
     6: [
       ['1','Trading for Beginners 2026 || Complete Step-by-Step Roadmap','23:24','Learn a complete step-by-step roadmap for beginner traders in 2026.','video-ngecbdqxs00-opt.html','https://dl.linkhost.dpdns.org/api/v1/datasets/naveensem/lunar-vault-x92-917/repo?Revision=master&FilePath=ngEcBdQxs00.jpg'],
