@@ -148,7 +148,10 @@ const FULL = "Learn the fundamentals of technical analysis and stock market trad
       ['16','How to Shift from Indian Market to Forex Market?','13:04','Learn how to shift from the Indian market to the forex market step by step.','video-kz6pslylrb0-s5.html','https://i.imageupload.app/7e6ed113e959cb56ac80.jpeg'],
       ['17','Best Gold Trading Strategy 2025 | Trade XAUUSD Step by Step','12:07','Learn the best gold trading strategy for 2025 and trade XAUUSD step by step.','video-1hzmosd34vq-s5.html','https://i.imageupload.app/9ebdbeb8d12711eb3d6f.jpeg'],
       ['18','Gold Trading Strategy That Made $14,000!💰','5:14','See the gold trading strategy that made $14,000 with clear live trade breakdowns.','video-chd5rx8sj8i-s5.html','https://i.imageupload.app/7ea40cdb1b00d42859df.jpeg'],
-      ['19','The Ultimate Forex Trading Companion App 🚀 || Market Genius','8:03','Discover the ultimate forex trading companion app — Market Genius explained.','video-u-xrwg1veoa-s5.html','https://i.imageupload.app/86f0774e4b89449f2ae2.jpeg']
+      ['19','The Ultimate Forex Trading Companion App 🚀 || Market Genius','8:03','Discover the ultimate forex trading companion app — Market Genius explained.','video-u-xrwg1veoa-s5.html','https://i.imageupload.app/86f0774e4b89449f2ae2.jpeg'],
+      ['20','Forex Trading Strategy for Beginners!','13:50','Learn a simple forex trading strategy designed specially for beginners.','video-tiqetwwc1-8-s5.html','https://i.imageupload.app/52264af9af06ab91277c.jpeg'],
+      ['21','Best Gold Trading Strategy Explained || Entries, Exits &amp; Risk Management','15:46','Learn the best gold trading strategy with complete entries, exits and risk management rules.','video-zygul82nss4-s5.html','https://i.imageupload.app/5450f50abeea95b7db18.jpeg'],
+      ['22','Crypto Trading Full Course || Trade from India','51:25','A complete crypto trading course for traders from India.','video-qpbdlsiea3s-s5.html','https://i.imageupload.app/097fa2883a0cfcf3a9df.jpeg']
     ],
     6: [
       ['1','Trading for Beginners 2026 || Complete Step-by-Step Roadmap','23:24','Learn a complete step-by-step roadmap for beginner traders in 2026.','video-ngecbdqxs00-opt.html','https://dl.linkhost.dpdns.org/api/v1/datasets/naveensem/lunar-vault-x92-917/repo?Revision=master&FilePath=ngEcBdQxs00.jpg'],
