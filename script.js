@@ -198,7 +198,7 @@ const FULL = "Learn the fundamentals of technical analysis and stock market trad
     var totalRuntime = document.getElementById('totalRuntime');
     if (totalRuntime) totalRuntime.textContent = (Math.round(runtime / 360) / 10) + 'h';
     document.getElementById('seasonMenu').innerHTML = Object.keys(SEASONS).map(n => `
-      <button class="season__item ${n == currentSeason ? 'sel' : ''}" onclick="pickSeason(this,${n})">
+      <button type="button" class="season__item ${n == currentSeason ? 'sel' : ''}" onclick="pickSeason(this,${n})">
         <span class="season__poster sp${n}"><img src="${SEASON_POSTERS[n] || 'https://dl.linkhost.dpdns.org/api/v1/datasets/navmansh/dataset-stream-prime-288/repo?Revision=master&FilePath=60e03f7c99ce5d0001108472-198x149-1x.avif'}" alt="" /></span>
         <span class="season__text"><span class="season__name">${SEASON_NAMES[n] || ("Season " + n)}</span><span class="season__count">${SEASONS[n].length ? (SEASONS[n].length + ' ' + (SEASONS[n].length === 1 ? 'episode' : 'episodes')) : 'Coming soon'}</span></span>
         <svg class="season__check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 4.5 4.5L19 7"/></svg>
@@ -292,6 +292,7 @@ const FULL = "Learn the fundamentals of technical analysis and stock market trad
     crossFade(renderEpisodes);
     toast('Showing ' + seasonName);
   }
+  window.pickSeason = pickSeason;
   document.getElementById('epFilter').addEventListener('input', e => {
     const q = e.target.value.toLowerCase();
     document.querySelectorAll('.ep').forEach(card => {
