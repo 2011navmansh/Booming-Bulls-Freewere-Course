@@ -154,20 +154,25 @@ const FULL = "Learn the fundamentals of technical analysis and stock market trad
       ['22','Crypto Trading Full Course || Trade from India','51:25','A complete crypto trading course for traders from India.','video-qpbdlsiea3s-s5.html','https://i.imageupload.app/097fa2883a0cfcf3a9df.jpeg'],
       ['23','Forex and Gold Advanced Course','45:18','Advanced forex and gold trading concepts after the basics.','video-w_2lwstpvqg-s5.html','https://i.imageupload.app/e1957034601ea84613be.jpeg'],
       ['24','Forex Trading Full Course 2026','46:37','A complete forex trading course covering the full market base.','video-pvobytxaltw-s5.html','https://i.imageupload.app/f20e54369ac7ca58e090.jpeg'],
-      ['25','PSYCHOLOGY FOR OPTIONS TRADER','13:43','Learn the psychology needed to trade options with discipline and control your emotions.','video-jxtijntlvww-s5.html','https://i.imageupload.app/bf84533fc302d025ed47.jpeg'],
-      ['26','PSYCHOLOGY OF FOREX TRADERS','8:54','Learn the psychology of forex traders and how to master your trading mindset.','video-rn3uqm8ql_u-s5.html','https://i.imageupload.app/f5062341cd0f1e9f8875.jpeg'],
-      ['27','Advanced Option Trading Psychology 2024','9:15','Learn advanced option trading psychology and how to control your mindset in trades.','video-ymsber0odpa-s5.html','https://i.imageupload.app/c47aa3a72202d54a2faa.jpeg'],
-      ['28','How to recover from Losing Streak? || Options Trading','13:27','Learn how to recover from a losing streak in options trading and bounce back stronger.','video-z6lhxwiqfzc-s5.html','https://i.imageupload.app/1f387081ac37ce5434ba.jpeg']
+      ['25','PSYCHOLOGY FOR OPTIONS TRADER','13:43','Learn the psychology needed to trade options with discipline and control your emotions.','video-jxtijntlvww-s5.html','https://i.imageupload.app/bf84533fc302d025ed47.jpeg']
     ],
     6: [
-      ['1','Trading for Beginners 2026 || Complete Step-by-Step Roadmap','23:24','Learn a complete step-by-step roadmap for beginner traders in 2026.','video-ngecbdqxs00-opt.html','https://dl.linkhost.dpdns.org/api/v1/datasets/naveensem/lunar-vault-x92-917/repo?Revision=master&FilePath=ngEcBdQxs00.jpg'],
-      ['2','How to Start Options Trading in 2026','50:06','Learn how to start options trading in 2026 with a clear beginner-friendly approach.','video-yyo7xsf8ris.html','https://dl.linkhost.dpdns.org/api/v1/datasets/naveensem/lunar-vault-x92-917/repo?Revision=master&FilePath=YYO7xSF8Ris.jpg'],
-      ['3','How to Read Charts Like a Professional Trader','52:11','Learn how to read charts like a professional trader and make better trading decisions.','video-mb0ae9yypg.html','https://dl.linkhost.dpdns.org/api/v1/datasets/naveensem/lunar-vault-x92-917/repo?Revision=master&FilePath=mb0AeY9YyPg.jpg'],
-      ['4','How to Control Losses as a Trader | Risk Management','20:21','Learn how to control losses and manage risk to protect your trading capital.','video-z0towvrugo.html','https://dl.linkhost.dpdns.org/api/v1/datasets/naveensem/lunar-vault-x92-917/repo?Revision=master&FilePath=Z0T-OWvruGo.jpg'],
-      ['5','3 Trading Psychology Mistakes You Must Correct','24:18','Learn the three trading psychology mistakes you must correct to stay disciplined.','video-lyr7pbtcors.html','https://dl.linkhost.dpdns.org/api/v1/datasets/naveensem/lunar-vault-x92-917/repo?Revision=master&FilePath=lYr7pBtCORs.jpg'],
-      ['6','How to Use VWAP for Intraday Trading','6:51','Learn how to use VWAP to time intraday trades and read market trends.','video-t04vdiuag4w.html','https://dl.linkhost.dpdns.org/api/v1/datasets/naveensem/lunar-vault-x92-917/repo?Revision=master&FilePath=T04vDiuAG4w.jpg'],
-      ['7','Best Nifty Intraday Trading Strategy','8:26','Learn a beginner-friendly intraday trading strategy for Nifty.','video-itwmiqyljg.html','https://dl.linkhost.dpdns.org/api/v1/datasets/naveensem/lunar-vault-x92-917/repo?Revision=master&FilePath=iTWMIaqYLJg.jpg'],
-      ['8','Nifty Options Live Trading Example','15:20','Watch a live Nifty options trading example with real trade setups.','video-eep21kg73ja.html','https://dl.linkhost.dpdns.org/api/v1/datasets/naveensem/lunar-vault-x92-917/repo?Revision=master&FilePath=eep21kG73jA.jpg']
+      ['1','PSYCHOLOGY OF FOREX TRADERS','8:54','Learn the psychology of forex traders and how to master your trading mindset.','video-rn3uqm8ql_u.html','https://i.imageupload.app/f5062341cd0f1e9f8875.jpeg'],
+      ['2','Advanced Option Trading Psychology 2024','9:15','Learn advanced option trading psychology and how to control your mindset in trades.','video-ymsber0odpa.html','https://i.imageupload.app/c47aa3a72202d54a2faa.jpeg'],
+      ['3','How to recover from Losing Streak? || Options Trading','13:27','Learn how to recover from a losing streak in options trading and bounce back stronger.','video-z6lhxwiqfzc.html','https://i.imageupload.app/1f387081ac37ce5434ba.jpeg'],
+      ['4','Trading for Beginners 2026 || Complete Step-by-Step Roadmap','23:24','Learn a complete step-by-step roadmap for beginner traders in 2026.','video-ngecbdqxs00-opt.html','https://dl.linkhost.dpdns.org/api/v1/datasets/naveensem/lunar-vault-x92-917/repo?Revision=master&FilePath=ngEcBdQxs00.jpg'],
+      ['5','How to Start Options Trading in 2026','50:06','Learn how to start options trading in 2026 with a clear beginner-friendly approach.','video-yyo7xsf8ris.html','https://dl.linkhost.dpdns.org/api/v1/datasets/naveensem/lunar-vault-x92-917/repo?Revision=master&FilePath=YYO7xSF8Ris.jpg'],
+      ['6','How to Read Charts Like a Professional Trader','52:11','Learn how to read charts like a professional trader and make better trading decisions.','video-mb0ae9yypg.html','https://dl.linkhost.dpdns.org/api/v1/datasets/naveensem/lunar-vault-x92-917/repo?Revision=master&FilePath=mb0AeY9YyPg.jpg'],
+      ['7','How to Control Losses as a Trader | Risk Management','20:21','Learn how to control losses and manage risk to protect your trading capital.','video-z0towvrugo.html','https://dl.linkhost.dpdns.org/api/v1/datasets/naveensem/lunar-vault-x92-917/repo?Revision=master&FilePath=Z0T-OWvruGo.jpg'],
+      ['8','3 Trading Psychology Mistakes You Must Correct','24:18','Learn the three trading psychology mistakes you must correct to stay disciplined.','video-lyr7pbtcors.html','https://dl.linkhost.dpdns.org/api/v1/datasets/naveensem/lunar-vault-x92-917/repo?Revision=master&FilePath=lYr7pBtCORs.jpg'],
+      ['9','How to Use VWAP for Intraday Trading','6:51','Learn how to use VWAP to time intraday trades and read market trends.','video-t04vdiuag4w.html','https://dl.linkhost.dpdns.org/api/v1/datasets/naveensem/lunar-vault-x92-917/repo?Revision=master&FilePath=T04vDiuAG4w.jpg'],
+      ['10','Best Nifty Intraday Trading Strategy','8:26','Learn a beginner-friendly intraday trading strategy for Nifty.','video-itwmiqyljg.html','https://dl.linkhost.dpdns.org/api/v1/datasets/naveensem/lunar-vault-x92-917/repo?Revision=master&FilePath=iTWMIaqYLJg.jpg'],
+      ['11','Nifty Options Live Trading Example','15:20','Watch a live Nifty options trading example with real trade setups.','video-eep21kg73ja.html','https://dl.linkhost.dpdns.org/api/v1/datasets/naveensem/lunar-vault-x92-917/repo?Revision=master&FilePath=eep21kG73jA.jpg'],
+      ['12','Advanced Forex Trading Psychology 2024','7:23','Learn advanced forex trading psychology and how to control your mindset in the forex market.','video-cbk7mbrdbc4.html','https://i.imageupload.app/b395d27bd09765f05fca.jpeg'],
+      ['13','Advanced Gold Trading Psychology 2024','8:51','Learn advanced gold trading psychology and how to control your mindset while trading gold.','video-xy6csgjtiyo.html','https://i.imageupload.app/d8963bc7ba1ca10f7550.jpeg'],
+      ['14','5 HABITS OF A LOSING TRADER! 😣📉','9:56','Learn the five habits of a losing trader so you can avoid them and trade smarter.','video-gvxmqj5t8xm.html','https://i.imageupload.app/23ffc7c2869c68d24253.jpeg'],
+      ['15','PSYCHOLOGY IS FAKE?🤯','11:15','Is trading psychology really fake? Learn the truth about trader psychology in this video.','video-fsuhtgcapqw.html','https://i.imageupload.app/de07a3703da4531cc627.jpeg'],
+      ['16','WHAT IS LUCK?🤔','8:28','What is luck in trading? Learn how luck really works and why skill matters more.','video-qm5dj_eahdc.html','https://i.imageupload.app/2567e3757d9e2d8a0f7f.jpeg']
     ],
     7: [
       ['1','Trading for Beginners 2026 | Complete Step-by-Step Roadmap','23:24','Start with a complete step-by-step trading roadmap for beginners.','video-ngecbdqxs00-crypto.html','https://dl.linkhost.dpdns.org/api/v1/datasets/naveensem/lunar-vault-x92-917/repo?Revision=master&FilePath=ngEcBdQxs00.jpg'],
@@ -204,8 +209,8 @@ const FULL = "Learn the fundamentals of technical analysis and stock market trad
       ['8','The Ultimate Nifty & Stock Trading Strategy!','15:26','Learn the ultimate Nifty and stock trading strategy with clear entries, risk rules and live examples.','video-ykti-vemwc0-stock.html','https://dl.linkhost.dpdns.org/api/v1/datasets/naveensem/lunar-vault-x92-917/repo?Revision=master&FilePath=yKtI-VEMwC0.jpg']
     ]
   };
-  const SEASON_NAMES = { 6: 'Booming Bulls Option Trading course', 7: 'Crypto Trading Course By Booming bulls', 8: 'Forex Trading || Booming Bulls', 9: 'Stock Market Trading || booming bulls' };
-  const SEASON_POSTERS = { 6: 'https://dl.linkhost.dpdns.org/api/v1/datasets/naveensem/lunar-vault-x92-917/repo?Revision=master&FilePath=ngEcBdQxs00.jpg' };
+  const SEASON_NAMES = { 6: 'Season 6', 7: 'Crypto Trading Course By Booming bulls', 8: 'Forex Trading || Booming Bulls', 9: 'Stock Market Trading || booming bulls' };
+  const SEASON_POSTERS = {};
   let currentSeason = 1, newest = false;
 
   function renderMenu() {
@@ -242,7 +247,7 @@ const FULL = "Learn the fundamentals of technical analysis and stock market trad
   }
   function renderEpisodes() {
     const all = SEASONS[currentSeason];
-    const list = newest ? [...all].reverse() : all;
+    const list = (newest ? [...all].reverse() : all).slice(0, 25);
     document.getElementById('episodes').innerHTML = list.map((e, i) => `
       <a class="ep js-reveal" style="--d:${i * 80}ms" href="${e[4] || 'video-114655.html'}">
         <div class="ep__thumb t${(i % 8) + 1}">
