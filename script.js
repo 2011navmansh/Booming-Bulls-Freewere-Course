@@ -153,7 +153,11 @@ const FULL = "Learn the fundamentals of technical analysis and stock market trad
       ['21','Best Gold Trading Strategy Explained || Entries, Exits &amp; Risk Management','15:46','Learn the best gold trading strategy with complete entries, exits and risk management rules.','video-zygul82nss4-s5.html','https://i.imageupload.app/5450f50abeea95b7db18.jpeg'],
       ['22','Crypto Trading Full Course || Trade from India','51:25','A complete crypto trading course for traders from India.','video-qpbdlsiea3s-s5.html','https://i.imageupload.app/097fa2883a0cfcf3a9df.jpeg'],
       ['23','Forex and Gold Advanced Course','45:18','Advanced forex and gold trading concepts after the basics.','video-w_2lwstpvqg-s5.html','https://i.imageupload.app/e1957034601ea84613be.jpeg'],
-      ['24','Forex Trading Full Course 2026','46:37','A complete forex trading course covering the full market base.','video-pvobytxaltw-s5.html','https://i.imageupload.app/f20e54369ac7ca58e090.jpeg']
+      ['24','Forex Trading Full Course 2026','46:37','A complete forex trading course covering the full market base.','video-pvobytxaltw-s5.html','https://i.imageupload.app/f20e54369ac7ca58e090.jpeg'],
+      ['25','PSYCHOLOGY FOR OPTIONS TRADER','13:43','Learn the psychology needed to trade options with discipline and control your emotions.','video-jxtijntlvww-s5.html','https://i.imageupload.app/bf84533fc302d025ed47.jpeg'],
+      ['26','PSYCHOLOGY OF FOREX TRADERS','8:54','Learn the psychology of forex traders and how to master your trading mindset.','video-rn3uqm8ql_u-s5.html','https://i.imageupload.app/f5062341cd0f1e9f8875.jpeg'],
+      ['27','Advanced Option Trading Psychology 2024','9:15','Learn advanced option trading psychology and how to control your mindset in trades.','video-ymsber0odpa-s5.html','https://i.imageupload.app/c47aa3a72202d54a2faa.jpeg'],
+      ['28','How to recover from Losing Streak? || Options Trading','13:27','Learn how to recover from a losing streak in options trading and bounce back stronger.','video-z6lhxwiqfzc-s5.html','https://i.imageupload.app/1f387081ac37ce5434ba.jpeg']
     ],
     6: [
       ['1','Trading for Beginners 2026 || Complete Step-by-Step Roadmap','23:24','Learn a complete step-by-step roadmap for beginner traders in 2026.','video-ngecbdqxs00-opt.html','https://dl.linkhost.dpdns.org/api/v1/datasets/naveensem/lunar-vault-x92-917/repo?Revision=master&FilePath=ngEcBdQxs00.jpg'],
@@ -238,7 +242,7 @@ const FULL = "Learn the fundamentals of technical analysis and stock market trad
   }
   function renderEpisodes() {
     const all = SEASONS[currentSeason];
-    const list = (newest ? [...all].reverse() : all).slice(0, 25);
+    const list = newest ? [...all].reverse() : all;
     document.getElementById('episodes').innerHTML = list.map((e, i) => `
       <a class="ep js-reveal" style="--d:${i * 80}ms" href="${e[4] || 'video-114655.html'}">
         <div class="ep__thumb t${(i % 8) + 1}">
