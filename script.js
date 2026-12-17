@@ -151,7 +151,9 @@ const FULL = "Learn the fundamentals of technical analysis and stock market trad
       ['19','The Ultimate Forex Trading Companion App 🚀 || Market Genius','8:03','Discover the ultimate forex trading companion app — Market Genius explained.','video-u-xrwg1veoa-s5.html','https://i.imageupload.app/86f0774e4b89449f2ae2.jpeg'],
       ['20','Forex Trading Strategy for Beginners!','13:50','Learn a simple forex trading strategy designed specially for beginners.','video-tiqetwwc1-8-s5.html','https://i.imageupload.app/52264af9af06ab91277c.jpeg'],
       ['21','Best Gold Trading Strategy Explained || Entries, Exits &amp; Risk Management','15:46','Learn the best gold trading strategy with complete entries, exits and risk management rules.','video-zygul82nss4-s5.html','https://i.imageupload.app/5450f50abeea95b7db18.jpeg'],
-      ['22','Crypto Trading Full Course || Trade from India','51:25','A complete crypto trading course for traders from India.','video-qpbdlsiea3s-s5.html','https://i.imageupload.app/097fa2883a0cfcf3a9df.jpeg']
+      ['22','Crypto Trading Full Course || Trade from India','51:25','A complete crypto trading course for traders from India.','video-qpbdlsiea3s-s5.html','https://i.imageupload.app/097fa2883a0cfcf3a9df.jpeg'],
+      ['23','Forex and Gold Advanced Course','45:18','Advanced forex and gold trading concepts after the basics.','video-w_2lwstpvqg-s5.html','https://i.imageupload.app/e1957034601ea84613be.jpeg'],
+      ['24','Forex Trading Full Course 2026','46:37','A complete forex trading course covering the full market base.','video-pvobytxaltw-s5.html','https://i.imageupload.app/f20e54369ac7ca58e090.jpeg']
     ],
     6: [
       ['1','Trading for Beginners 2026 || Complete Step-by-Step Roadmap','23:24','Learn a complete step-by-step roadmap for beginner traders in 2026.','video-ngecbdqxs00-opt.html','https://dl.linkhost.dpdns.org/api/v1/datasets/naveensem/lunar-vault-x92-917/repo?Revision=master&FilePath=ngEcBdQxs00.jpg'],
