@@ -172,7 +172,21 @@ const FULL = "Learn the fundamentals of technical analysis and stock market trad
       ['13','Advanced Gold Trading Psychology 2024','8:51','Learn advanced gold trading psychology and how to control your mindset while trading gold.','video-xy6csgjtiyo.html','https://i.imageupload.app/d8963bc7ba1ca10f7550.jpeg'],
       ['14','5 HABITS OF A LOSING TRADER! 😣📉','9:56','Learn the five habits of a losing trader so you can avoid them and trade smarter.','video-gvxmqj5t8xm.html','https://i.imageupload.app/23ffc7c2869c68d24253.jpeg'],
       ['15','PSYCHOLOGY IS FAKE?🤯','11:15','Is trading psychology really fake? Learn the truth about trader psychology in this video.','video-fsuhtgcapqw.html','https://i.imageupload.app/de07a3703da4531cc627.jpeg'],
-      ['16','WHAT IS LUCK?🤔','8:28','What is luck in trading? Learn how luck really works and why skill matters more.','video-qm5dj_eahdc.html','https://i.imageupload.app/2567e3757d9e2d8a0f7f.jpeg']
+      ['16','WHAT IS LUCK?🤔','8:28','What is luck in trading? Learn how luck really works and why skill matters more.','video-qm5dj_eahdc.html','https://i.imageupload.app/2567e3757d9e2d8a0f7f.jpeg'],
+      ['17','How to Recover Losses in Trading? 📈','10:56','Learn how to recover losses in trading and come back stronger from drawdowns.','video-nsx2fhn0bew.html','https://i.imageupload.app/3800924993d4ce8bdcb8.jpeg'],
+      ['18','BEST TRADING JOURNAL! 📚','19:39','Learn how to keep the best trading journal to track and improve your trades.','video-gooljpat1ew.html','https://i.imageupload.app/735a69dee1fc02be0e4d.jpeg'],
+      ['19','Why SCALPING will Destroy your Trading Career!','7:11','Learn why scalping can destroy your trading career and what to do instead.','video-6cdupi_mwiq.html','https://i.imageupload.app/cc4cc38635f1a691003e.jpeg'],
+      ['20','Psychological Mistakes in Trading! 😨','8:33','Learn the common psychological mistakes in trading and how to fix them.','video--njr2vqe7wg.html','https://i.imageupload.app/5f3b14dcffce468b16f4.jpeg'],
+      ['21','$35,000 Gold Profit Trade Logic Explained! || YT Live - 16th Jan, 2026','7:47','See the complete logic behind a $35,000 gold profit trade explained live.','video-maevcp0swaa.html','https://i.imageupload.app/8aba6a94608c1acf7c03.jpeg'],
+      ['22','How I made $1,12,000+ Profits in Gold!💰 || Trade Logic Explained','5:21','See how $1,12,000+ profits were made in gold with the complete trade logic explained.','video-9pt7ttrluqs.html','https://i.imageupload.app/fec324963b8dee6f00e3.jpeg'],
+      ['23','99% Traders Ignore These 3 Psychology Points! || Psychology in Trading','6:43','Learn the 3 psychology points 99% traders ignore in trading.','video--x7wwxzs0ze.html','https://i.imageupload.app/372a7369cd4c663f625b.jpeg'],
+      ['24','Psychology Behind My $125,000 Gold Trade || Live Trading','12:07','See the psychology behind a $125,000 gold trade in this live trading session.','video-6jid-awvika.html','https://i.imageupload.app/44fa4c47d35eb3ee1df1.jpeg'],
+      ['25','Psychology Behind My $64,000 Trade','14:21','See the psychology behind a $64,000 trade explained in detail.','video-urwstef5rjm.html','https://i.imageupload.app/181849e24d98946aa5d2.jpeg'],
+      ['26','Trading Psychology of Millionaires','8:31','Learn the trading psychology habits used by millionaire traders.','video-nixqw4gkuou.html','https://i.imageupload.app/ae64d0589cf7d6722128.jpeg'],
+      ['27','Psychology Behind My $60,000+ Gold Trade.','21:39','See the psychology behind a $60,000+ gold trade broken down step by step.','video-1uz-_nwjsdy.html','https://i.imageupload.app/665811c8b7eab5ffeb62.jpeg'],
+      ['28','Psychology Behind My $1,50,000+ Bitcoin &amp; NASDAQ Trade.','12:43','See the psychology behind a $1,50,000+ Bitcoin and NASDAQ trade.','video-9sfhlfrgnzm.html','https://i.imageupload.app/e919eedbe1b114897985.jpeg'],
+      ['29','Psychology Behind My $1,40,000+ Gold &amp; Bitcoin Trade','26:03','See the psychology behind a $1,40,000+ gold and Bitcoin trade explained.','video-9ogcdvp7kai.html','https://i.imageupload.app/0c9efd056107b331800e.jpeg'],
+      ['30','Psychology Behind My $1,70,000+ Gold &amp; Bitcoin Trade','22:22','See the psychology behind a $1,70,000+ gold and Bitcoin trade explained.','video-lx7hmlxrrlk.html','https://i.imageupload.app/db277166b010ae5a7fee.jpeg']
     ],
     7: [
       ['1','Trading for Beginners 2026 | Complete Step-by-Step Roadmap','23:24','Start with a complete step-by-step trading roadmap for beginners.','video-ngecbdqxs00-crypto.html','https://dl.linkhost.dpdns.org/api/v1/datasets/naveensem/lunar-vault-x92-917/repo?Revision=master&FilePath=ngEcBdQxs00.jpg'],
@@ -247,7 +261,7 @@ const FULL = "Learn the fundamentals of technical analysis and stock market trad
   }
   function renderEpisodes() {
     const all = SEASONS[currentSeason];
-    const list = (newest ? [...all].reverse() : all).slice(0, 25);
+    const list = newest ? [...all].reverse() : all;
     document.getElementById('episodes').innerHTML = list.map((e, i) => `
       <a class="ep js-reveal" style="--d:${i * 80}ms" href="${e[4] || 'video-114655.html'}">
         <div class="ep__thumb t${(i % 8) + 1}">
