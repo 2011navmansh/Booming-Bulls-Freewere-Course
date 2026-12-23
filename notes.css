@@ -1,0 +1,248 @@
+/* ===== Booming Bulls — Lecture Notes viewer (PowerPoint-style) ===== */
+* { box-sizing: border-box; }
+html, body { height: 100%; margin: 0; }
+body {
+  background: #0b0d0c; color: #fff; overflow: hidden;
+  font-family: "Manrope", "Segoe UI", Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+button { font-family: inherit; color: inherit; cursor: pointer; }
+img { -webkit-user-drag: none; user-select: none; -webkit-user-select: none; }
+.vsc-controller { display: none !important; }
+
+.notes-app { display: flex; height: 100vh; height: 100dvh; overflow: hidden; }
+
+/* ---------- left strip: slide thumbnails (like PowerPoint) ---------- */
+.notes-side {
+  flex: 0 0 238px; width: 238px; min-height: 0;
+  display: flex; flex-direction: column;
+  background: #1d1f1e; border-right: 1px solid rgba(255,255,255,.07);
+}
+.notes-side__head {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 14px 16px 11px;
+  font-size: 11px; font-weight: 800; letter-spacing: .16em; text-transform: uppercase;
+  color: rgba(255,255,255,.6); border-bottom: 1px solid rgba(255,255,255,.06);
+}
+.notes-side__count {
+  font-size: 10px; letter-spacing: .04em; padding: 2px 8px; border-radius: 999px;
+  background: rgba(255,255,255,.08); color: rgba(255,255,255,.72);
+}
+.notes-side__list {
+  flex: 1; min-height: 0; overflow-y: auto;
+  display: flex; flex-direction: column; gap: 10px;
+  padding: 12px 10px 18px 8px;
+  scrollbar-width: thin; scrollbar-color: rgba(255,255,255,.25) transparent;
+}
+.notes-side__list::-webkit-scrollbar { width: 8px; }
+.notes-side__list::-webkit-scrollbar-thumb { background: rgba(255,255,255,.22); border-radius: 8px; }
+
+.thumb {
+  display: flex; align-items: center; gap: 8px; width: 100%;
+  padding: 0; border: 0; background: none; text-align: left; outline: none;
+}
+.thumb__num {
+  flex: 0 0 22px; width: 22px; text-align: right;
+  font-size: 12px; font-weight: 600; color: rgba(255,255,255,.6);
+  font-variant-numeric: tabular-nums;
+  transition: color .16s ease;
+}
+.thumb__frame {
+  position: relative; flex: 1; aspect-ratio: 16 / 9;
+  border-radius: 6px; overflow: hidden; background: #0c0e0d;
+  border: 2px solid transparent;
+  transition: border-color .16s ease, box-shadow .16s ease;
+}
+.thumb:hover .thumb__frame { border-color: rgba(255,255,255,.35); }
+.thumb.is-active .thumb__num { color: #fff; font-weight: 800; }
+.thumb.is-active .thumb__frame {
+  border-color: #ff8a70;
+  box-shadow: 0 0 0 1px rgba(255,138,112,.35), 0 6px 18px rgba(0,0,0,.45);
+}
+.thumb:focus-visible .thumb__frame { outline: 2px solid #fff; outline-offset: 2px; }
+.thumb__frame img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.thumb__ph {
+  position: absolute; inset: 0; display: grid; place-items: center;
+  font-size: 9px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase;
+  color: rgba(255,255,255,.36);
+  background: linear-gradient(135deg, #10201a, #0a0f0d 55%, #1a0f0d);
+}
+
+/* ---------- right side: main slide stage ---------- */
+.notes-main {
+  flex: 1; min-width: 0; min-height: 0;
+  display: flex; flex-direction: column;
+  background: radial-gradient(120% 90% at 50% 0%, #131a16 0%, #0a0c0b 55%, #060807 100%);
+}
+.notes-top {
+  display: flex; align-items: center; gap: 14px;
+  padding: 13px 22px 12px;
+  border-bottom: 1px solid rgba(255,255,255,.06);
+}
+.notes-back {
+  flex: none; width: 38px; height: 38px; display: grid; place-items: center;
+  border-radius: 50%; color: #fff; text-decoration: none;
+  background: linear-gradient(180deg, rgba(255,255,255,.12), rgba(255,255,255,.02)), rgba(10,12,16,.45);
+  border: 1px solid rgba(255,255,255,.18);
+  backdrop-filter: blur(14px) saturate(150%); -webkit-backdrop-filter: blur(14px) saturate(150%);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.16), 0 6px 16px rgba(0,0,0,.3);
+  transition: transform .18s ease, background .18s ease;
+}
+.notes-back:hover { transform: translateX(-3px); background: rgba(255,255,255,.17); }
+.notes-back svg { width: 20px; height: 20px; }
+.notes-top__meta { min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+.notes-top__eyebrow {
+  font-size: 10px; font-weight: 800; letter-spacing: .18em; text-transform: uppercase;
+  color: #7ff0b0;
+}
+.notes-top__title {
+  margin: 0; font-size: 15px; font-weight: 800; letter-spacing: .01em;
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+.notes-top__side {
+  margin-left: auto; flex: none;
+  display: flex; flex-direction: column; align-items: flex-end; gap: 6px;
+}
+.notes-top__by {
+  flex: none; padding: 7px 13px; border-radius: 999px;
+  font-size: 11px; font-weight: 600; color: rgba(255,255,255,.78); white-space: nowrap;
+  background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.12);
+}
+.notes-top__by b { color: #fff; font-weight: 800; }
+.notes-pdf {
+  display: inline-flex; align-items: center; gap: 6px;
+  padding: 6px 12px; border-radius: 999px;
+  font-size: 11px; font-weight: 700; letter-spacing: .01em; color: #fff; text-decoration: none; white-space: nowrap;
+  background: linear-gradient(145deg, rgba(236,230,220,.14), rgba(28,30,32,.26));
+  border: 1px solid rgba(255,255,255,.2);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.2), 0 6px 18px rgba(0,0,0,.3);
+  transition: transform .16s ease, background .16s ease, border-color .16s ease;
+}
+.notes-pdf:hover { transform: translateY(-1px); background: rgba(255,255,255,.16); border-color: rgba(255,255,255,.32); }
+.notes-pdf:active { transform: translateY(0); }
+.notes-pdf svg { width: 13px; height: 13px; flex: none; }
+
+.notes-stage {
+  flex: 1; min-height: 0; min-width: 0;
+  display: flex; align-items: center; justify-content: center;
+  padding: 18px 26px;
+}
+.slide-frame {
+  margin: 0; position: relative; width: 100%; height: 100%;
+  display: flex; align-items: center; justify-content: center;
+  min-width: 0; min-height: 0;
+}
+.slide-img {
+  display: block; width: 100%; height: 100%;
+  max-width: 100%; max-height: 100%;
+  object-fit: contain; object-position: center;
+}
+.slide-img[hidden] { display: none; }
+
+.slide-pending {
+  position: relative; overflow: hidden;
+  width: min(100%, 1120px); aspect-ratio: 16 / 9; max-height: 100%;
+  display: grid; place-items: center; text-align: center;
+  border-radius: 8px;
+  background: linear-gradient(135deg, #102018 0%, #0a100d 46%, #1c110e 100%);
+  border: 1px dashed rgba(255,255,255,.2);
+  box-shadow: 0 26px 70px rgba(0,0,0,.5);
+}
+.slide-pending[hidden] { display: none; }
+.slide-pending::before {
+  content: ""; position: absolute; inset: 0;
+  background: linear-gradient(100deg, transparent 20%, rgba(255,255,255,.07) 45%, transparent 70%);
+  background-size: 220% 100%; animation: notes-shimmer 2.4s linear infinite;
+}
+@keyframes notes-shimmer { 0% { background-position: 180% 0; } 100% { background-position: -80% 0; } }
+@media (prefers-reduced-motion: reduce) { .slide-pending::before { animation: none; } }
+.slide-pending__inner { position: relative; display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 12px; }
+.slide-pending__num { font-size: 12px; font-weight: 800; letter-spacing: .24em; text-transform: uppercase; color: rgba(255,255,255,.45); }
+.slide-pending__txt { font-size: 14px; font-weight: 700; color: rgba(255,255,255,.7); }
+
+.notes-foot {
+  display: flex; align-items: center; justify-content: space-between; gap: 14px;
+  padding: 10px 22px 14px; border-top: 1px solid rgba(255,255,255,.06);
+}
+.notes-foot__brand {
+  font-size: 10px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase;
+  color: rgba(255,255,255,.38);
+}
+.notes-foot__nav { display: flex; align-items: center; gap: 12px; }
+.notes-nav {
+  width: 38px; height: 38px; display: grid; place-items: center; border-radius: 50%; color: #fff;
+  background: linear-gradient(145deg, rgba(236,230,220,.14), rgba(28,30,32,.26));
+  border: 1px solid rgba(255,255,255,.2);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.22), 0 8px 22px rgba(0,0,0,.35);
+  backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
+  transition: transform .16s ease, background .16s ease, opacity .16s ease;
+}
+.notes-nav:hover:not(:disabled) { transform: scale(1.06); background: linear-gradient(145deg, rgba(236,230,220,.24), rgba(28,30,32,.32)); }
+.notes-nav:disabled { opacity: .32; cursor: default; }
+.notes-nav svg { width: 20px; height: 20px; }
+.notes-nav .ico-compress { display: none; }
+.notes-nav.is-on { background: rgba(255,255,255,.2); }
+.notes-nav.is-on .ico-expand { display: none; }
+.notes-nav.is-on .ico-compress { display: block; }
+.notes-nav--fs { margin-left: 4px; }
+/* full screen: slide fills the whole screen, controls overlay and auto-hide when mouse is idle */
+body.is-fs .notes-stage {
+  position: fixed; inset: 0; z-index: 10;
+  padding: 0; background: #000;
+}
+body.is-fs .slide-frame { width: 100vw; height: 100vh; }
+body.is-fs .slide-img {
+  width: 100vw; height: 100vh;
+  max-width: none; max-height: none; border-radius: 0;
+  object-fit: contain; object-position: center;
+}
+body.is-fs .slide-pending {
+  width: min(100vw, 177.78vh); max-height: 100vh; border-radius: 0; border: 0;
+  box-shadow: none;
+}
+body.is-fs .notes-top,
+body.is-fs .notes-foot {
+  position: fixed; left: 0; right: 0; z-index: 20;
+  background: rgba(8, 10, 9, .72);
+  backdrop-filter: blur(16px) saturate(140%); -webkit-backdrop-filter: blur(16px) saturate(140%);
+  transition: opacity .25s ease, transform .25s ease;
+}
+body.is-fs .notes-top { top: 0; transform: translateY(0); }
+body.is-fs .notes-foot { bottom: 0; transform: translateY(0); }
+body.is-fs.ui-idle .notes-top { opacity: 0; transform: translateY(-100%); pointer-events: none; }
+body.is-fs.ui-idle .notes-foot { opacity: 0; transform: translateY(100%); pointer-events: none; }
+.notes-counter {
+  min-width: 66px; text-align: center; font-size: 12px; font-weight: 600;
+  color: rgba(255,255,255,.55); letter-spacing: .04em; font-variant-numeric: tabular-nums;
+}
+.notes-counter b { color: #fff; font-size: 14px; font-weight: 800; }
+.notes-foot__hint { font-size: 10px; font-weight: 600; letter-spacing: .03em; color: rgba(255,255,255,.38); }
+.notes-foot__hint kbd {
+  display: inline-block; padding: 2px 5px; margin-right: 3px; border-radius: 4px;
+  border: 1px solid rgba(255,255,255,.16); background: rgba(255,255,255,.05);
+  font-family: inherit; font-size: 9px; color: rgba(255,255,255,.62);
+}
+
+/* ---------- mobile / tablet: thumbnails become top rail ---------- */
+@media (max-width: 860px) {
+  .notes-app { flex-direction: column; }
+  .notes-side {
+    flex: none; width: 100%; height: auto;
+    border-right: 0; border-bottom: 1px solid rgba(255,255,255,.07);
+  }
+  .notes-side__head { padding: 8px 14px 6px; }
+  .notes-side__list {
+    flex-direction: row; overflow-x: auto; overflow-y: hidden;
+    padding: 8px 12px 10px; gap: 10px;
+  }
+  .thumb { flex: 0 0 auto; width: 120px; gap: 5px; }
+  .thumb__num { flex-basis: 16px; width: 16px; font-size: 10px; }
+  .notes-top { padding: 9px 14px; gap: 10px; }
+  .notes-top__by { display: none; }
+  .notes-pdf { padding: 5px 9px; font-size: 10px; gap: 5px; }
+  .notes-pdf svg { width: 12px; height: 12px; }
+  .notes-top__title { font-size: 13px; }
+  .notes-stage { padding: 12px; }
+  .notes-foot { padding: 8px 14px 10px; justify-content: center; }
+  .notes-foot__brand, .notes-foot__hint { display: none; }
+}
