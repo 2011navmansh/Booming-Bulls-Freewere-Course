@@ -288,8 +288,12 @@ html { font-size: calc(100vw / 1920); scroll-behavior: smooth; }
   h2.section-title { margin: 0; font-size: 24rem; font-weight: 700; letter-spacing: -.3rem; }
   /* ===== Lecture Notes section (below the episodes rail) ===== */
   .notes-sec { margin-top: 96rem; }
-  .notes-sec[hidden] { display: none; }
+  .notes-head { display: flex; align-items: center; flex-wrap: wrap; gap: 6rem 24rem; }
+  .season.notes-season { position: relative; left: auto; right: auto; bottom: auto; z-index: 12; }
+  .season.notes-season .season__menu { top: calc(100% + 10rem); }
   .notes-sec .notes-tip { margin: 14rem 0 10rem; }
+  .notes-rail[hidden], .notes-empty[hidden], .notes-tip[hidden] { display: none; }
+  .notes-empty { margin: 22rem 0 0; font-size: 14rem; color: #a99a8c; }
   .cast { margin-top: 110rem; }
   .cast__row { display: flex; gap: 50rem; margin-top: 40rem; overflow-x: auto; scrollbar-width: none; }
   .cast__row::-webkit-scrollbar { display: none; }
@@ -395,6 +399,7 @@ html { font-size: calc(100vw / 1920); scroll-behavior: smooth; }
     .ep__desc { height: 34rem; }
     .ep-arrow { display: none; }
     .notes-sec { margin-top: 64rem; }
+    .season.notes-season .season__menu { top: calc(100% + 8rem); bottom: auto; width: min(360rem, calc(100vw - 44rem)); transform-origin: top left; }
     .cast { margin-top: 64rem; }
     .cast__row { flex-wrap: wrap; gap: 18rem; }
     .footer { padding: 30rem 20rem; }

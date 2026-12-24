@@ -202,6 +202,7 @@ const FULL = "Learn the fundamentals of technical analysis and stock market trad
   const SEASON_NAMES = {};
   const SEASON_POSTERS = {};
   let currentSeason = 1, newest = false;
+  let notesSeason = 1;
 
   function renderMenu() {
     var totalSeasons = document.getElementById('totalSeasons');
@@ -259,17 +260,45 @@ const FULL = "Learn the fundamentals of technical analysis and stock market trad
     updateRail();
   }
 
+  function notesCount(n) {
+    const all = SEASONS[n] || [];
+    return (NOTES[n] || []).filter(d => all.some(e => e[4] === d[0])).length;
+  }
   function renderNotes() {
-    const all = SEASONS[currentSeason] || [];
-    const items = (NOTES[currentSeason] || []).map(d => {
+    const all = SEASONS[notesSeason] || [];
+    const items = (NOTES[notesSeason] || []).map(d => {
       const idx = all.findIndex(e => e[4] === d[0]);
       return idx === -1 ? null : { e: all[idx], idx: idx, href: d[1] };
     }).filter(Boolean);
     notesListEl.innerHTML = items.map((it, i) => epCardHtml(it.e, it.idx, i, it.href)).join('');
-    notesSecEl.hidden = items.length === 0;
+    notesRail.hidden = items.length === 0;
+    document.getElementById('notesTip').hidden = items.length === 0;
+    notesEmptyEl.hidden = items.length !== 0;
     if (typeof initReveals === 'function') initReveals();
     updateNotesRail();
   }
+  function renderNotesMenu() {
+    const menu = document.getElementById('notesSeasonMenu');
+    if (!menu) return;
+    menu.innerHTML = Object.keys(SEASONS).map(n => {
+      const c = notesCount(n);
+      return `
+      <button type="button" class="season__item ${n == notesSeason ? 'sel' : ''}" onclick="pickNotesSeason(this,${n})">
+        <span class="season__poster sp${n}"><img src="${SEASON_POSTERS[n] || 'https://dl.linkhost.dpdns.org/api/v1/datasets/navmansh/dataset-stream-prime-288/repo?Revision=master&FilePath=60e03f7c99ce5d0001108472-198x149-1x.avif'}" alt="" /></span>
+        <span class="season__text"><span class="season__name">${SEASON_NAMES[n] || ("Season " + n)}</span><span class="season__count">${c ? (c + ' ' + (c === 1 ? 'note' : 'notes')) : 'No notes yet'}</span></span>
+        <svg class="season__check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 4.5 4.5L19 7"/></svg>
+      </button>`;
+    }).join('');
+  }
+  function pickNotesSeason(btn, n) {
+    notesSeason = n;
+    document.getElementById('notesSeasonLabel').textContent = SEASON_NAMES[n] || ('Season ' + n);
+    document.querySelectorAll('#notesSeasonMenu .season__item').forEach(b => b.classList.remove('sel'));
+    btn.classList.add('sel');
+    document.getElementById('notesSeason').classList.remove('open');
+    renderNotes();
+  }
+  window.pickNotesSeason = pickNotesSeason;
 
   function makeRail(scroller, prevBtn, nextBtn, railEl) {
     function update() {
@@ -304,8 +333,8 @@ const FULL = "Learn the fundamentals of technical analysis and stock market trad
   const episodesEl = document.getElementById('episodes');
   const epRail = document.querySelector('.ep-rail');
   const notesListEl = document.getElementById('notesList');
-  const notesSecEl = document.getElementById('notesSec');
-  const notesRail = document.querySelector('.notes-rail');
+  const notesEmptyEl = document.getElementById('notesEmpty');
+  const notesRail = document.getElementById('notesRail');
   const epRailCtl = makeRail(episodesEl, document.getElementById('epPrev'), document.getElementById('epNext'), epRail);
   const notesRailCtl = makeRail(notesListEl, document.getElementById('notesPrev'), document.getElementById('notesNext'), notesRail);
   function updateRail() { epRailCtl.update(); }
@@ -335,10 +364,10 @@ const FULL = "Learn the fundamentals of technical analysis and stock market trad
     currentSeason = n;
     var seasonName = SEASON_NAMES[n] || ('Season ' + n);
     document.getElementById('seasonLabel').textContent = seasonName;
-    document.querySelectorAll('.season__item').forEach(b => b.classList.remove('sel'));
+    document.querySelectorAll('#seasonMenu .season__item').forEach(b => b.classList.remove('sel'));
     btn.classList.add('sel');
     document.getElementById('season').classList.remove('open');
-    crossFade(function () { renderEpisodes(); renderNotes(); });
+    crossFade(renderEpisodes);
     toast('Showing ' + seasonName);
   }
   window.pickSeason = pickSeason;
@@ -353,5 +382,6 @@ const FULL = "Learn the fundamentals of technical analysis and stock market trad
 
   renderMenu();
   renderEpisodes();
+  renderNotesMenu();
   renderNotes();
   initReveals();

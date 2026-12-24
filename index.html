@@ -13,7 +13,7 @@
 <meta name="twitter:description" content="Learn the fundamentals of technical analysis and stock market trading in this comprehensive masterclass led by Anish Singh Thakur." />
 <meta name="twitter:image" content="https://dl.linkhost.dpdns.org/api/v1/datasets/naveensem/orbit-set-x92-500/repo?Revision=master&FilePath=341555849.jpg" />
 <title>Booming Bulls Course — Season 1</title>
-<link rel="stylesheet" href="style.css?v=9">
+<link rel="stylesheet" href="style.css?v=11">
 </head>
 <body oncontextmenu="return false;">
 
@@ -77,9 +77,18 @@
   </div>
 
   <section class="notes-sec" id="notesSec">
-    <h2 class="section-title js-reveal">Notes</h2>
-    <p class="hscroll-tip notes-tip">Tip: hold <kbd>Shift</kbd> + scroll to slide horizontally</p>
-    <div class="ep-rail notes-rail">
+    <div class="notes-head">
+      <h2 class="section-title js-reveal">Notes</h2>
+      <div class="season notes-season" id="notesSeason">
+        <button class="season__btn" type="button" onclick="document.getElementById('notesSeason').classList.toggle('open')" aria-label="Select season for notes">
+          <span id="notesSeasonLabel">Season 1</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+        </button>
+        <div class="season__menu" id="notesSeasonMenu"></div>
+      </div>
+    </div>
+    <p class="hscroll-tip notes-tip" id="notesTip">Tip: hold <kbd>Shift</kbd> + scroll to slide horizontally</p>
+    <div class="ep-rail notes-rail" id="notesRail">
       <button class="ep-arrow prev" id="notesPrev" aria-label="Previous notes">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg>
       </button>
@@ -88,6 +97,7 @@
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
       </button>
     </div>
+    <div class="notes-empty" id="notesEmpty" hidden>Notes for this season are coming soon.</div>
   </section>
 
   <section class="cast">
@@ -120,7 +130,7 @@
 
 <script src="lenis.min.js"></script>
 <script src="smooth-scroll.js"></script>
-<script src="script.js?v=130"></script>
+<script src="script.js?v=132"></script>
 <script src="liquid-glass.js?v=12"></script>
 </body>
 </html>
