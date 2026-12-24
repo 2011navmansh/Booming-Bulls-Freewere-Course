@@ -286,6 +286,10 @@ html { font-size: calc(100vw / 1920); scroll-behavior: smooth; }
   .ep__desc { margin-top: 8rem; font-size: 12rem; line-height: 1.45; color: #a99a8c; height: 36rem; overflow: hidden; }
 
   h2.section-title { margin: 0; font-size: 24rem; font-weight: 700; letter-spacing: -.3rem; }
+  /* ===== Lecture Notes section (below the episodes rail) ===== */
+  .notes-sec { margin-top: 96rem; }
+  .notes-sec[hidden] { display: none; }
+  .notes-sec .notes-tip { margin: 14rem 0 10rem; }
   .cast { margin-top: 110rem; }
   .cast__row { display: flex; gap: 50rem; margin-top: 40rem; overflow-x: auto; scrollbar-width: none; }
   .cast__row::-webkit-scrollbar { display: none; }
@@ -390,6 +394,7 @@ html { font-size: calc(100vw / 1920); scroll-behavior: smooth; }
     .ep__title { font-size: 15rem; line-height: 1.35; min-height: 41rem; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; }
     .ep__desc { height: 34rem; }
     .ep-arrow { display: none; }
+    .notes-sec { margin-top: 64rem; }
     .cast { margin-top: 64rem; }
     .cast__row { flex-wrap: wrap; gap: 18rem; }
     .footer { padding: 30rem 20rem; }

@@ -12,6 +12,7 @@ Repo: `https://github.com/2011navmansh/Booming-Bulls-Freewere-Course.git` (root 
 
 ## Site structure (relevant files)
 - `index.html` + `script.js` — season/episode data (`SEASONS`), renders `#episodes` cards. `index.html` loads `script.js?v=…`, `liquid-glass.js?v=…`.
+  - Home page also has a **Notes** rail below the episodes rail (`#notesSec` → `#notesList`): same `.ep` cards/thumbnails as lectures, driven by `const NOTES = { 1: [[videoPage, notesPage], …] }` in `script.js` (`renderNotes()`, `makeRail()` shared by both rails). Current entries: E1 → `notes-s1e1.html`, E2 (`video-9pjqcm-tvrm.html`) → `notes-s1e2.html`, E21 → `notes-s1e3.html`. Season with no notes hides `#notesSec`. Versions: `style.css?v=9`, `script.js?v=130`.
 - `video-<id>.html` — watch page for one episode: player, `#titleBlock` (`.title-block` with `<h1>` + `<p>S1 E1</p>`), controls, modals.
   - Loads `watch.css?v=…`, `watch.js?v=…`, `liquid-glass.js?v=…`.
   - `watch.js`: click on `<h1>` opens details modal (`openModal()`); stage click toggles play/pause; `body.ui-hidden` fades `.title-block`.

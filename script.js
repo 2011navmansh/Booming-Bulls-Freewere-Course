@@ -191,6 +191,14 @@ const FULL = "Learn the fundamentals of technical analysis and stock market trad
       ["5","Best Intraday Trading Strategy!🚀 || Sniper Headshot Entry in ENGLISH","20:31","Learn a sniper-style intraday entry strategy in clear English.","video-8huu4p25zea.html","https://dl.linkhost.dpdns.org/api/v1/datasets/naveensem/lunar-vault-x92-917/repo?Revision=master&FilePath=8Huu4P25ZEA.jpg"]
     ]
   };;
+  /* episodes that have a notes page — [video page, notes page] pairs, per season */
+  const NOTES = {
+    1: [
+      ['video-114655.html', 'notes-s1e1.html'],
+      ['video-9pjqcm-tvrm.html', 'notes-s1e2.html'],
+      ['video-dq56as3e.html', 'notes-s1e3.html']
+    ]
+  };
   const SEASON_NAMES = {};
   const SEASON_POSTERS = {};
   let currentSeason = 1, newest = false;
@@ -227,53 +235,81 @@ const FULL = "Learn the fundamentals of technical analysis and stock market trad
         <svg class="season__go" viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15l12-7.5z"/></svg>
       </button>`;
   }
-  function renderEpisodes() {
-    const all = SEASONS[currentSeason];
-    const list = newest ? [...all].reverse() : all;
-    document.getElementById('episodes').innerHTML = list.map((e, i) => `
-      <a class="ep js-reveal" style="--d:${i * 80}ms" href="${e[4] || 'video-114655.html'}">
-        <div class="ep__thumb t${(i % 8) + 1}">
-          ${e[5] ? `<img class="ep__img" src="${e[5]}" alt="" />` : (i === 0 ? `<img class="ep__img" src="https://dl.linkhost.dpdns.org/api/v1/datasets/navmansh/quartz-grid-x92-399/repo?Revision=master&FilePath=hqdefault.webp" alt="" />` : '')}
+  const EP_FALLBACK_THUMB = 'https://dl.linkhost.dpdns.org/api/v1/datasets/navmansh/quartz-grid-x92-399/repo?Revision=master&FilePath=hqdefault.webp';
+
+  /* one card design for both rails — lectures and notes share the same thumbnail/card */
+  function epCardHtml(e, thumbIdx, i, href) {
+    return `
+      <a class="ep js-reveal" style="--d:${i * 80}ms" href="${href || e[4] || 'video-114655.html'}">
+        <div class="ep__thumb t${(thumbIdx % 8) + 1}">
+          ${e[5] ? `<img class="ep__img" src="${e[5]}" alt="" />` : (thumbIdx === 0 ? `<img class="ep__img" src="${EP_FALLBACK_THUMB}" alt="" />` : '')}
           <span class="ep__badge">E${e[0]}</span>
           <span class="ep__eye"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 12s3.6-6 10-6 10 6 10 6-3.6 6-10 6-10-6-10-6Z"/><circle cx="12" cy="12" r="2.6"/></svg></span>
           <span class="ep__time">${e[2]}</span>
         </div>
         <div class="ep__title">${e[1]}</div><div class="ep__desc">${e[3]}</div>
-      </a>`).join('');
+      </a>`;
+  }
+
+  function renderEpisodes() {
+    const all = SEASONS[currentSeason];
+    const list = newest ? [...all].reverse() : all;
+    document.getElementById('episodes').innerHTML = list.map((e, i) => epCardHtml(e, all.indexOf(e), i)).join('');
     if (typeof initReveals === 'function') initReveals();
     updateRail();
   }
 
+  function renderNotes() {
+    const all = SEASONS[currentSeason] || [];
+    const items = (NOTES[currentSeason] || []).map(d => {
+      const idx = all.findIndex(e => e[4] === d[0]);
+      return idx === -1 ? null : { e: all[idx], idx: idx, href: d[1] };
+    }).filter(Boolean);
+    notesListEl.innerHTML = items.map((it, i) => epCardHtml(it.e, it.idx, i, it.href)).join('');
+    notesSecEl.hidden = items.length === 0;
+    if (typeof initReveals === 'function') initReveals();
+    updateNotesRail();
+  }
+
+  function makeRail(scroller, prevBtn, nextBtn, railEl) {
+    function update() {
+      const max = scroller.scrollWidth - scroller.clientWidth;
+      prevBtn.classList.toggle('disabled', scroller.scrollLeft <= 2);
+      nextBtn.classList.toggle('disabled', scroller.scrollLeft >= max - 2);
+    }
+    function step(dir) {
+      const card = scroller.querySelector('.ep');
+      const gap = parseFloat(getComputedStyle(scroller).columnGap) || 0;
+      const s = card ? card.getBoundingClientRect().width + gap : scroller.clientWidth * .8;
+      scroller.scrollBy({ left: dir * s * 4, behavior: 'smooth' });
+    }
+    prevBtn.addEventListener('click', () => step(-1));
+    nextBtn.addEventListener('click', () => step(1));
+    scroller.addEventListener('scroll', update, { passive: true });
+    window.addEventListener('resize', update);
+    document.addEventListener('wheel', e => {
+      if (!e.shiftKey) return;
+      const r = railEl.getBoundingClientRect();
+      if (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom) return;
+      const delta = e.deltaY || e.deltaX;
+      if (!delta) return;
+      e.preventDefault();
+      e.stopPropagation();
+      scroller.scrollLeft += delta * 2.5;
+      update();
+    }, { passive: false, capture: true });
+    return { update, step };
+  }
+
   const episodesEl = document.getElementById('episodes');
   const epRail = document.querySelector('.ep-rail');
-  const epPrevBtn = document.getElementById('epPrev');
-  const epNextBtn = document.getElementById('epNext');
-  function updateRail() {
-    const max = episodesEl.scrollWidth - episodesEl.clientWidth;
-    epPrevBtn.classList.toggle('disabled', episodesEl.scrollLeft <= 2);
-    epNextBtn.classList.toggle('disabled', episodesEl.scrollLeft >= max - 2);
-  }
-  function railStep(dir) {
-    const card = episodesEl.querySelector('.ep');
-    const gap = parseFloat(getComputedStyle(episodesEl).columnGap) || 0;
-    const step = card ? card.getBoundingClientRect().width + gap : episodesEl.clientWidth * .8;
-    episodesEl.scrollBy({ left: dir * step * 4, behavior: 'smooth' });
-  }
-  epPrevBtn.addEventListener('click', () => railStep(-1));
-  epNextBtn.addEventListener('click', () => railStep(1));
-  episodesEl.addEventListener('scroll', updateRail, { passive: true });
-  window.addEventListener('resize', updateRail);
-  document.addEventListener('wheel', e => {
-    if (!e.shiftKey) return;
-    const r = epRail.getBoundingClientRect();
-    if (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom) return;
-    const delta = e.deltaY || e.deltaX;
-    if (!delta) return;
-    e.preventDefault();
-    e.stopPropagation();
-    episodesEl.scrollLeft += delta * 2.5;
-    updateRail();
-  }, { passive: false, capture: true });
+  const notesListEl = document.getElementById('notesList');
+  const notesSecEl = document.getElementById('notesSec');
+  const notesRail = document.querySelector('.notes-rail');
+  const epRailCtl = makeRail(episodesEl, document.getElementById('epPrev'), document.getElementById('epNext'), epRail);
+  const notesRailCtl = makeRail(notesListEl, document.getElementById('notesPrev'), document.getElementById('notesNext'), notesRail);
+  function updateRail() { epRailCtl.update(); }
+  function updateNotesRail() { notesRailCtl.update(); }
 
   /* progressive scroll reveals — content only hides once JS confirms it is below the fold */
   const revealObserver = new IntersectionObserver((entries, obs) => {
@@ -302,7 +338,7 @@ const FULL = "Learn the fundamentals of technical analysis and stock market trad
     document.querySelectorAll('.season__item').forEach(b => b.classList.remove('sel'));
     btn.classList.add('sel');
     document.getElementById('season').classList.remove('open');
-    crossFade(renderEpisodes);
+    crossFade(function () { renderEpisodes(); renderNotes(); });
     toast('Showing ' + seasonName);
   }
   window.pickSeason = pickSeason;
@@ -312,8 +348,10 @@ const FULL = "Learn the fundamentals of technical analysis and stock market trad
       card.style.display = card.textContent.toLowerCase().includes(q) ? '' : 'none';
     });
     updateRail();
+    updateNotesRail();
   });
 
   renderMenu();
   renderEpisodes();
+  renderNotes();
   initReveals();
