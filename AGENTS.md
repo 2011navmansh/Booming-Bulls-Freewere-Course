@@ -36,4 +36,27 @@ Repo: `https://github.com/2011navmansh/Booming-Bulls-Freewere-Course.git` (root 
   - 11 Slide11.PNG → https://i.imageupload.app/9427235eda9634391772.png
 - Top buttons in `notes-s1e1.html`: "Download PDF Notes" (dl.linkhost `naveensharma/vector-hub-8472-107` `s1 ep1 .pdf`, verified 206) + "download.zip" (`https://dl.linkhost.dpdns.org/api/v1/datasets/naveensharma/pixel-forge-edge-868/repo?Revision=master&FilePath=ep1.zip`, verified 206, source dataset: https://www.modelscope.ai/datasets/naveensharma/pixel-forge-edge-868/files).
 - `video-114655.html` (S1E1): liquid-glass `.notes-btn` under the title, text `HOW TO START TRADING? Notes By Navmansh_sen23`, links to `notes-s1e1.html`. `.notes-btn` is back in `liquid-glass.js` `AUTO_SELECTORS`, `watch.css` (appended) and `watch.js` guards. Versions bumped on `video-114655.html`: `watch.css?v=20`, `watch.js?v=13`, `liquid-glass.js?v=13`.
-- S1E2 notes page/button is NOT present (do not touch other lecture pages).
+- S1E2 notes (old "What is Time Frame in Trading?" notes page) removed — that video is now S1E19 (`video-006u24ej.html`), notes button removed from it.
+
+## Lecture Notes — S1E2 rebuilt for new video (2026-12-24)
+- S1E2 is now `video-9pjqcm-tvrm.html` ("How to Start Trading the Right Way in 2026? || Step by Step"). Old `notes-s1e2.html` replaced with the new deck; `.notes-btn` added under `S1 E2` title (text `How to Start Trading the Right Way in 2026? Notes By Navmansh_sen23`), versions bumped on that page: `watch.css?v=20`, `watch.js?v=13`, `liquid-glass.js?v=13`.
+- Slides source: `C:\Users\2011\Downloads\New Microsoft PowerPoint Presentation` — 18 slides (Slide1–Slide18.PNG, 1280×720). Uploaded to imageupload.app (Unlimited + Unlisted, 4 parallel tabs 5+5+5+3), all 18 verified (Content-Length match; Slide1–5 also SHA256 match), wired into `notes-s1e2.html` `window.NOTES_DECK.slides`:
+  - 01 Slide1.PNG → https://i.imageupload.app/86efabf6faa066778156.png
+  - 02 Slide2.PNG → https://i.imageupload.app/4084f8dba98eb9e321a9.png
+  - 03 Slide3.PNG → https://i.imageupload.app/590d26e9fecb41a5b3c6.png
+  - 04 Slide4.PNG → https://i.imageupload.app/9ce9ad11d1759498aa11.png
+  - 05 Slide5.PNG → https://i.imageupload.app/14ced93c38fb201dc9fe.png
+  - 06 Slide6.PNG → https://i.imageupload.app/6dadbc1f85862e81d065.png
+  - 07 Slide7.PNG → https://i.imageupload.app/7ae94f6c1fb219c1c805.png
+  - 08 Slide8.PNG → https://i.imageupload.app/ce4052c532641385c0b3.png
+  - 09 Slide9.PNG → https://i.imageupload.app/811016372922dc40525d.png
+  - 10 Slide10.PNG → https://i.imageupload.app/3fa1fb53f185b86f6ea3.png
+  - 11 Slide11.PNG → https://i.imageupload.app/003b04878c2ea7c4f82c.png
+  - 12 Slide12.PNG → https://i.imageupload.app/9c8b132b88daa985b49a.png
+  - 13 Slide13.PNG → https://i.imageupload.app/0b0fbe98cd90dd0e72bb.png
+  - 14 Slide14.PNG → https://i.imageupload.app/462ade3261c56a7d913b.png
+  - 15 Slide15.PNG → https://i.imageupload.app/5427737088e8262b040a.png
+  - 16 Slide16.PNG → https://i.imageupload.app/926019e2d39ae2a5537a.png
+  - 17 Slide17.PNG → https://i.imageupload.app/7784c77b951d40465cee.png
+  - 18 Slide18.PNG → https://i.imageupload.app/1d1a3e48849752628a33.png
+- `notes-s1e2.html` top button: "Download PDF Notes" → `https://dl.linkhost.dpdns.org/api/v1/datasets/naveensharma/tensor-bay-core-190/repo?Revision=master&FilePath=s1%20ep%202.pdf` (verified 206, 3369490 bytes = local `s1 ep 2.pdf`; source dataset: https://www.modelscope.ai/datasets/naveensharma/tensor-bay-core-190/files). No zip button for S1E2 (old `vector-hub-prime-572` ep2.zip is the old lecture's zip, not reused).
