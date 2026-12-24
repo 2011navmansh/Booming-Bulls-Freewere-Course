@@ -19,8 +19,21 @@ Repo: `https://github.com/2011navmansh/Booming-Bulls-Freewere-Course.git` (root 
 - `liquid-glass.js` — WebGL/SVG liquid glass; `AUTO_SELECTORS` list decides which elements get `data-glass` decoration automatically (`.yt-btn`, `.title-block h1`, `.back`, etc.).
 - Version bump convention: when editing css/js shared files, bump `?v=` on the pages you touched (done in `video-114655.html` and `video-006u24ej.html`: watch.css?v=19, watch.js?v=12).
 
-## Lecture Notes — REMOVED (2026-12-23)
-- User asked to completely remove S1E1 & S1E2 notes pages and their notes buttons ("jo ep1 and ep2 ke notes ke page and botton hai naa for notes ke liye unko remove krde pura").
-- Deleted: `notes-s1e1.html`, `notes-s1e2.html`, `notes.css`, `notes.js`, `pending.txt`.
-- Removed `.notes-btn` markup from `video-114655.html` (S1E1) and `video-006u24ej.html` (S1E2), `.notes-btn` CSS from `watch.css`, `.notes-btn` from `liquid-glass.js` `AUTO_SELECTORS`, and `.notes-btn` special-casing in `watch.js`.
-- Do NOT re-add notes pages or notes buttons unless the user explicitly asks.
+## Lecture Notes — S1E1 restored (2026-12-24)
+- User asked to recreate the S1E1 notes page (PowerPoint-style), liquid-glass notes button under the video title, delayed smooth scroll (same Lenis lerp 0.0625 setup as Ola-Simulation), full-screen button showing the whole slide, arrow-key next/prev, and a top `download.zip` button.
+- Files: `notes-s1e1.html`, `notes.css?v=6`, `notes.js?v=6` (+ existing `lenis.min.js`).
+- S1E1 slides source: `C:\Users\2011\Downloads\trading notes\ep1` — 11 slides (Slide1–Slide11.PNG, 1280×720). Uploaded to imageupload.app (Unlimited + Unlisted, batches of 5/5/1), all 11 verified HTTP 206 `image/png`, 1280×720, byte-size matches local file, wired in `window.NOTES_DECK.slides`:
+  - 01 Slide1.PNG → https://i.imageupload.app/ab594e0dfa7eeaeda1ff.png
+  - 02 Slide2.PNG → https://i.imageupload.app/434ead165107a5adc554.png
+  - 03 Slide3.PNG → https://i.imageupload.app/c9bc42af4fd77837a191.png
+  - 04 Slide4.PNG → https://i.imageupload.app/48aec599b0b14925e922.png
+  - 05 Slide5.PNG → https://i.imageupload.app/0dcb970d3a9b10050ff7.png
+  - 06 Slide6.PNG → https://i.imageupload.app/40207b7659848f7bcf8c.png
+  - 07 Slide7.PNG → https://i.imageupload.app/fd475c0697663c769f9c.png
+  - 08 Slide8.PNG → https://i.imageupload.app/0ed9581537a9c0fb3793.png
+  - 09 Slide9.PNG → https://i.imageupload.app/85f7453a78fbbd9885cf.png
+  - 10 Slide10.PNG → https://i.imageupload.app/7db0570713fa46241add.png
+  - 11 Slide11.PNG → https://i.imageupload.app/9427235eda9634391772.png
+- Top buttons in `notes-s1e1.html`: "Download PDF Notes" (dl.linkhost `naveensharma/vector-hub-8472-107` `s1 ep1 .pdf`, verified 206) + "download.zip" (`https://dl.linkhost.dpdns.org/api/v1/datasets/naveensharma/pixel-forge-edge-868/repo?Revision=master&FilePath=ep1.zip`, verified 206, source dataset: https://www.modelscope.ai/datasets/naveensharma/pixel-forge-edge-868/files).
+- `video-114655.html` (S1E1): liquid-glass `.notes-btn` under the title, text `HOW TO START TRADING? Notes By Navmansh_sen23`, links to `notes-s1e1.html`. `.notes-btn` is back in `liquid-glass.js` `AUTO_SELECTORS`, `watch.css` (appended) and `watch.js` guards. Versions bumped on `video-114655.html`: `watch.css?v=20`, `watch.js?v=13`, `liquid-glass.js?v=13`.
+- S1E2 notes page/button is NOT present (do not touch other lecture pages).

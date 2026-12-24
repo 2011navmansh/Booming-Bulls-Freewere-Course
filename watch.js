@@ -147,7 +147,7 @@
   stage.addEventListener('mousemove', showUI);
   stage.addEventListener('click', function (e) {
     if (dragging) return;
-    if (e.target.closest('.player, .sheet, .title-block h1, .back')) return;
+    if (e.target.closest('.player, .sheet, .title-block h1, .notes-btn, .back')) return;
     showUI();
     setPlaying(!playing);
   });
@@ -282,6 +282,7 @@
   function closeModal() { modal.classList.remove('open'); }
   document.getElementById('titleBlock').addEventListener('click', function (e) { if (e.target.closest('h1')) openModal(); });
   document.getElementById('titleBlock').addEventListener('keydown', function (e) {
+    if (e.target.closest('.notes-btn')) return;
     if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openModal(); }
   });
   document.getElementById('detailClose').addEventListener('click', closeModal);
