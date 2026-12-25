@@ -12,8 +12,8 @@ Repo: `https://github.com/2011navmansh/Booming-Bulls-Freewere-Course.git` (root 
 
 ## Site structure (relevant files)
 - `index.html` + `script.js` — season/episode data (`SEASONS`), renders `#episodes` cards. `index.html` loads `script.js?v=…`, `liquid-glass.js?v=…`.
-  - Home page also has a **Notes** rail below the episodes rail (`#notesSec` → `#notesList`): same `.ep` cards/thumbnails as lectures, driven by `const NOTES = { 1: [[videoPage, notesPage], …] }` in `script.js` (`renderNotes()`, `makeRail()` shared by both rails). Current entries: E1 (`video-114655.html`) → `notes-s1e1.html`, E2 (`video-9pjqcm-tvrm.html`) → `notes-s1e2.html`, E3 (`video-ngecbdqxs00.html`) → `notes-s1e3.html`, E21 (`video-dq56as3e.html`) → `notes-s1e21.html`.
-  - Notes section has its own **Season selector** (`#notesSeason` / `#notesSeasonMenu`, same `.season` UI as the lectures selector) with independent state `notesSeason` (`renderNotesMenu()`, `pickNotesSeason()`). All seasons S1–S7 are listed; seasons without notes show "No notes yet" and select an empty state (`#notesEmpty`, hides `#notesRail` + `#notesTip`). Versions: `style.css?v=11`, `script.js?v=133`.
+  - Home page also has a **Notes** rail below the episodes rail (`#notesSec` → `#notesList`): same `.ep` cards/thumbnails as lectures, driven by `const NOTES = { 1: [[videoPage, notesPage], …] }` in `script.js` (`renderNotes()`, `makeRail()` shared by both rails). Current entries: E1 (`video-114655.html`) → `notes-s1e1.html`, E2 (`video-9pjqcm-tvrm.html`) → `notes-s1e2.html`, E3 (`video-ngecbdqxs00.html`) → `notes-s1e3.html`, E4 (`video-vuza5r97meq.html`) → `notes-s1e4.html`, E21 (`video-dq56as3e.html`) → `notes-s1e21.html`.
+  - Notes section has its own **Season selector** (`#notesSeason` / `#notesSeasonMenu`, same `.season` UI as the lectures selector) with independent state `notesSeason` (`renderNotesMenu()`, `pickNotesSeason()`). All seasons S1–S7 are listed; seasons without notes show "No notes yet" and select an empty state (`#notesEmpty`, hides `#notesRail` + `#notesTip`). Versions: `style.css?v=11`, `script.js?v=134`.
 - `video-<id>.html` — watch page for one episode: player, `#titleBlock` (`.title-block` with `<h1>` + `<p>S1 E1</p>`), controls, modals.
   - Loads `watch.css?v=…`, `watch.js?v=…`, `liquid-glass.js?v=…`.
   - `watch.js`: click on `<h1>` opens details modal (`openModal()`); stage click toggles play/pause; `body.ui-hidden` fades `.title-block`.
@@ -93,3 +93,34 @@ Repo: `https://github.com/2011navmansh/Booming-Bulls-Freewere-Course.git` (root 
   - 23 Slide23.PNG → https://i.imageupload.app/a9987080d5b2398d33ad.png
   - 24 Slide24.PNG → https://i.imageupload.app/149175bfe4324add48b3.png
 - `notes-s1e3.html` top button: "Download PDF Notes" → `https://dl.linkhost.dpdns.org/api/v1/datasets/naveensharma/nova-vault-lab-122/repo?Revision=master&FilePath=Slide1.pdf` (verified 206 range, 3718281 bytes; dataset blobs: `.gitattributes`, `README.md`, `Slide1.pdf`; source dataset: https://www.modelscope.ai/datasets/naveensharma/nova-vault-lab-122/files). No zip asset in that dataset → PDF-only button.
+
+## Lecture Notes — S1E4 built (2026-12-25)
+- S1E4 = `video-vuza5r97meq.html` ("BASIC WORDS IN TRADING!", 16:18). Added `.notes-btn` under `S1 E4` (text `BASIC WORDS IN TRADING! Notes By Navmansh_sen23`, href `notes-s1e4.html`), `NOTES[1]` entry `['video-vuza5r97meq.html', 'notes-s1e4.html']` (after E3, before E21), bumped `index.html` to `script.js?v=134`.
+- `notes-s1e4.html` built same as S1E3 (watch layout, PDF-only button, 22 slides, back → `video-vuza5r97meq.html`).
+- S1E4 slides source: `C:\Users\2011\Downloads\New Microsoft PowerPoint Presentation` — 22 slides (Slide1–Slide22.PNG). Uploaded to imageupload.app (Unlimited + Unlisted, 5 parallel tabs 5+5+5+5+2), all 22 verified HTTP 200 `image/png`, Content-Length == local size, wired in `window.NOTES_DECK.slides`:
+  - 01 Slide1.PNG → https://i.imageupload.app/6964c1e961034dedf07f.png
+  - 02 Slide2.PNG → https://i.imageupload.app/43020a410114ff6aa63b.png
+  - 03 Slide3.PNG → https://i.imageupload.app/b58cd7287836a8291921.png
+  - 04 Slide4.PNG → https://i.imageupload.app/8c61eabb369826769345.png
+  - 05 Slide5.PNG → https://i.imageupload.app/6aee97bce507cee79544.png
+  - 06 Slide6.PNG → https://i.imageupload.app/6ca36c3f7f3ca5c8a936.png
+  - 07 Slide7.PNG → https://i.imageupload.app/a75bf120fe85c8f45994.png
+  - 08 Slide8.PNG → https://i.imageupload.app/b61a014d7808341d1472.png
+  - 09 Slide9.PNG → https://i.imageupload.app/192415a9eb35f4f0623a.png
+  - 10 Slide10.PNG → https://i.imageupload.app/d396f16edf3a6e80039a.png
+  - 11 Slide11.PNG → https://i.imageupload.app/2fb86e0d9ba78a2cddc0.png
+  - 12 Slide12.PNG → https://i.imageupload.app/6bf0f1bcc742765687e5.png
+  - 13 Slide13.PNG → https://i.imageupload.app/966ad2a2c3058c2451be.png
+  - 14 Slide14.PNG → https://i.imageupload.app/af7cb4d0a43a5ea1e4a8.png
+  - 15 Slide15.PNG → https://i.imageupload.app/fcc82ec8a9c91b657cf3.png
+  - 16 Slide16.PNG → https://i.imageupload.app/f842accbdbe258f54182.png
+  - 17 Slide17.PNG → https://i.imageupload.app/0038b4490f6d9d0f5ae3.png
+  - 18 Slide18.PNG → https://i.imageupload.app/800e923e90d7138c2790.png
+  - 19 Slide19.PNG → https://i.imageupload.app/775c9daef3c5456ea0bf.png
+  - 20 Slide20.PNG → https://i.imageupload.app/e41047c2db1883ba2da6.png
+  - 21 Slide21.PNG → https://i.imageupload.app/e759292c639e255bef7d.png
+  - 22 Slide22.PNG → https://i.imageupload.app/e2b729dd5fc8169bce7c.png
+- `notes-s1e4.html` top button: "Download PDF Notes" → `https://dl.linkhost.dpdns.org/api/v1/datasets/naveensharma/signal-lake-x92-533/repo?Revision=master&FilePath=Slide1.PNG-1.pdf` (verified 206 range, 14202866 bytes; dataset blobs: `.gitattributes`, `README.md`, `Slide1.PNG-1.pdf`; source dataset: https://www.modelscope.ai/datasets/naveensharma/signal-lake-x92-533/files). No zip asset → PDF-only button.
+
+## Fullscreen — header/footer hidden (2026-12-25)
+- In fullscreen (`body.is-fs`), `.notes-top` and `.notes-foot` are now fully hidden (`display: none`) so only the slide fills the screen — earlier they overlaid as fixed bars and reappeared on mouse move. Exit fullscreen: `F` key / double-click (Esc also exits native fullscreen). `notes.css` bumped to `?v=7` on all notes pages (s1e1, s1e2, s1e3, s1e4, s1e21).

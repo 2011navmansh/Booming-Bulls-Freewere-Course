@@ -206,17 +206,9 @@ body.is-fs .slide-pending {
   width: min(100vw, 177.78vh); max-height: 100vh; border-radius: 0; border: 0;
   box-shadow: none;
 }
+/* full screen: slide only — header & footer stay hidden */
 body.is-fs .notes-top,
-body.is-fs .notes-foot {
-  position: fixed; left: 0; right: 0; z-index: 20;
-  background: rgba(8, 10, 9, .72);
-  backdrop-filter: blur(16px) saturate(140%); -webkit-backdrop-filter: blur(16px) saturate(140%);
-  transition: opacity .25s ease, transform .25s ease;
-}
-body.is-fs .notes-top { top: 0; transform: translateY(0); }
-body.is-fs .notes-foot { bottom: 0; transform: translateY(0); }
-body.is-fs.ui-idle .notes-top { opacity: 0; transform: translateY(-100%); pointer-events: none; }
-body.is-fs.ui-idle .notes-foot { opacity: 0; transform: translateY(100%); pointer-events: none; }
+body.is-fs .notes-foot { display: none; }
 .notes-counter {
   min-width: 66px; text-align: center; font-size: 12px; font-weight: 600;
   color: rgba(255,255,255,.55); letter-spacing: .04em; font-variant-numeric: tabular-nums;
