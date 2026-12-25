@@ -196,7 +196,8 @@ const FULL = "Learn the fundamentals of technical analysis and stock market trad
     1: [
       ['video-114655.html', 'notes-s1e1.html'],
       ['video-9pjqcm-tvrm.html', 'notes-s1e2.html'],
-      ['video-dq56as3e.html', 'notes-s1e3.html']
+      ['video-ngecbdqxs00.html', 'notes-s1e3.html'],
+      ['video-dq56as3e.html', 'notes-s1e21.html']
     ]
   };
   const SEASON_NAMES = {};

@@ -12,8 +12,8 @@ Repo: `https://github.com/2011navmansh/Booming-Bulls-Freewere-Course.git` (root 
 
 ## Site structure (relevant files)
 - `index.html` + `script.js` — season/episode data (`SEASONS`), renders `#episodes` cards. `index.html` loads `script.js?v=…`, `liquid-glass.js?v=…`.
-  - Home page also has a **Notes** rail below the episodes rail (`#notesSec` → `#notesList`): same `.ep` cards/thumbnails as lectures, driven by `const NOTES = { 1: [[videoPage, notesPage], …] }` in `script.js` (`renderNotes()`, `makeRail()` shared by both rails). Current entries: E1 → `notes-s1e1.html`, E2 (`video-9pjqcm-tvrm.html`) → `notes-s1e2.html`, E21 → `notes-s1e3.html`.
-  - Notes section has its own **Season selector** (`#notesSeason` / `#notesSeasonMenu`, same `.season` UI as the lectures selector) with independent state `notesSeason` (`renderNotesMenu()`, `pickNotesSeason()`). All seasons S1–S7 are listed; seasons without notes show "No notes yet" and select an empty state (`#notesEmpty`, hides `#notesRail` + `#notesTip`). Versions: `style.css?v=11`, `script.js?v=132`.
+  - Home page also has a **Notes** rail below the episodes rail (`#notesSec` → `#notesList`): same `.ep` cards/thumbnails as lectures, driven by `const NOTES = { 1: [[videoPage, notesPage], …] }` in `script.js` (`renderNotes()`, `makeRail()` shared by both rails). Current entries: E1 (`video-114655.html`) → `notes-s1e1.html`, E2 (`video-9pjqcm-tvrm.html`) → `notes-s1e2.html`, E3 (`video-ngecbdqxs00.html`) → `notes-s1e3.html`, E21 (`video-dq56as3e.html`) → `notes-s1e21.html`.
+  - Notes section has its own **Season selector** (`#notesSeason` / `#notesSeasonMenu`, same `.season` UI as the lectures selector) with independent state `notesSeason` (`renderNotesMenu()`, `pickNotesSeason()`). All seasons S1–S7 are listed; seasons without notes show "No notes yet" and select an empty state (`#notesEmpty`, hides `#notesRail` + `#notesTip`). Versions: `style.css?v=11`, `script.js?v=133`.
 - `video-<id>.html` — watch page for one episode: player, `#titleBlock` (`.title-block` with `<h1>` + `<p>S1 E1</p>`), controls, modals.
   - Loads `watch.css?v=…`, `watch.js?v=…`, `liquid-glass.js?v=…`.
   - `watch.js`: click on `<h1>` opens details modal (`openModal()`); stage click toggles play/pause; `body.ui-hidden` fades `.title-block`.
@@ -62,3 +62,34 @@ Repo: `https://github.com/2011navmansh/Booming-Bulls-Freewere-Course.git` (root 
   - 17 Slide17.PNG → https://i.imageupload.app/7784c77b951d40465cee.png
   - 18 Slide18.PNG → https://i.imageupload.app/1d1a3e48849752628a33.png
 - `notes-s1e2.html` top button: "Download PDF Notes" → `https://dl.linkhost.dpdns.org/api/v1/datasets/naveensharma/tensor-bay-core-190/repo?Revision=master&FilePath=s1%20ep%202.pdf` (verified 206, 3369490 bytes = local `s1 ep 2.pdf`; source dataset: https://www.modelscope.ai/datasets/naveensharma/tensor-bay-core-190/files). No zip button for S1E2 (old `vector-hub-prime-572` ep2.zip is the old lecture's zip, not reused).
+
+## Lecture Notes — S1E3 built + old S1E3 page renamed to S1E21 (2026-12-25)
+- Old `notes-s1e3.html` was actually the E21 "Candlestick Patterns" deck (`video-dq56as3e.html`, 41 slides) because episode numbering shifted. Renamed `notes-s1e3.html` → `notes-s1e21.html`; updated its references: `video-dq56as3e.html` `.notes-btn` href → `notes-s1e21.html`, `script.js` `NOTES[1]` entry → `['video-dq56as3e.html', 'notes-s1e21.html']`.
+- New S1E3 = `video-ngecbdqxs00.html` ("Trading for Beginners 2026 || Complete Step-by-Step Roadmap", 23:24). Added `.notes-btn` under `S1 E3` (text `Trading for Beginners 2026 Notes By Navmansh_sen23`, href `notes-s1e3.html`), `NOTES[1]` entry `['video-ngecbdqxs00.html', 'notes-s1e3.html']` (between E2 and E21), bumped `index.html` to `script.js?v=133`.
+- `notes-s1e3.html` built same as S1E2 (watch layout, PDF-only button, 24 slides, back → `video-ngecbdqxs00.html`).
+- S1E3 slides source: `C:\Users\2011\Downloads\New Microsoft PowerPoint Presentation` — 24 slides (Slide1–Slide24.PNG, 1280×720). Uploaded to imageupload.app (Unlimited + Unlisted, 5 parallel tabs 5+5+5+5+4), all 24 verified HTTP 200 `image/png`, Content-Length == local size, wired in `window.NOTES_DECK.slides`:
+  - 01 Slide1.PNG → https://i.imageupload.app/80acc8105a513dd69fd6.png
+  - 02 Slide2.PNG → https://i.imageupload.app/93a12951b7d34d2e1e9b.png
+  - 03 Slide3.PNG → https://i.imageupload.app/ca33e510774ee95f5742.png
+  - 04 Slide4.PNG → https://i.imageupload.app/3cf300f1bda9c005785f.png
+  - 05 Slide5.PNG → https://i.imageupload.app/cdfe0de9956d09370234.png
+  - 06 Slide6.PNG → https://i.imageupload.app/0462059884038e1c6b34.png
+  - 07 Slide7.PNG → https://i.imageupload.app/59589ffa77f3286b7eaf.png
+  - 08 Slide8.PNG → https://i.imageupload.app/4d01f9a6207482082d23.png
+  - 09 Slide9.PNG → https://i.imageupload.app/99b9e0da6866afe9802b.png
+  - 10 Slide10.PNG → https://i.imageupload.app/3adbc5658749291d7337.png
+  - 11 Slide11.PNG → https://i.imageupload.app/72b5d14edd4cd4475fa8.png
+  - 12 Slide12.PNG → https://i.imageupload.app/f54d5bdcfa43db25f4f2.png
+  - 13 Slide13.PNG → https://i.imageupload.app/84047f6af5d15ce1e166.png
+  - 14 Slide14.PNG → https://i.imageupload.app/503cde786c43ce118b2c.png
+  - 15 Slide15.PNG → https://i.imageupload.app/02a4acc49fed2a226fd8.png
+  - 16 Slide16.PNG → https://i.imageupload.app/f8aab3ec46f9c09dcddd.png
+  - 17 Slide17.PNG → https://i.imageupload.app/6a3ee4bacdd07b924643.png
+  - 18 Slide18.PNG → https://i.imageupload.app/3f94f0a1b1f7b1c397f5.png
+  - 19 Slide19.PNG → https://i.imageupload.app/6a960290f6d78da60d64.png
+  - 20 Slide20.PNG → https://i.imageupload.app/7796f571c00c7587777f.png
+  - 21 Slide21.PNG → https://i.imageupload.app/14761cfe1acab46bd3bf.png
+  - 22 Slide22.PNG → https://i.imageupload.app/baf1d0ce3bb852d00dae.png
+  - 23 Slide23.PNG → https://i.imageupload.app/a9987080d5b2398d33ad.png
+  - 24 Slide24.PNG → https://i.imageupload.app/149175bfe4324add48b3.png
+- `notes-s1e3.html` top button: "Download PDF Notes" → `https://dl.linkhost.dpdns.org/api/v1/datasets/naveensharma/nova-vault-lab-122/repo?Revision=master&FilePath=Slide1.pdf` (verified 206 range, 3718281 bytes; dataset blobs: `.gitattributes`, `README.md`, `Slide1.pdf`; source dataset: https://www.modelscope.ai/datasets/naveensharma/nova-vault-lab-122/files). No zip asset in that dataset → PDF-only button.
