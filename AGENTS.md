@@ -5,6 +5,7 @@ Repo: `https://github.com/2011navmansh/Booming-Bulls-Freewere-Course.git` (root 
 
 ## Standing rules for this project
 - **Image uploads: ALWAYS auto-upload to `https://imageupload.app/en/free-image-hosting`** (see `image-upload-handoff` skill, updated 2026-12-23: "images ko hamesha yaha pe hi upload karna hai") — Unlimited + Unlisted, max 5 files per batch, verify links, wire into page. Other non-image files/commits/pushes: still ask the user first.
+  - **Browser rule (2026-12-26):** upload in the user's real **Brave** browser via OpenCode `browse` MCP (`tools.browse.*`), NOT the in-app opencode browser (`tools.browser.*`) — user said "opencode ke browse me nahi, brave me karo".
 - **Do NOT run tests/typecheck/servers on your own** — the user tests himself.
 - **Design comes from the user.** Implement exactly what is asked (e.g. "sirf skeleton banao" = only the page skeleton, no uploads/extras).
 - Ask all questions in ONE short batch, then build immediately.
@@ -124,3 +125,27 @@ Repo: `https://github.com/2011navmansh/Booming-Bulls-Freewere-Course.git` (root 
 
 ## Fullscreen — header/footer hidden (2026-12-25)
 - In fullscreen (`body.is-fs`), `.notes-top` and `.notes-foot` are now fully hidden (`display: none`) so only the slide fills the screen — earlier they overlaid as fixed bars and reappeared on mouse move. Exit fullscreen: `F` key / double-click (Esc also exits native fullscreen). `notes.css` bumped to `?v=7` on all notes pages (s1e1, s1e2, s1e3, s1e4, s1e21).
+
+## Notes cards show slide count (2026-12-26)
+- `script.js`: `NOTES` entries are now `[videoPage, notesPage, slideCount]` — E1 11, E2 18, E3 24, E4 22, E5 15, E21 41. `epCardHtml(e, thumbIdx, i, href, meta)` takes optional `meta` overriding the `.ep__time` pill; `renderNotes()` passes `'<N> Slides'` so notes cards show slide count instead of video duration (lecture cards still show duration). `index.html` → `script.js?v=136`.
+
+## Lecture Notes — S1E5 built (2026-12-26)
+- S1E5 = `video-z0t-owvrugo.html` ("How to Control Losses as a Trader || Risk Management", 20:21). Added `.notes-btn` under `S1 E5` (text `How to Control Losses as a Trader || Risk Management Notes By Navmansh_sen23`, href `notes-s1e5.html`), `NOTES[1]` entry `['video-z0t-owvrugo.html', 'notes-s1e5.html']` (after E4, before E21), bumped `index.html` to `script.js?v=135`.
+- `notes-s1e5.html` built same as S1E4 (watch layout, PDF-only button, 15 slides, back → `video-z0t-owvrugo.html`; `notes.css?v=7`, `notes.js?v=6`).
+- S1E5 slides source: `C:\Users\2011\Downloads\New Microsoft PowerPoint Presentation` — 15 slides (Slide1–Slide15.PNG, 1280×720). Uploaded in the user's Brave browser via `browse` MCP tools (3 tabs in parallel, 5+5+5; Unlimited + Unlisted), all 15 verified HTTP 200 `image/png`, Content-Length == local size, wired into `window.NOTES_DECK.slides`:
+  - 01 Slide1.PNG → https://i.imageupload.app/ae77a1a88cbd0a5e5d30.png
+  - 02 Slide2.PNG → https://i.imageupload.app/616da3c415451b609c31.png
+  - 03 Slide3.PNG → https://i.imageupload.app/76da1439a719c6a60419.png
+  - 04 Slide4.PNG → https://i.imageupload.app/630d14928021778fce73.png
+  - 05 Slide5.PNG → https://i.imageupload.app/ffbfeaaaf5dd597dc993.png
+  - 06 Slide6.PNG → https://i.imageupload.app/fdf44f159036c1ac04c1.png
+  - 07 Slide7.PNG → https://i.imageupload.app/7343e10c35af62e8feb5.png
+  - 08 Slide8.PNG → https://i.imageupload.app/c99456f24281d59ecc0d.png
+  - 09 Slide9.PNG → https://i.imageupload.app/dbc45e415c7e2ecc10cf.png
+  - 10 Slide10.PNG → https://i.imageupload.app/1ff3f4f77f5c3b80f790.png
+  - 11 Slide11.PNG → https://i.imageupload.app/d3b80ca22ac64066ed3f.png
+  - 12 Slide12.PNG → https://i.imageupload.app/e316d961beb2faa6eda8.png
+  - 13 Slide13.PNG → https://i.imageupload.app/49fd9ff678de7442da9b.png
+  - 14 Slide14.PNG → https://i.imageupload.app/9e9e8ff68aec111c3dab.png
+  - 15 Slide15.PNG → https://i.imageupload.app/17fc03c15705fad8de6f.png
+- `notes-s1e5.html` top button: "Download PDF Notes" → `https://dl.linkhost.dpdns.org/api/v1/datasets/naveensharma/atlas-cache-prime-450/repo?Revision=master&FilePath=Slide1.PNG-1%20(1).pdf` (verified 206 range, 10872722 bytes; dataset blobs: `.gitattributes`, `README.md`, `Slide1.PNG-1 (1).pdf`; source dataset: https://www.modelscope.ai/datasets/naveensharma/atlas-cache-prime-450/files). No zip asset → PDF-only button.

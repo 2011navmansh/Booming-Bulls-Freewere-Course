@@ -191,14 +191,15 @@ const FULL = "Learn the fundamentals of technical analysis and stock market trad
       ["5","Best Intraday Trading Strategy!🚀 || Sniper Headshot Entry in ENGLISH","20:31","Learn a sniper-style intraday entry strategy in clear English.","video-8huu4p25zea.html","https://dl.linkhost.dpdns.org/api/v1/datasets/naveensem/lunar-vault-x92-917/repo?Revision=master&FilePath=8Huu4P25ZEA.jpg"]
     ]
   };;
-  /* episodes that have a notes page — [video page, notes page] pairs, per season */
+  /* episodes that have a notes page - [video page, notes page, slide count], per season */
   const NOTES = {
     1: [
-      ['video-114655.html', 'notes-s1e1.html'],
-      ['video-9pjqcm-tvrm.html', 'notes-s1e2.html'],
-      ['video-ngecbdqxs00.html', 'notes-s1e3.html'],
-      ['video-vuza5r97meq.html', 'notes-s1e4.html'],
-      ['video-dq56as3e.html', 'notes-s1e21.html']
+      ['video-114655.html', 'notes-s1e1.html', 11],
+      ['video-9pjqcm-tvrm.html', 'notes-s1e2.html', 18],
+      ['video-ngecbdqxs00.html', 'notes-s1e3.html', 24],
+      ['video-vuza5r97meq.html', 'notes-s1e4.html', 22],
+      ['video-z0t-owvrugo.html', 'notes-s1e5.html', 15],
+      ['video-dq56as3e.html', 'notes-s1e21.html', 41]
     ]
   };
   const SEASON_NAMES = {};
@@ -240,15 +241,15 @@ const FULL = "Learn the fundamentals of technical analysis and stock market trad
   }
   const EP_FALLBACK_THUMB = 'https://dl.linkhost.dpdns.org/api/v1/datasets/navmansh/quartz-grid-x92-399/repo?Revision=master&FilePath=hqdefault.webp';
 
-  /* one card design for both rails — lectures and notes share the same thumbnail/card */
-  function epCardHtml(e, thumbIdx, i, href) {
+  /* one card design for both rails - lectures and notes share the same thumbnail/card; `meta` overrides the duration pill (notes cards show slide count) */
+  function epCardHtml(e, thumbIdx, i, href, meta) {
     return `
       <a class="ep js-reveal" style="--d:${i * 80}ms" href="${href || e[4] || 'video-114655.html'}">
         <div class="ep__thumb t${(thumbIdx % 8) + 1}">
           ${e[5] ? `<img class="ep__img" src="${e[5]}" alt="" />` : (thumbIdx === 0 ? `<img class="ep__img" src="${EP_FALLBACK_THUMB}" alt="" />` : '')}
           <span class="ep__badge">E${e[0]}</span>
           <span class="ep__eye"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 12s3.6-6 10-6 10 6 10 6-3.6 6-10 6-10-6-10-6Z"/><circle cx="12" cy="12" r="2.6"/></svg></span>
-          <span class="ep__time">${e[2]}</span>
+          <span class="ep__time">${meta || e[2]}</span>
         </div>
         <div class="ep__title">${e[1]}</div><div class="ep__desc">${e[3]}</div>
       </a>`;
@@ -270,9 +271,9 @@ const FULL = "Learn the fundamentals of technical analysis and stock market trad
     const all = SEASONS[notesSeason] || [];
     const items = (NOTES[notesSeason] || []).map(d => {
       const idx = all.findIndex(e => e[4] === d[0]);
-      return idx === -1 ? null : { e: all[idx], idx: idx, href: d[1] };
+      return idx === -1 ? null : { e: all[idx], idx: idx, href: d[1], meta: d[2] ? (d[2] + ' Slides') : '' };
     }).filter(Boolean);
-    notesListEl.innerHTML = items.map((it, i) => epCardHtml(it.e, it.idx, i, it.href)).join('');
+    notesListEl.innerHTML = items.map((it, i) => epCardHtml(it.e, it.idx, i, it.href, it.meta)).join('');
     notesRail.hidden = items.length === 0;
     document.getElementById('notesTip').hidden = items.length === 0;
     notesEmptyEl.hidden = items.length !== 0;
