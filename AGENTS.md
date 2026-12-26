@@ -171,3 +171,7 @@ Repo: `https://github.com/2011navmansh/Booming-Bulls-Freewere-Course.git` (root 
 ## Notes pages — Next Episode button (2026-12-27)
 - Added a green-accent `Next Episode` pill (`<a class="notes-pdf notes-next" href="notes-s1eN.html">`, skip-forward icon) inside `.notes-top__btns` on the notes pages that have a next notes deck: E1→E2, E2→E3, E3→E4, E4→E5, E5→E6. E6 (`notes-s1e6.html`) and E21 (`notes-s1e21.html`) have no next button (they are the last in the chain).
 - `notes.css`: added `.notes-next` styles next to `.notes-zip` (`#7ff0b0` icon + border), bumped `notes.css?v=8` on all 7 notes pages.
+
+## Notes pages — Previous Episode button (2026-12-27)
+- Added a matching `Previous Episode` pill (`<a class="notes-pdf notes-prev" href="notes-s1eN.html">`, skip-back icon) before the Next button inside `.notes-top__btns`: E2→E1, E3→E2, E4→E3, E5→E4, E6→E5. E1 (`notes-s1e1.html`) and E21 (`notes-s1e21.html`) have no prev button.
+- `notes.css`: `.notes-next, .notes-prev` share the green accent; bumped `notes.css?v=9` on all 7 notes pages.

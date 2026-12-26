@@ -127,9 +127,9 @@ img { -webkit-user-drag: none; user-select: none; -webkit-user-select: none; }
 .notes-zip { border-color: rgba(127,240,176,.32); }
 .notes-zip:hover { border-color: rgba(127,240,176,.55); }
 .notes-zip svg { color: #7ff0b0; }
-.notes-next { border-color: rgba(127,240,176,.32); }
-.notes-next:hover { border-color: rgba(127,240,176,.55); }
-.notes-next svg { color: #7ff0b0; }
+.notes-next, .notes-prev { border-color: rgba(127,240,176,.32); }
+.notes-next:hover, .notes-prev:hover { border-color: rgba(127,240,176,.55); }
+.notes-next svg, .notes-prev svg { color: #7ff0b0; }
 
 .notes-stage {
   flex: 1; min-height: 0; min-width: 0;
