@@ -149,3 +149,25 @@ Repo: `https://github.com/2011navmansh/Booming-Bulls-Freewere-Course.git` (root 
   - 14 Slide14.PNG → https://i.imageupload.app/9e9e8ff68aec111c3dab.png
   - 15 Slide15.PNG → https://i.imageupload.app/17fc03c15705fad8de6f.png
 - `notes-s1e5.html` top button: "Download PDF Notes" → `https://dl.linkhost.dpdns.org/api/v1/datasets/naveensharma/atlas-cache-prime-450/repo?Revision=master&FilePath=Slide1.PNG-1%20(1).pdf` (verified 206 range, 10872722 bytes; dataset blobs: `.gitattributes`, `README.md`, `Slide1.PNG-1 (1).pdf`; source dataset: https://www.modelscope.ai/datasets/naveensharma/atlas-cache-prime-450/files). No zip asset → PDF-only button.
+
+## Lecture Notes — S1E6 built (2026-12-27)
+- S1E6 = `video-8knznl.html` ("What is PAPER TRADING? 📝📈", 11:00). Added `.notes-btn` under `S1 E6` (text `What is PAPER TRADING? Notes By Navmansh_sen23`, href `notes-s1e6.html`), `NOTES[1]` entry `['video-8knznl.html', 'notes-s1e6.html', 12]` (after E5, before E21), bumped `index.html` to `script.js?v=137`.
+- `notes-s1e6.html` built same as S1E5 (watch layout, PDF-only button, 12 slides, back → `video-8knznl.html`; `notes.css?v=7`, `notes.js?v=6`).
+- S1E6 slides source: `C:\Users\2011\Downloads\New Microsoft PowerPoint Presentation` — 12 slides (Slide1–Slide12.PNG, 1280×720). Uploaded in the user's Brave browser via `browse` MCP tools (3 tabs in parallel, 5+5+2; Unlimited + Unlisted), all 12 verified HTTP 200 `image/png`, Content-Length == local size, wired into `window.NOTES_DECK.slides`:
+  - 01 Slide1.PNG → https://i.imageupload.app/2898f63cf6d9400970ce.png
+  - 02 Slide2.PNG → https://i.imageupload.app/e23702ea7d53a2a21966.png
+  - 03 Slide3.PNG → https://i.imageupload.app/be276c1665bd387fa50b.png
+  - 04 Slide4.PNG → https://i.imageupload.app/7ded6eb90815e898b15e.png
+  - 05 Slide5.PNG → https://i.imageupload.app/beb197d7204ca77d231b.png
+  - 06 Slide6.PNG → https://i.imageupload.app/8572833b0802d94c09bb.png
+  - 07 Slide7.PNG → https://i.imageupload.app/968099f35d008ad4f547.png
+  - 08 Slide8.PNG → https://i.imageupload.app/ebaa90fb754a60865c8b.png
+  - 09 Slide9.PNG → https://i.imageupload.app/30aa419801857b919bc5.png
+  - 10 Slide10.PNG → https://i.imageupload.app/a427dc0d1f45de76ba27.png
+  - 11 Slide11.PNG → https://i.imageupload.app/ac5fb02cd1a7f8b206ed.png
+  - 12 Slide12.PNG → https://i.imageupload.app/fe2b4cdc59c1154fc523.png
+- `notes-s1e6.html` top button: "Download PDF Notes" → `https://dl.linkhost.dpdns.org/api/v1/datasets/naveensharma/lumen-archive-flux-721/repo?Revision=master&FilePath=Slide1.PNG-1.pdf` (verified 200, 6405298 bytes = local `Slide1.PNG-1.pdf`; dataset blobs: `.gitattributes`, `README.md`, `Slide1.PNG-1.pdf`; source dataset: https://www.modelscope.ai/datasets/naveensharma/lumen-archive-flux-721/files). No zip asset → PDF-only button.
+
+## Notes pages — Next Episode button (2026-12-27)
+- Added a green-accent `Next Episode` pill (`<a class="notes-pdf notes-next" href="notes-s1eN.html">`, skip-forward icon) inside `.notes-top__btns` on the notes pages that have a next notes deck: E1→E2, E2→E3, E3→E4, E4→E5, E5→E6. E6 (`notes-s1e6.html`) and E21 (`notes-s1e21.html`) have no next button (they are the last in the chain).
+- `notes.css`: added `.notes-next` styles next to `.notes-zip` (`#7ff0b0` icon + border), bumped `notes.css?v=8` on all 7 notes pages.
