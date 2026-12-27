@@ -175,3 +175,23 @@ Repo: `https://github.com/2011navmansh/Booming-Bulls-Freewere-Course.git` (root 
 ## Notes pages — Previous Episode button (2026-12-27)
 - Added a matching `Previous Episode` pill (`<a class="notes-pdf notes-prev" href="notes-s1eN.html">`, skip-back icon) before the Next button inside `.notes-top__btns`: E2→E1, E3→E2, E4→E3, E5→E4, E6→E5. E1 (`notes-s1e1.html`) and E21 (`notes-s1e21.html`) have no prev button.
 - `notes.css`: `.notes-next, .notes-prev` share the green accent; bumped `notes.css?v=9` on all 7 notes pages.
+
+## Lecture Notes — S1E7 built (2026-12-27)
+- S1E7 = `video-ihevatcti3w.html` ("How to Use MT5 Mobile for Forex Trading | Complete MT5 Mobile Tutorial for Beginners 2026", 14:39). Added `.notes-btn` under `S1 E7`, `NOTES[1]` entry `['video-ihevatcti3w.html', 'notes-s1e7.html', 14]` (after E6, before E21), bumped `index.html` to `script.js?v=138`.
+- `notes-s1e7.html` built same as S1E6 (watch layout, PDF-only button, 14 slides, back → `video-ihevatcti3w.html`; `notes.css?v=9`, `notes.js?v=6`). Buttons: Download PDF Notes + Previous Episode (→ `notes-s1e6.html`), no Next. `notes-s1e6.html` got Next Episode → `notes-s1e7.html`. Chain: E1→E2→E3→E4→E5→E6→E7; E21 standalone.
+- S1E7 slides source: `C:\Users\2011\Downloads\New Microsoft PowerPoint Presentation` — 14 slides (Slide1–Slide14.webp, 1280×720, VP8). Uploaded in the user's Brave browser via `browse` MCP tools (3 tabs in parallel, 5+5+4; Unlimited + Unlisted), all 14 verified HTTP 200 `image/webp`, Content-Length == local size, wired into `window.NOTES_DECK.slides`:
+  - 01 Slide1.webp → https://i.imageupload.app/efbe883265b0cf0abae2.webp
+  - 02 Slide2.webp → https://i.imageupload.app/c9e80a83bf1223f2fa14.webp
+  - 03 Slide3.webp → https://i.imageupload.app/d75e5dc6cb4f735eeb49.webp
+  - 04 Slide4.webp → https://i.imageupload.app/4f01d42c9ee3c79d002f.webp
+  - 05 Slide5.webp → https://i.imageupload.app/e75fa3882524e1f47f1b.webp
+  - 06 Slide6.webp → https://i.imageupload.app/76217321b5c4e39660f8.webp
+  - 07 Slide7.webp → https://i.imageupload.app/f0cb395814d2394c816c.webp
+  - 08 Slide8.webp → https://i.imageupload.app/4b8ed34618802b162047.webp
+  - 09 Slide9.webp → https://i.imageupload.app/0f7f0943f54d9a7050ba.webp
+  - 10 Slide10.webp → https://i.imageupload.app/4d3b7afb2f36a2a42bd2.webp
+  - 11 Slide11.webp → https://i.imageupload.app/2e9172feb6e297844365.webp
+  - 12 Slide12.webp → https://i.imageupload.app/e1282ecb09c02db2f888.webp
+  - 13 Slide13.webp → https://i.imageupload.app/8161ccd5788367122712.webp
+  - 14 Slide14.webp → https://i.imageupload.app/431d40e4ada18fc7e4ad.webp
+- `notes-s1e7.html` top button: "Download PDF Notes" → `https://dl.linkhost.dpdns.org/api/v1/datasets/naveensharma/dataset-stream-edge-820/repo?Revision=master&FilePath=New%20Microsoft%20PowerPoint%20Presentation.pdf` (verified 200, 3935342 bytes; dataset blobs: `.gitattributes`, `README.md`, `New Microsoft PowerPoint Presentation.pdf`; source dataset: https://www.modelscope.ai/datasets/naveensharma/dataset-stream-edge-820/files).
