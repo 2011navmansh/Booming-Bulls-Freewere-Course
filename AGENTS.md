@@ -196,6 +196,10 @@ Repo: `https://github.com/2011navmansh/Booming-Bulls-Freewere-Course.git` (root 
   - 14 Slide14.webp → https://i.imageupload.app/431d40e4ada18fc7e4ad.webp
 - `notes-s1e7.html` top button: "Download PDF Notes" → `https://dl.linkhost.dpdns.org/api/v1/datasets/naveensharma/dataset-stream-edge-820/repo?Revision=master&FilePath=New%20Microsoft%20PowerPoint%20Presentation.pdf` (verified 200, 3935342 bytes; dataset blobs: `.gitattributes`, `README.md`, `New Microsoft PowerPoint Presentation.pdf`; source dataset: https://www.modelscope.ai/datasets/naveensharma/dataset-stream-edge-820/files).
 
+## Detail popup rebuilt from SEASONS (2026-12-27)
+- Clicking the video title opens `#detailModal`; its `.detail-eps` episode cards were stale hard-coded HTML (old order, wrong badges, wrong `Resume Sx:Ey`). Rebuilt `.detail-eps` in all 155 `video-*.html` pages that belong to `SEASONS` (seasons 1–7 from `script.js`) so each list follows the current `SEASONS[season]` order with correct `E{n}` badges, titles, descriptions, durations, thumbs (fallback `hqdefault.webp` for the empty thumb), `Sx:Ey • Now Playing` span on the current page's card, and `Resume Sx:Ey` label.
+- The 28 extra course pages (S7 crypto 8, S8 forex 12, S9 stock 8: `*-crypto.html`, `*-forex.html`, `*-stock.html`, `*-s5.html` extras) were already consistent and left untouched.
+
 ## Lecture Notes — S1E8 built (2026-12-27)
 - S1E8 = `video-py_nwxqpaxs.html` ("How to Use MT5 PC for Forex Trading | Complete MetaTrader 5 PC Tutorial for Beginners Hindi", 45:26). Added `.notes-btn` under `S1 E8`, `NOTES[1]` entry `['video-py_nwxqpaxs.html', 'notes-s1e8.html', 16]` (after E7, before E21), bumped `index.html` to `script.js?v=139`.
 - `notes-s1e8.html` built same as S1E7 (watch layout, PDF-only button, 16 slides, back → `video-py_nwxqpaxs.html`; `notes.css?v=9`, `notes.js?v=6`). Buttons: Download PDF Notes + Previous Episode (→ `notes-s1e7.html`), no Next. `notes-s1e7.html` got Next Episode → `notes-s1e8.html`. Chain: E1→…→E8; E21 standalone.
