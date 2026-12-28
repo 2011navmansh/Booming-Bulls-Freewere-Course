@@ -302,3 +302,20 @@ Repo: `https://github.com/2011navmansh/Booming-Bulls-Freewere-Course.git` (root 
   - 12 Slide12.webp → https://i.imageupload.app/488ba4103611dfd1bbdf.webp
   - 13 Slide13.webp → https://i.imageupload.app/8e7239287fc4ba26e071.webp
 - `notes-s1e12.html` top button: "Download PDF Notes" → `https://dl.linkhost.dpdns.org/api/v1/datasets/naveensharma/tensor-bay-core-555/repo?Revision=master&FilePath=New%20Microsoft%20PowerPoint%20Presentation.pdf` (verified 206 range, 14722046 bytes; dataset blobs: `.gitattributes`, `README.md`, `New Microsoft PowerPoint Presentation.pdf`; source dataset: https://www.modelscope.ai/datasets/naveensharma/tensor-bay-core-555/files).
+
+## Lecture Notes — S1E13 built (2026-12-28)
+- S1E13 = `video-mrg3p-6ctye.html` ("WHAT IS SHORT SELLING?", 9:42). Added `.notes-btn` under `S1 E13` (text `What is Short Selling? Notes By Navmansh_sen23`), `NOTES[1]` entry `['video-mrg3p-6ctye.html', 'notes-s1e13.html', 11]` (after E12, before E21), bumped `index.html` to `script.js?v=144`.
+- `notes-s1e13.html` built same as S1E12 (watch layout, PDF-only button, 11 slides, back → `video-mrg3p-6ctye.html`; `notes.css?v=9`, `notes.js?v=6`). Buttons: Download PDF Notes + Previous Episode (→ `notes-s1e12.html`), no Next. `notes-s1e12.html` got Next Episode → `notes-s1e13.html`. Chain: E1→…→E13; E21 standalone.
+- S1E13 slides source: `C:\Users\2011\Downloads\New Microsoft PowerPoint Presentation` — 11 slides (Slide1–Slide11.webp, 1280×720). Uploaded in the user's Brave browser via `browse` MCP tools (3 tabs in parallel, 5+5+1; Unlimited + Unlisted), all 11 verified HTTP 200 `image/webp`, Content-Length == local size, wired into `window.NOTES_DECK.slides`:
+  - 01 Slide1.webp → https://i.imageupload.app/864c39eae5a69071e41c.webp
+  - 02 Slide2.webp → https://i.imageupload.app/8384b5e58163eedeb30a.webp
+  - 03 Slide3.webp → https://i.imageupload.app/897cf630e954f5bfcf5d.webp
+  - 04 Slide4.webp → https://i.imageupload.app/a010f2658784edf5489b.webp
+  - 05 Slide5.webp → https://i.imageupload.app/321c1c22d8099099b26a.webp
+  - 06 Slide6.webp → https://i.imageupload.app/cedb3d0a0e1ef235cfcb.webp
+  - 07 Slide7.webp → https://i.imageupload.app/e735c69a011e026a8ba1.webp
+  - 08 Slide8.webp → https://i.imageupload.app/74059b59e2f39295afa5.webp
+  - 09 Slide9.webp → https://i.imageupload.app/7207c8fa9dd4b944b4b6.webp
+  - 10 Slide10.webp → https://i.imageupload.app/5815e3db7c0ff36e21ba.webp
+  - 11 Slide11.webp → https://i.imageupload.app/ae25fa3aa1b95cb67828.webp
+- `notes-s1e13.html` top button: "Download PDF Notes" → `https://dl.linkhost.dpdns.org/api/v1/datasets/naveensharma/lumen-archive-core-943/repo?Revision=master&FilePath=New%20Microsoft%20PowerPoint%20Presentation.pdf` (verified 200, 1567993 bytes = local PDF; dataset blobs: `.gitattributes`, `README.md`, `New Microsoft PowerPoint Presentation.pdf`; source dataset: https://www.modelscope.ai/datasets/naveensharma/lumen-archive-core-943/files).
