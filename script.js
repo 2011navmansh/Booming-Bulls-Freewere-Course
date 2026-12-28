@@ -204,6 +204,7 @@ const FULL = "Learn the fundamentals of technical analysis and stock market trad
       ['video-py_nwxqpaxs.html', 'notes-s1e8.html', 16],
       ['video-d6h01vp559i.html', 'notes-s1e9.html', 13],
       ['video-jfn15q62jqo.html', 'notes-s1e10.html', 19],
+      ['video-uevdu__mpbq.html', 'notes-s1e11.html', 12],
       ['video-dq56as3e.html', 'notes-s1e21.html', 41]
     ]
   };

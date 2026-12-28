@@ -265,3 +265,21 @@ Repo: `https://github.com/2011navmansh/Booming-Bulls-Freewere-Course.git` (root 
   - 18 Slide18.JPG → https://i.imageupload.app/4ff37614876e0462d068.jpeg
   - 19 Slide19.JPG → https://i.imageupload.app/105460644207af575f27.jpeg
 - `notes-s1e10.html` top button: "Download PDF Notes" → `https://dl.linkhost.dpdns.org/api/v1/datasets/naveensharma/dataset-stream-lab-348/repo?Revision=master&FilePath=New%20Microsoft%20PowerPoint%20Presentation.pdf` (verified 206 range, 3525021 bytes; dataset blobs: `.gitattributes`, `README.md`, `New Microsoft PowerPoint Presentation.pdf`; source dataset: https://www.modelscope.ai/datasets/naveensharma/dataset-stream-lab-348/files).
+
+## Lecture Notes — S1E11 built (2026-12-28)
+- S1E11 = `video-uevdu__mpbq.html` ("How to Start Investing in Stocks || Beginner’s Guide", 7:00). Added `.notes-btn` under `S1 E11`, `NOTES[1]` entry `['video-uevdu__mpbq.html', 'notes-s1e11.html', 12]` (after E10, before E21), bumped `index.html` to `script.js?v=142`.
+- `notes-s1e11.html` built same as S1E10 (watch layout, PDF-only button, 12 slides, back → `video-uevdu__mpbq.html`; `notes.css?v=9`, `notes.js?v=6`). Buttons: Download PDF Notes + Previous Episode (→ `notes-s1e10.html`), no Next. `notes-s1e10.html` got Next Episode → `notes-s1e11.html`. Chain: E1→…→E11; E21 standalone.
+- S1E11 slides source: `C:\Users\2011\Downloads\New Microsoft PowerPoint Presentation` — 12 slides (Slide1–Slide12.JPG; PDF page count 12 matches). Uploaded in the user's Brave browser via `browse` MCP tools (3 tabs in parallel, 5+5+2; Unlimited + Unlisted), all 12 verified HTTP 200 `image/jpeg`, Content-Length == local size, wired into `window.NOTES_DECK.slides`:
+  - 01 Slide1.JPG → https://i.imageupload.app/5564aad9cb4b9e5f98b5.jpeg
+  - 02 Slide2.JPG → https://i.imageupload.app/80fd399af383714902b3.jpeg
+  - 03 Slide3.JPG → https://i.imageupload.app/af59b0ad7530a81d8894.jpeg
+  - 04 Slide4.JPG → https://i.imageupload.app/7068a1d4ed933e298def.jpeg
+  - 05 Slide5.JPG → https://i.imageupload.app/b8bd0a2cf9af0feb0e97.jpeg
+  - 06 Slide6.JPG → https://i.imageupload.app/bc024b4fc9434aa3bfd8.jpeg
+  - 07 Slide7.JPG → https://i.imageupload.app/60b31901e12606f2a0f4.jpeg
+  - 08 Slide8.JPG → https://i.imageupload.app/47cca65cbe6a4c30cfad.jpeg
+  - 09 Slide9.JPG → https://i.imageupload.app/ffc44b1b655b8f0cec2f.jpeg
+  - 10 Slide10.JPG → https://i.imageupload.app/b5f2fd773d286e6bb54d.jpeg
+  - 11 Slide11.JPG → https://i.imageupload.app/12eaddc49fddbe126892.jpeg
+  - 12 Slide12.JPG → https://i.imageupload.app/c6a79dec71427bc011a4.jpeg
+- `notes-s1e11.html` top button: "Download PDF Notes" → `https://dl.linkhost.dpdns.org/api/v1/datasets/naveensharma/atlas-cache-one-449/repo?Revision=master&FilePath=New%20Microsoft%20PowerPoint%20Presentation.pdf` (verified 206 range, 2442174 bytes; dataset blobs: `.gitattributes`, `README.md`, `New Microsoft PowerPoint Presentation.pdf`; source dataset: https://www.modelscope.ai/datasets/naveensharma/atlas-cache-one-449/files).
