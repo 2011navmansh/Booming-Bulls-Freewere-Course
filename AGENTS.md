@@ -340,3 +340,6 @@ Repo: `https://github.com/2011navmansh/Booming-Bulls-Freewere-Course.git` (root 
   - 14 Slide14.webp → https://i.imageupload.app/5bbc69405f7afe500660.webp
   - 15 Slide15.webp → https://i.imageupload.app/fec3022bdd48ea0494a2.webp
 - `notes-s1e14.html` top button: "Download PDF Notes" → `https://dl.linkhost.dpdns.org/api/v1/datasets/naveensharma/pixel-forge-prime-716/repo?Revision=master&FilePath=New%20Microsoft%20PowerPoint%20Presentation.pdf` (verified 200, 21910658 bytes = dataset PDF size; dataset blobs: `.gitattributes`, `README.md`, `New Microsoft PowerPoint Presentation.pdf`; source dataset: https://www.modelscope.ai/datasets/naveensharma/pixel-forge-prime-716/files).
+
+## Video pages — back button always goes home (2026-12-28)
+- All 183 `video-*.html` pages: the `.back` button changed from `onclick="history.back()"` to `onclick="location.href='index.html'"` so it always lands on the home page, no matter where the user came from.
