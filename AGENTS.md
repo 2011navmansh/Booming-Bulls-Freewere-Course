@@ -343,3 +343,19 @@ Repo: `https://github.com/2011navmansh/Booming-Bulls-Freewere-Course.git` (root 
 
 ## Video pages — back button always goes home (2026-12-28)
 - All 183 `video-*.html` pages: the `.back` button changed from `onclick="history.back()"` to `onclick="location.href='index.html'"` so it always lands on the home page, no matter where the user came from.
+
+## Lecture Notes — S1E15 built (2026-12-29)
+- S1E15 = `video-8-bclxjoi04.html` ("How to Manage time for Trading?", 4:09). Added `.notes-btn` under `S1 E15` (text `How to Manage Time for Trading? Notes By Navmansh_sen23`), `NOTES[1]` entry `['video-8-bclxjoi04.html', 'notes-s1e15.html', 10]` (after E14, before E21), bumped `index.html` to `script.js?v=146`.
+- `notes-s1e15.html` built same as S1E14 (watch layout, PDF-only button, 10 slides, back → `video-8-bclxjoi04.html`; `notes.css?v=9`, `notes.js?v=6`). Buttons: Download PDF Notes + Previous Episode (→ `notes-s1e14.html`), no Next. `notes-s1e14.html` got Next Episode → `notes-s1e15.html`. Chain: E1→…→E15; E21 standalone.
+- S1E15 slides source: `C:\Users\2011\Downloads\New Microsoft PowerPoint Presentation` — 10 slides (Slide1–Slide10.webp). Uploaded in the user's Brave browser via `browse` MCP tools (2 tabs in parallel, 5+5; Unlimited + Unlisted), all 10 verified HTTP 200 `image/webp`, Content-Length == local size, wired into `window.NOTES_DECK.slides`:
+  - 01 Slide1.webp → https://i.imageupload.app/371a803d3548a1459091.webp
+  - 02 Slide2.webp → https://i.imageupload.app/0cc527aae2892a0b360f.webp
+  - 03 Slide3.webp → https://i.imageupload.app/cb3189e14b6fb5eae889.webp
+  - 04 Slide4.webp → https://i.imageupload.app/e49a55c575adce43340f.webp
+  - 05 Slide5.webp → https://i.imageupload.app/602983db79b4c2dc2035.webp
+  - 06 Slide6.webp → https://i.imageupload.app/12e2a9b09d80b2c5203f.webp
+  - 07 Slide7.webp → https://i.imageupload.app/88b77e44407f2268f567.webp
+  - 08 Slide8.webp → https://i.imageupload.app/f8bfa9d43c6d9269f3b4.webp
+  - 09 Slide9.webp → https://i.imageupload.app/f2da85e9e4a2b2a259eb.webp
+  - 10 Slide10.webp → https://i.imageupload.app/ebad0a103050a22396f5.webp
+- `notes-s1e15.html` top button: "Download PDF Notes" → `https://dl.linkhost.dpdns.org/api/v1/datasets/naveensharma/nova-vault-zero-246/repo?Revision=master&FilePath=New%20Microsoft%20PowerPoint%20Presentation.pdf` (verified 200, 2683429 bytes = dataset PDF size; dataset blobs: `.gitattributes`, `README.md`, `New Microsoft PowerPoint Presentation.pdf`; source dataset: https://www.modelscope.ai/datasets/naveensharma/nova-vault-zero-246/files).
